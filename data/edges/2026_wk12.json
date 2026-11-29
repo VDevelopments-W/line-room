@@ -73,10 +73,10 @@
 "gid": "2026_12_CAR_TB",
 "hrs_before": 63.9,
 "last": {
-"edge": 0.0304,
-"fair": 0.415,
+"edge": 0.0254,
+"fair": 0.41,
 "odds": 160,
-"t": "2026-11-29T22:25:34Z"
+"t": "2026-11-29T23:25:43Z"
 },
 "line": 250,
 "open": true,
@@ -160,10 +160,10 @@
 "gid": "2026_12_CAR_TB",
 "hrs_before": 32.8,
 "last": {
-"edge": 0.036,
+"edge": 0.0114,
 "fair": 0.375,
-"odds": 195,
-"t": "2026-11-29T22:25:34Z"
+"odds": 175,
+"t": "2026-11-29T23:25:43Z"
 },
 "line": 30,
 "open": true,
@@ -189,10 +189,10 @@
 "gid": "2026_12_CAR_TB",
 "hrs_before": 32.8,
 "last": {
-"edge": 0.0367,
-"fair": 0.245,
-"odds": 380,
-"t": "2026-11-29T22:25:34Z"
+"edge": 0.0101,
+"fair": 0.24,
+"odds": 335,
+"t": "2026-11-29T23:25:43Z"
 },
 "line": 40,
 "open": true,
@@ -521,6 +521,35 @@
 "start": "2026-11-27T01:20:00Z",
 "stat": "rushing_yards"
 },
+"2026_12_LV_CLE|Ashton Jeanty|carries|12|over": {
+"best": {
+"edge": 0.0328,
+"fair": 0.545,
+"odds": -105,
+"t": "2026-11-29T23:25:43Z"
+},
+"first": {
+"edge": 0.0328,
+"fair": 0.545,
+"odds": -105,
+"t": "2026-11-29T23:25:43Z"
+},
+"gid": "2026_12_LV_CLE",
+"hrs_before": 1.9,
+"last": {
+"edge": 0.0328,
+"fair": 0.545,
+"odds": -105,
+"t": "2026-11-29T23:25:43Z"
+},
+"line": 12,
+"open": true,
+"player": "Ashton Jeanty",
+"side": "over",
+"source": "live",
+"start": "2026-11-30T01:20:00Z",
+"stat": "carries"
+},
 "2026_12_LV_CLE|Ashton Jeanty|receiving_yards|40|over": {
 "best": {
 "edge": 0.0424,
@@ -537,10 +566,10 @@
 "gid": "2026_12_LV_CLE",
 "hrs_before": 8.9,
 "last": {
-"edge": 0.0014,
+"edge": 0.0079,
 "fair": 0.365,
-"odds": 175,
-"t": "2026-11-29T22:25:34Z"
+"odds": 180,
+"t": "2026-11-29T23:25:43Z"
 },
 "line": 40,
 "open": true,
@@ -566,10 +595,10 @@
 "gid": "2026_12_LV_CLE",
 "hrs_before": 8.9,
 "last": {
-"edge": 0.0111,
+"edge": 0.0197,
 "fair": 0.255,
-"odds": 310,
-"t": "2026-11-29T22:25:34Z"
+"odds": 325,
+"t": "2026-11-29T23:25:43Z"
 },
 "line": 50,
 "open": true,
@@ -578,6 +607,93 @@
 "source": "live",
 "start": "2026-11-30T01:20:00Z",
 "stat": "receiving_yards"
+},
+"2026_12_LV_CLE|Ashton Jeanty|rushing_yards|40|over": {
+"best": {
+"edge": 0.0335,
+"fair": 0.555,
+"odds": -109,
+"t": "2026-11-29T23:25:43Z"
+},
+"first": {
+"edge": 0.0335,
+"fair": 0.555,
+"odds": -109,
+"t": "2026-11-29T23:25:43Z"
+},
+"gid": "2026_12_LV_CLE",
+"hrs_before": 1.9,
+"last": {
+"edge": 0.0335,
+"fair": 0.555,
+"odds": -109,
+"t": "2026-11-29T23:25:43Z"
+},
+"line": 40,
+"open": true,
+"player": "Ashton Jeanty",
+"side": "over",
+"source": "live",
+"start": "2026-11-30T01:20:00Z",
+"stat": "rushing_yards"
+},
+"2026_12_LV_CLE|Ashton Jeanty|rushing_yards|50|over": {
+"best": {
+"edge": 0.0346,
+"fair": 0.405,
+"odds": 170,
+"t": "2026-11-29T23:25:43Z"
+},
+"first": {
+"edge": 0.0346,
+"fair": 0.405,
+"odds": 170,
+"t": "2026-11-29T23:25:43Z"
+},
+"gid": "2026_12_LV_CLE",
+"hrs_before": 1.9,
+"last": {
+"edge": 0.0346,
+"fair": 0.405,
+"odds": 170,
+"t": "2026-11-29T23:25:43Z"
+},
+"line": 50,
+"open": true,
+"player": "Ashton Jeanty",
+"side": "over",
+"source": "live",
+"start": "2026-11-30T01:20:00Z",
+"stat": "rushing_yards"
+},
+"2026_12_LV_CLE|Ashton Jeanty|rushing_yards|60|over": {
+"best": {
+"edge": 0.0318,
+"fair": 0.285,
+"odds": 295,
+"t": "2026-11-29T23:25:43Z"
+},
+"first": {
+"edge": 0.0318,
+"fair": 0.285,
+"odds": 295,
+"t": "2026-11-29T23:25:43Z"
+},
+"gid": "2026_12_LV_CLE",
+"hrs_before": 1.9,
+"last": {
+"edge": 0.0318,
+"fair": 0.285,
+"odds": 295,
+"t": "2026-11-29T23:25:43Z"
+},
+"line": 60,
+"open": true,
+"player": "Ashton Jeanty",
+"side": "over",
+"source": "live",
+"start": "2026-11-30T01:20:00Z",
+"stat": "rushing_yards"
 },
 "2026_12_LV_CLE|Deshaun Watson|passing_yards|200|over": {
 "best": {
@@ -595,10 +711,10 @@
 "gid": "2026_12_LV_CLE",
 "hrs_before": 8.9,
 "last": {
-"edge": 0.0012,
+"edge": 0.0128,
 "fair": 0.525,
-"odds": -110,
-"t": "2026-11-29T22:25:34Z"
+"odds": -105,
+"t": "2026-11-29T23:25:43Z"
 },
 "line": 200,
 "open": true,
@@ -624,10 +740,10 @@
 "gid": "2026_12_LV_CLE",
 "hrs_before": 91.5,
 "last": {
-"edge": 0.0179,
+"edge": 0.0241,
 "fair": 0.375,
-"odds": 180,
-"t": "2026-11-29T22:25:34Z"
+"odds": 185,
+"t": "2026-11-29T23:25:43Z"
 },
 "line": 225,
 "open": true,
@@ -653,10 +769,10 @@
 "gid": "2026_12_LV_CLE",
 "hrs_before": 91.5,
 "last": {
-"edge": 0.0177,
+"edge": 0.0228,
 "fair": 0.245,
-"odds": 340,
-"t": "2026-11-29T22:25:34Z"
+"odds": 350,
+"t": "2026-11-29T23:25:43Z"
 },
 "line": 250,
 "open": true,
@@ -711,10 +827,10 @@
 "gid": "2026_12_LV_CLE",
 "hrs_before": 48.9,
 "last": {
-"edge": -0.0501,
+"edge": -0.0431,
 "fair": 0.535,
-"odds": -141,
-"t": "2026-11-29T22:25:34Z"
+"odds": -137,
+"t": "2026-11-29T23:25:43Z"
 },
 "line": 20,
 "open": false,
@@ -740,10 +856,10 @@
 "gid": "2026_12_LV_CLE",
 "hrs_before": 73.1,
 "last": {
-"edge": -0.0096,
+"edge": -0.0024,
 "fair": 0.375,
-"odds": 160,
-"t": "2026-11-29T22:25:34Z"
+"odds": 165,
+"t": "2026-11-29T23:25:43Z"
 },
 "line": 30,
 "open": false,
@@ -769,10 +885,10 @@
 "gid": "2026_12_LV_CLE",
 "hrs_before": 9.9,
 "last": {
-"edge": 0.0197,
+"edge": 0.0224,
 "fair": 0.255,
-"odds": 325,
-"t": "2026-11-29T22:25:34Z"
+"odds": 330,
+"t": "2026-11-29T23:25:43Z"
 },
 "line": 40,
 "open": true,
@@ -798,10 +914,10 @@
 "gid": "2026_12_LV_CLE",
 "hrs_before": 73.1,
 "last": {
-"edge": 0.0118,
-"fair": 0.275,
-"odds": 280,
-"t": "2026-11-29T22:25:34Z"
+"edge": 0.0211,
+"fair": 0.265,
+"odds": 310,
+"t": "2026-11-29T23:25:43Z"
 },
 "line": 225,
 "open": true,
@@ -840,6 +956,35 @@
 "start": "2026-11-30T01:20:00Z",
 "stat": "passing_yards"
 },
+"2026_12_LV_CLE|Mike Washington Jr.|rushing_yards|50|over": {
+"best": {
+"edge": 0.0317,
+"fair": 0.24,
+"odds": 380,
+"t": "2026-11-29T23:25:43Z"
+},
+"first": {
+"edge": 0.0317,
+"fair": 0.24,
+"odds": 380,
+"t": "2026-11-29T23:25:43Z"
+},
+"gid": "2026_12_LV_CLE",
+"hrs_before": 1.9,
+"last": {
+"edge": 0.0317,
+"fair": 0.24,
+"odds": 380,
+"t": "2026-11-29T23:25:43Z"
+},
+"line": 50,
+"open": true,
+"player": "Mike Washington Jr.",
+"side": "over",
+"source": "live",
+"start": "2026-11-30T01:20:00Z",
+"stat": "rushing_yards"
+},
 "2026_12_LV_CLE|Quinshon Judkins|rushing_yards|60|over": {
 "best": {
 "edge": 0.0305,
@@ -856,13 +1001,13 @@
 "gid": "2026_12_LV_CLE",
 "hrs_before": 55.2,
 "last": {
-"edge": -0.0105,
+"edge": 0.0135,
 "fair": 0.535,
-"odds": -120,
-"t": "2026-11-29T22:25:34Z"
+"odds": -109,
+"t": "2026-11-29T23:25:43Z"
 },
 "line": 60,
-"open": false,
+"open": true,
 "player": "Quinshon Judkins",
 "side": "over",
 "source": "live",
@@ -885,10 +1030,10 @@
 "gid": "2026_12_LV_CLE",
 "hrs_before": 55.2,
 "last": {
-"edge": 0.0068,
+"edge": 0.0228,
 "fair": 0.415,
-"odds": 145,
-"t": "2026-11-29T22:25:34Z"
+"odds": 155,
+"t": "2026-11-29T23:25:43Z"
 },
 "line": 70,
 "open": true,
@@ -914,10 +1059,10 @@
 "gid": "2026_12_LV_CLE",
 "hrs_before": 55.2,
 "last": {
-"edge": 0.0165,
+"edge": 0.0333,
 "fair": 0.315,
-"odds": 235,
-"t": "2026-11-29T22:25:34Z"
+"odds": 255,
+"t": "2026-11-29T23:25:43Z"
 },
 "line": 80,
 "open": true,
