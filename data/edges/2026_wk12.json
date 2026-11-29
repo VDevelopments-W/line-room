@@ -15,13 +15,13 @@
 "gid": "2026_12_BAL_HOU",
 "hrs_before": 47.6,
 "last": {
-"edge": 0.0379,
-"fair": 0.395,
-"odds": 180,
-"t": "2026-11-29T16:25:43Z"
+"edge": -0.0336,
+"fair": 0.405,
+"odds": 128,
+"t": "2026-11-29T17:25:49Z"
 },
 "line": 2,
-"open": true,
+"open": false,
 "player": "Ja'Kobi Lane",
 "side": "under",
 "source": "live",
@@ -44,10 +44,10 @@
 "gid": "2026_12_BAL_HOU",
 "hrs_before": 41.6,
 "last": {
-"edge": -0.0152,
-"fair": 0.475,
-"odds": 104,
-"t": "2026-11-29T16:25:43Z"
+"edge": -0.0228,
+"fair": 0.465,
+"odds": 105,
+"t": "2026-11-29T17:25:49Z"
 },
 "line": 5,
 "open": false,
@@ -76,7 +76,7 @@
 "edge": 0.0354,
 "fair": 0.42,
 "odds": 160,
-"t": "2026-11-29T16:25:43Z"
+"t": "2026-11-29T17:25:49Z"
 },
 "line": 250,
 "open": true,
@@ -160,10 +160,10 @@
 "gid": "2026_12_CAR_TB",
 "hrs_before": 32.8,
 "last": {
-"edge": 0.036,
-"fair": 0.375,
+"edge": 0.031,
+"fair": 0.37,
 "odds": 195,
-"t": "2026-11-29T16:25:43Z"
+"t": "2026-11-29T17:25:49Z"
 },
 "line": 30,
 "open": true,
@@ -192,7 +192,7 @@
 "edge": 0.0317,
 "fair": 0.24,
 "odds": 380,
-"t": "2026-11-29T16:25:43Z"
+"t": "2026-11-29T17:25:49Z"
 },
 "line": 40,
 "open": true,
@@ -537,13 +537,13 @@
 "gid": "2026_12_LV_CLE",
 "hrs_before": 8.9,
 "last": {
-"edge": 0.0424,
+"edge": -0.0054,
 "fair": 0.365,
-"odds": 210,
-"t": "2026-11-29T16:25:43Z"
+"odds": 170,
+"t": "2026-11-29T17:25:49Z"
 },
 "line": 40,
-"open": true,
+"open": false,
 "player": "Ashton Jeanty",
 "side": "over",
 "source": "live",
@@ -566,10 +566,10 @@
 "gid": "2026_12_LV_CLE",
 "hrs_before": 8.9,
 "last": {
-"edge": 0.0459,
-"fair": 0.25,
-"odds": 390,
-"t": "2026-11-29T16:25:43Z"
+"edge": 0.005,
+"fair": 0.255,
+"odds": 300,
+"t": "2026-11-29T17:25:49Z"
 },
 "line": 50,
 "open": true,
@@ -595,10 +595,10 @@
 "gid": "2026_12_LV_CLE",
 "hrs_before": 8.9,
 "last": {
-"edge": 0.0358,
-"fair": 0.555,
-"odds": -108,
-"t": "2026-11-29T16:25:43Z"
+"edge": 0.0167,
+"fair": 0.545,
+"odds": -112,
+"t": "2026-11-29T17:25:49Z"
 },
 "line": 200,
 "open": true,
@@ -624,10 +624,10 @@
 "gid": "2026_12_LV_CLE",
 "hrs_before": 91.5,
 "last": {
-"edge": 0.0379,
-"fair": 0.395,
-"odds": 180,
-"t": "2026-11-29T16:25:43Z"
+"edge": 0.0214,
+"fair": 0.385,
+"odds": 175,
+"t": "2026-11-29T17:25:49Z"
 },
 "line": 225,
 "open": true,
@@ -653,10 +653,10 @@
 "gid": "2026_12_LV_CLE",
 "hrs_before": 91.5,
 "last": {
-"edge": 0.0278,
+"edge": 0.0227,
 "fair": 0.25,
-"odds": 350,
-"t": "2026-11-29T16:25:43Z"
+"odds": 340,
+"t": "2026-11-29T17:25:49Z"
 },
 "line": 250,
 "open": true,
@@ -711,10 +711,10 @@
 "gid": "2026_12_LV_CLE",
 "hrs_before": 48.9,
 "last": {
-"edge": -0.0013,
-"fair": 0.575,
+"edge": -0.0313,
+"fair": 0.545,
 "odds": -136,
-"t": "2026-11-29T16:25:43Z"
+"t": "2026-11-29T17:25:49Z"
 },
 "line": 20,
 "open": false,
@@ -743,7 +743,7 @@
 "edge": 0.0176,
 "fair": 0.395,
 "odds": 165,
-"t": "2026-11-29T16:25:43Z"
+"t": "2026-11-29T17:25:49Z"
 },
 "line": 30,
 "open": true,
@@ -769,10 +769,10 @@
 "gid": "2026_12_LV_CLE",
 "hrs_before": 9.9,
 "last": {
-"edge": 0.0301,
-"fair": 0.26,
-"odds": 335,
-"t": "2026-11-29T16:25:43Z"
+"edge": 0.0197,
+"fair": 0.255,
+"odds": 325,
+"t": "2026-11-29T17:25:49Z"
 },
 "line": 40,
 "open": true,
@@ -798,13 +798,13 @@
 "gid": "2026_12_LV_CLE",
 "hrs_before": 73.1,
 "last": {
-"edge": -0.0078,
-"fair": 0.27,
-"odds": 260,
-"t": "2026-11-29T16:25:43Z"
+"edge": 0.0047,
+"fair": 0.275,
+"odds": 270,
+"t": "2026-11-29T17:25:49Z"
 },
 "line": 225,
-"open": false,
+"open": true,
 "player": "Fernando Mendoza",
 "side": "over",
 "source": "live",
@@ -856,10 +856,10 @@
 "gid": "2026_12_LV_CLE",
 "hrs_before": 55.2,
 "last": {
-"edge": -0.0105,
+"edge": -0.0125,
 "fair": 0.535,
-"odds": -120,
-"t": "2026-11-29T16:25:43Z"
+"odds": -121,
+"t": "2026-11-29T17:25:49Z"
 },
 "line": 60,
 "open": false,
@@ -888,7 +888,7 @@
 "edge": 0.0035,
 "fair": 0.415,
 "odds": 143,
-"t": "2026-11-29T16:25:43Z"
+"t": "2026-11-29T17:25:49Z"
 },
 "line": 70,
 "open": true,
@@ -917,7 +917,7 @@
 "edge": 0.0165,
 "fair": 0.315,
 "odds": 235,
-"t": "2026-11-29T16:25:43Z"
+"t": "2026-11-29T17:25:49Z"
 },
 "line": 80,
 "open": true,
@@ -943,10 +943,10 @@
 "gid": "2026_12_NE_LAC",
 "hrs_before": 51.0,
 "last": {
-"edge": -0.02,
-"fair": 0.48,
-"odds": 100,
-"t": "2026-11-29T16:25:43Z"
+"edge": -0.0627,
+"fair": 0.47,
+"odds": -114,
+"t": "2026-11-29T17:25:49Z"
 },
 "line": 3,
 "open": false,
@@ -955,6 +955,35 @@
 "source": "live",
 "start": "2026-11-29T21:05:00Z",
 "stat": "receptions"
+},
+"2026_12_NE_LAC|Quentin Johnston|receiving_yards|10|over": {
+"best": {
+"edge": 0.0317,
+"fair": 0.65,
+"odds": -162,
+"t": "2026-11-29T17:25:49Z"
+},
+"first": {
+"edge": 0.0317,
+"fair": 0.65,
+"odds": -162,
+"t": "2026-11-29T17:25:49Z"
+},
+"gid": "2026_12_NE_LAC",
+"hrs_before": 3.7,
+"last": {
+"edge": 0.0317,
+"fair": 0.65,
+"odds": -162,
+"t": "2026-11-29T17:25:49Z"
+},
+"line": 10,
+"open": true,
+"player": "Quentin Johnston",
+"side": "over",
+"source": "live",
+"start": "2026-11-29T21:05:00Z",
+"stat": "receiving_yards"
 },
 "2026_12_NE_LAC|Quentin Johnston|receptions|2|under": {
 "best": {
@@ -972,13 +1001,13 @@
 "gid": "2026_12_NE_LAC",
 "hrs_before": 35.7,
 "last": {
-"edge": 0.0316,
-"fair": 0.48,
-"odds": 123,
-"t": "2026-11-29T16:25:43Z"
+"edge": -0.1066,
+"fair": 0.475,
+"odds": -139,
+"t": "2026-11-29T17:25:49Z"
 },
 "line": 2,
-"open": true,
+"open": false,
 "player": "Quentin Johnston",
 "side": "under",
 "source": "live",
@@ -1001,10 +1030,10 @@
 "gid": "2026_12_NE_LAC",
 "hrs_before": 35.7,
 "last": {
-"edge": -0.0635,
+"edge": -0.0531,
 "fair": 0.525,
-"odds": -143,
-"t": "2026-11-29T12:41:32Z"
+"odds": -137,
+"t": "2026-11-29T17:25:49Z"
 },
 "line": 14,
 "open": false,
@@ -1030,13 +1059,13 @@
 "gid": "2026_12_NO_CIN",
 "hrs_before": 1.6,
 "last": {
-"edge": 0.0351,
-"fair": 0.57,
-"odds": -115,
-"t": "2026-11-29T16:25:43Z"
+"edge": -0.0904,
+"fair": 0.645,
+"odds": -278,
+"t": "2026-11-29T17:25:49Z"
 },
 "line": 3,
-"open": true,
+"open": false,
 "player": "Mike Gesicki",
 "side": "over",
 "source": "live",
@@ -1059,13 +1088,13 @@
 "gid": "2026_12_NO_CIN",
 "hrs_before": 1.6,
 "last": {
-"edge": 0.0425,
-"fair": 0.36,
-"odds": 215,
-"t": "2026-11-29T16:25:43Z"
+"edge": -0.0819,
+"fair": 0.435,
+"odds": -107,
+"t": "2026-11-29T17:25:49Z"
 },
 "line": 4,
-"open": true,
+"open": false,
 "player": "Mike Gesicki",
 "side": "over",
 "source": "live",
@@ -1094,7 +1123,7 @@
 "t": "2026-11-29T16:25:43Z"
 },
 "line": 5,
-"open": true,
+"open": false,
 "player": "Tee Higgins",
 "side": "under",
 "source": "live",
@@ -1103,10 +1132,10 @@
 },
 "2026_12_NYG_IND|Jonathan Taylor|rushing_yards|80|under": {
 "best": {
-"edge": 0.0575,
+"edge": 0.0637,
 "fair": 0.605,
-"odds": -121,
-"t": "2026-11-29T16:25:43Z"
+"odds": -118,
+"t": "2026-11-29T17:25:49Z"
 },
 "first": {
 "edge": 0.0575,
@@ -1117,10 +1146,10 @@
 "gid": "2026_12_NYG_IND",
 "hrs_before": 1.6,
 "last": {
-"edge": 0.0575,
+"edge": 0.0637,
 "fair": 0.605,
-"odds": -121,
-"t": "2026-11-29T16:25:43Z"
+"odds": -118,
+"t": "2026-11-29T17:25:49Z"
 },
 "line": 80,
 "open": true,
@@ -1204,10 +1233,10 @@
 "gid": "2026_12_NYJ_MIA",
 "hrs_before": 71.6,
 "last": {
-"edge": -0.0877,
+"edge": -0.0942,
 "fair": 0.445,
-"odds": -114,
-"t": "2026-11-29T16:25:43Z"
+"odds": -117,
+"t": "2026-11-29T17:25:49Z"
 },
 "line": 16,
 "open": false,
@@ -1352,7 +1381,7 @@
 "edge": -0.0242,
 "fair": 0.495,
 "odds": -108,
-"t": "2026-11-29T16:25:43Z"
+"t": "2026-11-29T17:25:49Z"
 },
 "line": 2,
 "open": false,
@@ -1381,7 +1410,7 @@
 "edge": -0.0021,
 "fair": 0.355,
 "odds": 180,
-"t": "2026-11-29T16:25:43Z"
+"t": "2026-11-29T17:25:49Z"
 },
 "line": 30,
 "open": false,
@@ -1407,13 +1436,13 @@
 "gid": "2026_12_SEA_SF",
 "hrs_before": 8.7,
 "last": {
-"edge": 0.0076,
-"fair": 0.515,
+"edge": -0.0024,
+"fair": 0.505,
 "odds": -103,
-"t": "2026-11-29T16:25:43Z"
+"t": "2026-11-29T17:25:49Z"
 },
 "line": 1,
-"open": true,
+"open": false,
 "player": "Tory Horton",
 "side": "under",
 "source": "live",
@@ -1436,10 +1465,10 @@
 "gid": "2026_12_TEN_JAX",
 "hrs_before": 58.0,
 "last": {
-"edge": -0.03,
+"edge": -0.035,
 "fair": 0.465,
-"odds": 102,
-"t": "2026-11-29T16:25:43Z"
+"odds": 100,
+"t": "2026-11-29T17:25:49Z"
 },
 "line": 3,
 "open": false,
@@ -1448,6 +1477,64 @@
 "source": "live",
 "start": "2026-11-29T18:00:00Z",
 "stat": "receptions"
+},
+"2026_12_TEN_JAX|Carnell Tate|receiving_yards|50|over": {
+"best": {
+"edge": 0.0358,
+"fair": 0.555,
+"odds": -108,
+"t": "2026-11-29T17:25:49Z"
+},
+"first": {
+"edge": 0.0358,
+"fair": 0.555,
+"odds": -108,
+"t": "2026-11-29T17:25:49Z"
+},
+"gid": "2026_12_TEN_JAX",
+"hrs_before": 0.6,
+"last": {
+"edge": 0.0358,
+"fair": 0.555,
+"odds": -108,
+"t": "2026-11-29T17:25:49Z"
+},
+"line": 50,
+"open": true,
+"player": "Carnell Tate",
+"side": "over",
+"source": "live",
+"start": "2026-11-29T18:00:00Z",
+"stat": "receiving_yards"
+},
+"2026_12_TEN_JAX|Carnell Tate|receiving_yards|60|over": {
+"best": {
+"edge": 0.0335,
+"fair": 0.445,
+"odds": 143,
+"t": "2026-11-29T17:25:49Z"
+},
+"first": {
+"edge": 0.0335,
+"fair": 0.445,
+"odds": 143,
+"t": "2026-11-29T17:25:49Z"
+},
+"gid": "2026_12_TEN_JAX",
+"hrs_before": 0.6,
+"last": {
+"edge": 0.0335,
+"fair": 0.445,
+"odds": 143,
+"t": "2026-11-29T17:25:49Z"
+},
+"line": 60,
+"open": true,
+"player": "Carnell Tate",
+"side": "over",
+"source": "live",
+"start": "2026-11-29T18:00:00Z",
+"stat": "receiving_yards"
 },
 "2026_12_TEN_JAX|Carnell Tate|receptions|5|under": {
 "best": {
@@ -1465,10 +1552,10 @@
 "gid": "2026_12_TEN_JAX",
 "hrs_before": 47.9,
 "last": {
-"edge": -0.0058,
+"edge": -0.0442,
 "fair": 0.475,
-"odds": 108,
-"t": "2026-11-28T09:23:53Z"
+"odds": -108,
+"t": "2026-11-29T17:25:49Z"
 },
 "line": 5,
 "open": false,
@@ -1507,6 +1594,35 @@
 "start": "2026-11-29T18:00:00Z",
 "stat": "receptions"
 },
+"2026_12_TEN_JAX|Gunnar Helm|receptions|3|under": {
+"best": {
+"edge": 0.0448,
+"fair": 0.465,
+"odds": 138,
+"t": "2026-11-29T17:25:49Z"
+},
+"first": {
+"edge": 0.0448,
+"fair": 0.465,
+"odds": 138,
+"t": "2026-11-29T17:25:49Z"
+},
+"gid": "2026_12_TEN_JAX",
+"hrs_before": 0.6,
+"last": {
+"edge": 0.0448,
+"fair": 0.465,
+"odds": 138,
+"t": "2026-11-29T17:25:49Z"
+},
+"line": 3,
+"open": true,
+"player": "Gunnar Helm",
+"side": "under",
+"source": "live",
+"start": "2026-11-29T18:00:00Z",
+"stat": "receptions"
+},
 "2026_12_TEN_JAX|Gunnar Helm|receptions|4|under": {
 "best": {
 "edge": 0.0365,
@@ -1529,7 +1645,7 @@
 "t": "2026-11-29T16:25:43Z"
 },
 "line": 4,
-"open": true,
+"open": false,
 "player": "Gunnar Helm",
 "side": "under",
 "source": "live",
@@ -1552,10 +1668,10 @@
 "gid": "2026_12_WAS_ARI",
 "hrs_before": 61.4,
 "last": {
-"edge": 0.0021,
+"edge": 0.006,
 "fair": 0.645,
-"odds": -180,
-"t": "2026-11-29T16:25:43Z"
+"odds": -177,
+"t": "2026-11-29T17:25:49Z"
 },
 "line": 3,
 "open": true,
