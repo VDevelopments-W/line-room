@@ -73,13 +73,13 @@
 "gid": "2026_12_CAR_TB",
 "hrs_before": 63.9,
 "last": {
-"edge": 0.0035,
-"fair": 0.415,
+"edge": -0.0065,
+"fair": 0.405,
 "odds": 143,
-"t": "2026-11-30T16:22:15Z"
+"t": "2026-11-30T18:26:09Z"
 },
 "line": 250,
-"open": true,
+"open": false,
 "player": "Bryce Young",
 "side": "over",
 "source": "live",
@@ -160,10 +160,10 @@
 "gid": "2026_12_CAR_TB",
 "hrs_before": 32.8,
 "last": {
-"edge": -0.0154,
-"fair": 0.355,
-"odds": 170,
-"t": "2026-11-30T16:22:15Z"
+"edge": -0.0136,
+"fair": 0.35,
+"odds": 175,
+"t": "2026-11-30T18:26:09Z"
 },
 "line": 30,
 "open": false,
@@ -189,10 +189,10 @@
 "gid": "2026_12_CAR_TB",
 "hrs_before": 32.8,
 "last": {
-"edge": -0.0103,
-"fair": 0.225,
-"odds": 325,
-"t": "2026-11-30T16:22:15Z"
+"edge": -0.0126,
+"fair": 0.22,
+"odds": 330,
+"t": "2026-11-30T18:26:09Z"
 },
 "line": 40,
 "open": false,
