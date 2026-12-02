@@ -1,0 +1,31 @@
+{
+"2026_13_KC_LA|Xavier Smith|receptions|2|under": {
+"best": {
+"edge": 0.0333,
+"fair": 0.7,
+"odds": -200,
+"t": "2026-12-02T18:26:22Z"
+},
+"first": {
+"edge": 0.0333,
+"fair": 0.7,
+"odds": -200,
+"t": "2026-12-02T18:26:22Z"
+},
+"gid": "2026_13_KC_LA",
+"hrs_before": 30.8,
+"last": {
+"edge": 0.0333,
+"fair": 0.7,
+"odds": -200,
+"t": "2026-12-02T18:26:22Z"
+},
+"line": 2,
+"open": true,
+"player": "Xavier Smith",
+"side": "under",
+"source": "live",
+"start": "2026-12-04T01:15:00Z",
+"stat": "receptions"
+}
+}
