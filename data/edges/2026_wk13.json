@@ -1,4 +1,91 @@
 {
+"2026_13_HOU_PIT|Woody Marks|rushing_yards|30|over": {
+"best": {
+"edge": 0.0367,
+"fair": 0.37,
+"odds": 200,
+"t": "2026-12-02T21:00:09Z"
+},
+"first": {
+"edge": 0.0367,
+"fair": 0.37,
+"odds": 200,
+"t": "2026-12-02T21:00:09Z"
+},
+"gid": "2026_13_HOU_PIT",
+"hrs_before": 100.3,
+"last": {
+"edge": 0.0367,
+"fair": 0.37,
+"odds": 200,
+"t": "2026-12-02T21:00:09Z"
+},
+"line": 30,
+"open": true,
+"player": "Woody Marks",
+"side": "over",
+"source": "live",
+"start": "2026-12-07T01:20:00Z",
+"stat": "rushing_yards"
+},
+"2026_13_KC_LA|Kenneth Walker III|rushing_yards|60|over": {
+"best": {
+"edge": 0.0358,
+"fair": 0.555,
+"odds": -108,
+"t": "2026-12-02T21:00:09Z"
+},
+"first": {
+"edge": 0.0358,
+"fair": 0.555,
+"odds": -108,
+"t": "2026-12-02T21:00:09Z"
+},
+"gid": "2026_13_KC_LA",
+"hrs_before": 28.2,
+"last": {
+"edge": 0.0358,
+"fair": 0.555,
+"odds": -108,
+"t": "2026-12-02T21:00:09Z"
+},
+"line": 60,
+"open": true,
+"player": "Kenneth Walker III",
+"side": "over",
+"source": "live",
+"start": "2026-12-04T01:15:00Z",
+"stat": "rushing_yards"
+},
+"2026_13_KC_LA|Konata Mumpfield|receptions|4|under": {
+"best": {
+"edge": 0.0476,
+"fair": 0.555,
+"odds": -103,
+"t": "2026-12-02T21:00:09Z"
+},
+"first": {
+"edge": 0.0476,
+"fair": 0.555,
+"odds": -103,
+"t": "2026-12-02T21:00:09Z"
+},
+"gid": "2026_13_KC_LA",
+"hrs_before": 28.2,
+"last": {
+"edge": 0.0476,
+"fair": 0.555,
+"odds": -103,
+"t": "2026-12-02T21:00:09Z"
+},
+"line": 4,
+"open": true,
+"player": "Konata Mumpfield",
+"side": "under",
+"source": "live",
+"start": "2026-12-04T01:15:00Z",
+"stat": "receptions"
+},
 "2026_13_KC_LA|Xavier Smith|receptions|2|under": {
 "best": {
 "edge": 0.0333,
@@ -15,10 +102,10 @@
 "gid": "2026_13_KC_LA",
 "hrs_before": 30.8,
 "last": {
-"edge": 0.0333,
-"fair": 0.7,
+"edge": 0.0183,
+"fair": 0.685,
 "odds": -200,
-"t": "2026-12-02T18:26:22Z"
+"t": "2026-12-02T21:00:09Z"
 },
 "line": 2,
 "open": true,
