@@ -15,18 +15,76 @@
 "gid": "2026_13_HOU_PIT",
 "hrs_before": 100.3,
 "last": {
-"edge": -0.0004,
-"fair": 0.37,
+"edge": 0.0296,
+"fair": 0.4,
 "odds": 170,
-"t": "2026-12-03T00:26:17Z"
+"t": "2026-12-03T18:26:06Z"
 },
 "line": 30,
-"open": false,
+"open": true,
 "player": "Woody Marks",
 "side": "over",
 "source": "live",
 "start": "2026-12-07T01:20:00Z",
 "stat": "rushing_yards"
+},
+"2026_13_JAX_CHI|D'Andre Swift|receptions|3|under": {
+"best": {
+"edge": 0.0554,
+"fair": 0.57,
+"odds": -106,
+"t": "2026-12-03T18:26:06Z"
+},
+"first": {
+"edge": 0.0554,
+"fair": 0.57,
+"odds": -106,
+"t": "2026-12-03T18:26:06Z"
+},
+"gid": "2026_13_JAX_CHI",
+"hrs_before": 71.6,
+"last": {
+"edge": 0.0554,
+"fair": 0.57,
+"odds": -106,
+"t": "2026-12-03T18:26:06Z"
+},
+"line": 3,
+"open": true,
+"player": "D'Andre Swift",
+"side": "under",
+"source": "live",
+"start": "2026-12-06T18:00:00Z",
+"stat": "receptions"
+},
+"2026_13_JAX_CHI|Sam Roush|receptions|4|under": {
+"best": {
+"edge": 0.0469,
+"fair": 0.625,
+"odds": -137,
+"t": "2026-12-03T18:26:06Z"
+},
+"first": {
+"edge": 0.0469,
+"fair": 0.625,
+"odds": -137,
+"t": "2026-12-03T18:26:06Z"
+},
+"gid": "2026_13_JAX_CHI",
+"hrs_before": 71.6,
+"last": {
+"edge": 0.0469,
+"fair": 0.625,
+"odds": -137,
+"t": "2026-12-03T18:26:06Z"
+},
+"line": 4,
+"open": true,
+"player": "Sam Roush",
+"side": "under",
+"source": "live",
+"start": "2026-12-06T18:00:00Z",
+"stat": "receptions"
 },
 "2026_13_KC_LA|Kenneth Walker III|rushing_yards|60|over": {
 "best": {
@@ -44,12 +102,41 @@
 "gid": "2026_13_KC_LA",
 "hrs_before": 28.2,
 "last": {
-"edge": 0.0258,
-"fair": 0.545,
-"odds": -108,
-"t": "2026-12-03T00:26:17Z"
+"edge": 0.0081,
+"fair": 0.525,
+"odds": -107,
+"t": "2026-12-03T18:26:06Z"
 },
 "line": 60,
+"open": true,
+"player": "Kenneth Walker III",
+"side": "over",
+"source": "live",
+"start": "2026-12-04T01:15:00Z",
+"stat": "rushing_yards"
+},
+"2026_13_KC_LA|Kenneth Walker III|rushing_yards|90|over": {
+"best": {
+"edge": 0.0309,
+"fair": 0.235,
+"odds": 390,
+"t": "2026-12-03T18:26:06Z"
+},
+"first": {
+"edge": 0.0309,
+"fair": 0.235,
+"odds": 390,
+"t": "2026-12-03T18:26:06Z"
+},
+"gid": "2026_13_KC_LA",
+"hrs_before": 6.8,
+"last": {
+"edge": 0.0309,
+"fair": 0.235,
+"odds": 390,
+"t": "2026-12-03T18:26:06Z"
+},
+"line": 90,
 "open": true,
 "player": "Kenneth Walker III",
 "side": "over",
@@ -73,10 +160,10 @@
 "gid": "2026_13_KC_LA",
 "hrs_before": 28.2,
 "last": {
-"edge": 0.0212,
-"fair": 0.545,
-"odds": -110,
-"t": "2026-12-03T00:26:17Z"
+"edge": 0.0045,
+"fair": 0.535,
+"odds": -113,
+"t": "2026-12-03T18:26:06Z"
 },
 "line": 4,
 "open": true,
@@ -102,13 +189,13 @@
 "gid": "2026_13_KC_LA",
 "hrs_before": 30.8,
 "last": {
-"edge": 0.0083,
-"fair": 0.675,
-"odds": -200,
-"t": "2026-12-03T00:26:17Z"
+"edge": -0.016,
+"fair": 0.645,
+"odds": -195,
+"t": "2026-12-03T18:26:06Z"
 },
 "line": 2,
-"open": true,
+"open": false,
 "player": "Xavier Smith",
 "side": "under",
 "source": "live",
