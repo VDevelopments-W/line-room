@@ -15,13 +15,13 @@
 "gid": "2026_13_HOU_PIT",
 "hrs_before": 100.3,
 "last": {
-"edge": 0.0367,
+"edge": -0.0004,
 "fair": 0.37,
-"odds": 200,
-"t": "2026-12-02T21:00:09Z"
+"odds": 170,
+"t": "2026-12-03T00:26:17Z"
 },
 "line": 30,
-"open": true,
+"open": false,
 "player": "Woody Marks",
 "side": "over",
 "source": "live",
@@ -44,10 +44,10 @@
 "gid": "2026_13_KC_LA",
 "hrs_before": 28.2,
 "last": {
-"edge": 0.0358,
-"fair": 0.555,
+"edge": 0.0258,
+"fair": 0.545,
 "odds": -108,
-"t": "2026-12-02T21:00:09Z"
+"t": "2026-12-03T00:26:17Z"
 },
 "line": 60,
 "open": true,
@@ -73,10 +73,10 @@
 "gid": "2026_13_KC_LA",
 "hrs_before": 28.2,
 "last": {
-"edge": 0.0476,
-"fair": 0.555,
-"odds": -103,
-"t": "2026-12-02T21:00:09Z"
+"edge": 0.0212,
+"fair": 0.545,
+"odds": -110,
+"t": "2026-12-03T00:26:17Z"
 },
 "line": 4,
 "open": true,
@@ -102,10 +102,10 @@
 "gid": "2026_13_KC_LA",
 "hrs_before": 30.8,
 "last": {
-"edge": 0.0183,
-"fair": 0.685,
+"edge": 0.0083,
+"fair": 0.675,
 "odds": -200,
-"t": "2026-12-02T21:00:09Z"
+"t": "2026-12-03T00:26:17Z"
 },
 "line": 2,
 "open": true,
