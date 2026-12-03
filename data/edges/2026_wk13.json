@@ -1,10 +1,155 @@
 {
+"2026_13_BUF_NE|Dawson Knox|receptions|2|over": {
+"best": {
+"edge": 0.0302,
+"fair": 0.465,
+"odds": 130,
+"t": "2026-12-03T22:39:58Z"
+},
+"first": {
+"edge": 0.0302,
+"fair": 0.465,
+"odds": 130,
+"t": "2026-12-03T22:39:58Z"
+},
+"gid": "2026_13_BUF_NE",
+"hrs_before": 70.8,
+"last": {
+"edge": 0.0302,
+"fair": 0.465,
+"odds": 130,
+"t": "2026-12-03T22:39:58Z"
+},
+"line": 2,
+"open": true,
+"player": "Dawson Knox",
+"side": "over",
+"source": "live",
+"start": "2026-12-06T21:25:00Z",
+"stat": "receptions"
+},
+"2026_13_CIN_CLE|Ja'Marr Chase|receptions|8|under": {
+"best": {
+"edge": 0.0424,
+"fair": 0.615,
+"odds": -134,
+"t": "2026-12-03T22:39:58Z"
+},
+"first": {
+"edge": 0.0424,
+"fair": 0.615,
+"odds": -134,
+"t": "2026-12-03T22:39:58Z"
+},
+"gid": "2026_13_CIN_CLE",
+"hrs_before": 67.3,
+"last": {
+"edge": 0.0424,
+"fair": 0.615,
+"odds": -134,
+"t": "2026-12-03T22:39:58Z"
+},
+"line": 8,
+"open": true,
+"player": "Ja'Marr Chase",
+"side": "under",
+"source": "live",
+"start": "2026-12-06T18:00:00Z",
+"stat": "receptions"
+},
+"2026_13_HOU_PIT|Jaylen Warren|rushing_yards|70|over": {
+"best": {
+"edge": 0.0378,
+"fair": 0.43,
+"odds": 155,
+"t": "2026-12-03T22:39:58Z"
+},
+"first": {
+"edge": 0.0378,
+"fair": 0.43,
+"odds": 155,
+"t": "2026-12-03T22:39:58Z"
+},
+"gid": "2026_13_HOU_PIT",
+"hrs_before": 74.7,
+"last": {
+"edge": 0.0378,
+"fair": 0.43,
+"odds": 155,
+"t": "2026-12-03T22:39:58Z"
+},
+"line": 70,
+"open": true,
+"player": "Jaylen Warren",
+"side": "over",
+"source": "live",
+"start": "2026-12-07T01:20:00Z",
+"stat": "rushing_yards"
+},
+"2026_13_HOU_PIT|Jaylen Warren|rushing_yards|80|over": {
+"best": {
+"edge": 0.0443,
+"fair": 0.33,
+"odds": 250,
+"t": "2026-12-03T22:39:58Z"
+},
+"first": {
+"edge": 0.0443,
+"fair": 0.33,
+"odds": 250,
+"t": "2026-12-03T22:39:58Z"
+},
+"gid": "2026_13_HOU_PIT",
+"hrs_before": 74.7,
+"last": {
+"edge": 0.0443,
+"fair": 0.33,
+"odds": 250,
+"t": "2026-12-03T22:39:58Z"
+},
+"line": 80,
+"open": true,
+"player": "Jaylen Warren",
+"side": "over",
+"source": "live",
+"start": "2026-12-07T01:20:00Z",
+"stat": "rushing_yards"
+},
+"2026_13_HOU_PIT|Jaylen Warren|rushing_yards|90|over": {
+"best": {
+"edge": 0.0317,
+"fair": 0.24,
+"odds": 380,
+"t": "2026-12-03T22:39:58Z"
+},
+"first": {
+"edge": 0.0317,
+"fair": 0.24,
+"odds": 380,
+"t": "2026-12-03T22:39:58Z"
+},
+"gid": "2026_13_HOU_PIT",
+"hrs_before": 74.7,
+"last": {
+"edge": 0.0317,
+"fair": 0.24,
+"odds": 380,
+"t": "2026-12-03T22:39:58Z"
+},
+"line": 90,
+"open": true,
+"player": "Jaylen Warren",
+"side": "over",
+"source": "live",
+"start": "2026-12-07T01:20:00Z",
+"stat": "rushing_yards"
+},
 "2026_13_HOU_PIT|Woody Marks|rushing_yards|30|over": {
 "best": {
-"edge": 0.0367,
-"fair": 0.37,
-"odds": 200,
-"t": "2026-12-02T21:00:09Z"
+"edge": 0.0396,
+"fair": 0.41,
+"odds": 170,
+"t": "2026-12-03T22:39:58Z"
 },
 "first": {
 "edge": 0.0367,
@@ -15,10 +160,10 @@
 "gid": "2026_13_HOU_PIT",
 "hrs_before": 100.3,
 "last": {
-"edge": 0.0296,
-"fair": 0.4,
+"edge": 0.0396,
+"fair": 0.41,
 "odds": 170,
-"t": "2026-12-03T18:26:06Z"
+"t": "2026-12-03T22:39:58Z"
 },
 "line": 30,
 "open": true,
@@ -44,10 +189,10 @@
 "gid": "2026_13_JAX_CHI",
 "hrs_before": 71.6,
 "last": {
-"edge": 0.0554,
-"fair": 0.57,
-"odds": -106,
-"t": "2026-12-03T18:26:06Z"
+"edge": 0.0155,
+"fair": 0.565,
+"odds": -122,
+"t": "2026-12-03T22:39:58Z"
 },
 "line": 3,
 "open": true,
@@ -79,12 +224,41 @@
 "t": "2026-12-03T18:26:06Z"
 },
 "line": 4,
-"open": true,
+"open": false,
 "player": "Sam Roush",
 "side": "under",
 "source": "live",
 "start": "2026-12-06T18:00:00Z",
 "stat": "receptions"
+},
+"2026_13_KC_LA|Emmett Johnson|rushing_yards|30|over": {
+"best": {
+"edge": 0.0373,
+"fair": 0.345,
+"odds": 225,
+"t": "2026-12-03T22:39:58Z"
+},
+"first": {
+"edge": 0.0373,
+"fair": 0.345,
+"odds": 225,
+"t": "2026-12-03T22:39:58Z"
+},
+"gid": "2026_13_KC_LA",
+"hrs_before": 2.6,
+"last": {
+"edge": 0.0373,
+"fair": 0.345,
+"odds": 225,
+"t": "2026-12-03T22:39:58Z"
+},
+"line": 30,
+"open": true,
+"player": "Emmett Johnson",
+"side": "over",
+"source": "live",
+"start": "2026-12-04T01:15:00Z",
+"stat": "rushing_yards"
 },
 "2026_13_KC_LA|Kenneth Walker III|rushing_yards|60|over": {
 "best": {
@@ -102,13 +276,13 @@
 "gid": "2026_13_KC_LA",
 "hrs_before": 28.2,
 "last": {
-"edge": 0.0081,
-"fair": 0.525,
-"odds": -107,
-"t": "2026-12-03T18:26:06Z"
+"edge": -0.0345,
+"fair": 0.515,
+"odds": -122,
+"t": "2026-12-03T22:39:58Z"
 },
 "line": 60,
-"open": true,
+"open": false,
 "player": "Kenneth Walker III",
 "side": "over",
 "source": "live",
@@ -131,13 +305,13 @@
 "gid": "2026_13_KC_LA",
 "hrs_before": 6.8,
 "last": {
-"edge": 0.0309,
-"fair": 0.235,
-"odds": 390,
-"t": "2026-12-03T18:26:06Z"
+"edge": -0.0023,
+"fair": 0.225,
+"odds": 340,
+"t": "2026-12-03T22:39:58Z"
 },
 "line": 90,
-"open": true,
+"open": false,
 "player": "Kenneth Walker III",
 "side": "over",
 "source": "live",
@@ -160,18 +334,105 @@
 "gid": "2026_13_KC_LA",
 "hrs_before": 28.2,
 "last": {
-"edge": 0.0045,
+"edge": -0.0105,
 "fair": 0.535,
-"odds": -113,
-"t": "2026-12-03T18:26:06Z"
+"odds": -120,
+"t": "2026-12-03T22:39:58Z"
 },
 "line": 4,
-"open": true,
+"open": false,
 "player": "Konata Mumpfield",
 "side": "under",
 "source": "live",
 "start": "2026-12-04T01:15:00Z",
 "stat": "receptions"
+},
+"2026_13_KC_LA|Patrick Mahomes|passing_yards|250|over": {
+"best": {
+"edge": 0.0302,
+"fair": 0.465,
+"odds": 130,
+"t": "2026-12-03T22:39:58Z"
+},
+"first": {
+"edge": 0.0302,
+"fair": 0.465,
+"odds": 130,
+"t": "2026-12-03T22:39:58Z"
+},
+"gid": "2026_13_KC_LA",
+"hrs_before": 2.6,
+"last": {
+"edge": 0.0302,
+"fair": 0.465,
+"odds": 130,
+"t": "2026-12-03T22:39:58Z"
+},
+"line": 250,
+"open": true,
+"player": "Patrick Mahomes",
+"side": "over",
+"source": "live",
+"start": "2026-12-04T01:15:00Z",
+"stat": "passing_yards"
+},
+"2026_13_KC_LA|Patrick Mahomes|passing_yards|275|over": {
+"best": {
+"edge": 0.0309,
+"fair": 0.325,
+"odds": 240,
+"t": "2026-12-03T22:39:58Z"
+},
+"first": {
+"edge": 0.0309,
+"fair": 0.325,
+"odds": 240,
+"t": "2026-12-03T22:39:58Z"
+},
+"gid": "2026_13_KC_LA",
+"hrs_before": 2.6,
+"last": {
+"edge": 0.0309,
+"fair": 0.325,
+"odds": 240,
+"t": "2026-12-03T22:39:58Z"
+},
+"line": 275,
+"open": true,
+"player": "Patrick Mahomes",
+"side": "over",
+"source": "live",
+"start": "2026-12-04T01:15:00Z",
+"stat": "passing_yards"
+},
+"2026_13_KC_LA|Patrick Mahomes|passing_yards|300|over": {
+"best": {
+"edge": 0.0348,
+"fair": 0.22,
+"odds": 440,
+"t": "2026-12-03T22:39:58Z"
+},
+"first": {
+"edge": 0.0348,
+"fair": 0.22,
+"odds": 440,
+"t": "2026-12-03T22:39:58Z"
+},
+"gid": "2026_13_KC_LA",
+"hrs_before": 2.6,
+"last": {
+"edge": 0.0348,
+"fair": 0.22,
+"odds": 440,
+"t": "2026-12-03T22:39:58Z"
+},
+"line": 300,
+"open": true,
+"player": "Patrick Mahomes",
+"side": "over",
+"source": "live",
+"start": "2026-12-04T01:15:00Z",
+"stat": "passing_yards"
 },
 "2026_13_KC_LA|Xavier Smith|receptions|2|under": {
 "best": {
@@ -189,10 +450,10 @@
 "gid": "2026_13_KC_LA",
 "hrs_before": 30.8,
 "last": {
-"edge": -0.016,
+"edge": -0.0217,
 "fair": 0.645,
-"odds": -195,
-"t": "2026-12-03T18:26:06Z"
+"odds": -200,
+"t": "2026-12-03T22:39:58Z"
 },
 "line": 2,
 "open": false,
