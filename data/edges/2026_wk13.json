@@ -15,13 +15,13 @@
 "gid": "2026_13_BUF_NE",
 "hrs_before": 70.8,
 "last": {
-"edge": 0.0052,
-"fair": 0.44,
-"odds": 130,
-"t": "2026-12-04T13:21:40Z"
+"edge": -0.0351,
+"fair": 0.43,
+"odds": 115,
+"t": "2026-12-04T18:26:12Z"
 },
 "line": 2,
-"open": true,
+"open": false,
 "player": "Dawson Knox",
 "side": "over",
 "source": "live",
@@ -44,13 +44,13 @@
 "gid": "2026_13_CAR_MIN",
 "hrs_before": 69.0,
 "last": {
-"edge": 0.0233,
+"edge": -0.0265,
 "fair": 0.495,
-"odds": 112,
-"t": "2026-12-04T13:21:40Z"
+"odds": -109,
+"t": "2026-12-04T18:26:12Z"
 },
 "line": 5,
-"open": true,
+"open": false,
 "player": "Tetairoa McMillan",
 "side": "under",
 "source": "live",
@@ -73,10 +73,10 @@
 "gid": "2026_13_CIN_CLE",
 "hrs_before": 67.3,
 "last": {
-"edge": 0.0424,
+"edge": 0.0182,
 "fair": 0.615,
-"odds": -134,
-"t": "2026-12-04T13:21:40Z"
+"odds": -148,
+"t": "2026-12-04T18:26:12Z"
 },
 "line": 8,
 "open": true,
@@ -102,13 +102,13 @@
 "gid": "2026_13_HOU_PIT",
 "hrs_before": 62.0,
 "last": {
-"edge": 0.0233,
-"fair": 0.495,
-"odds": 112,
-"t": "2026-12-04T13:21:40Z"
+"edge": -0.0142,
+"fair": 0.505,
+"odds": -108,
+"t": "2026-12-04T18:26:12Z"
 },
 "line": 3,
-"open": true,
+"open": false,
 "player": "Germie Bernard",
 "side": "under",
 "source": "live",
@@ -131,13 +131,13 @@
 "gid": "2026_13_HOU_PIT",
 "hrs_before": 62.0,
 "last": {
-"edge": 0.0302,
-"fair": 0.54,
-"odds": -104,
-"t": "2026-12-04T13:21:40Z"
+"edge": -0.0345,
+"fair": 0.525,
+"odds": -127,
+"t": "2026-12-04T18:26:12Z"
 },
 "line": 60,
-"open": true,
+"open": false,
 "player": "Jaylen Warren",
 "side": "over",
 "source": "live",
@@ -160,13 +160,13 @@
 "gid": "2026_13_HOU_PIT",
 "hrs_before": 74.7,
 "last": {
-"edge": 0.0328,
+"edge": -0.006,
 "fair": 0.425,
-"odds": 155,
-"t": "2026-12-04T13:21:40Z"
+"odds": 132,
+"t": "2026-12-04T18:26:12Z"
 },
 "line": 70,
-"open": true,
+"open": false,
 "player": "Jaylen Warren",
 "side": "over",
 "source": "live",
@@ -189,10 +189,10 @@
 "gid": "2026_13_HOU_PIT",
 "hrs_before": 74.7,
 "last": {
-"edge": 0.0401,
-"fair": 0.33,
-"odds": 245,
-"t": "2026-12-04T13:21:40Z"
+"edge": 0.0024,
+"fair": 0.325,
+"odds": 210,
+"t": "2026-12-04T18:26:12Z"
 },
 "line": 80,
 "open": true,
@@ -218,13 +218,13 @@
 "gid": "2026_13_HOU_PIT",
 "hrs_before": 74.7,
 "last": {
-"edge": 0.0367,
-"fair": 0.245,
-"odds": 380,
-"t": "2026-12-04T13:21:40Z"
+"edge": -0.0003,
+"fair": 0.235,
+"odds": 325,
+"t": "2026-12-04T18:26:12Z"
 },
 "line": 90,
-"open": true,
+"open": false,
 "player": "Jaylen Warren",
 "side": "over",
 "source": "live",
@@ -247,13 +247,13 @@
 "gid": "2026_13_HOU_PIT",
 "hrs_before": 100.3,
 "last": {
-"edge": 0.0246,
-"fair": 0.395,
-"odds": 170,
-"t": "2026-12-04T13:21:40Z"
+"edge": -0.0484,
+"fair": 0.4,
+"odds": 123,
+"t": "2026-12-04T18:26:12Z"
 },
 "line": 30,
-"open": true,
+"open": false,
 "player": "Woody Marks",
 "side": "over",
 "source": "live",
@@ -276,13 +276,13 @@
 "gid": "2026_13_JAX_CHI",
 "hrs_before": 71.6,
 "last": {
-"edge": 0.0155,
+"edge": -0.0113,
 "fair": 0.565,
-"odds": -122,
-"t": "2026-12-04T13:21:40Z"
+"odds": -136,
+"t": "2026-12-04T18:26:12Z"
 },
 "line": 3,
-"open": true,
+"open": false,
 "player": "D'Andre Swift",
 "side": "under",
 "source": "live",
@@ -550,6 +550,35 @@
 "start": "2026-12-04T01:15:00Z",
 "stat": "receptions"
 },
+"2026_13_LAC_TB|Emeka Egbuka|receptions|4|under": {
+"best": {
+"edge": 0.0306,
+"fair": 0.475,
+"odds": 125,
+"t": "2026-12-04T18:26:12Z"
+},
+"first": {
+"edge": 0.0306,
+"fair": 0.475,
+"odds": 125,
+"t": "2026-12-04T18:26:12Z"
+},
+"gid": "2026_13_LAC_TB",
+"hrs_before": 47.6,
+"last": {
+"edge": 0.0306,
+"fair": 0.475,
+"odds": 125,
+"t": "2026-12-04T18:26:12Z"
+},
+"line": 4,
+"open": true,
+"player": "Emeka Egbuka",
+"side": "under",
+"source": "live",
+"start": "2026-12-06T18:00:00Z",
+"stat": "receptions"
+},
 "2026_13_PHI_ARI|Darius Cooper|receptions|3|under": {
 "best": {
 "edge": 0.0655,
@@ -572,7 +601,7 @@
 "t": "2026-12-04T13:21:40Z"
 },
 "line": 3,
-"open": true,
+"open": false,
 "player": "Darius Cooper",
 "side": "under",
 "source": "live",
@@ -595,10 +624,10 @@
 "gid": "2026_13_SF_NYG",
 "hrs_before": 54.6,
 "last": {
-"edge": 0.0342,
-"fair": 0.515,
-"odds": 108,
-"t": "2026-12-04T13:21:40Z"
+"edge": 0.0133,
+"fair": 0.485,
+"odds": 112,
+"t": "2026-12-04T18:26:12Z"
 },
 "line": 5,
 "open": true,
