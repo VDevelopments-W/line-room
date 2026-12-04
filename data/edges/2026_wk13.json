@@ -15,15 +15,44 @@
 "gid": "2026_13_BUF_NE",
 "hrs_before": 70.8,
 "last": {
-"edge": 0.0302,
-"fair": 0.465,
+"edge": 0.0252,
+"fair": 0.46,
 "odds": 130,
-"t": "2026-12-03T22:39:58Z"
+"t": "2026-12-04T00:26:11Z"
 },
 "line": 2,
 "open": true,
 "player": "Dawson Knox",
 "side": "over",
+"source": "live",
+"start": "2026-12-06T21:25:00Z",
+"stat": "receptions"
+},
+"2026_13_CAR_MIN|Tetairoa McMillan|receptions|5|under": {
+"best": {
+"edge": 0.0333,
+"fair": 0.505,
+"odds": 112,
+"t": "2026-12-04T00:26:11Z"
+},
+"first": {
+"edge": 0.0333,
+"fair": 0.505,
+"odds": 112,
+"t": "2026-12-04T00:26:11Z"
+},
+"gid": "2026_13_CAR_MIN",
+"hrs_before": 69.0,
+"last": {
+"edge": 0.0333,
+"fair": 0.505,
+"odds": 112,
+"t": "2026-12-04T00:26:11Z"
+},
+"line": 5,
+"open": true,
+"player": "Tetairoa McMillan",
+"side": "under",
 "source": "live",
 "start": "2026-12-06T21:25:00Z",
 "stat": "receptions"
@@ -47,7 +76,7 @@
 "edge": 0.0424,
 "fair": 0.615,
 "odds": -134,
-"t": "2026-12-03T22:39:58Z"
+"t": "2026-12-04T00:26:11Z"
 },
 "line": 8,
 "open": true,
@@ -73,10 +102,10 @@
 "gid": "2026_13_HOU_PIT",
 "hrs_before": 74.7,
 "last": {
-"edge": 0.0378,
-"fair": 0.43,
+"edge": 0.0328,
+"fair": 0.425,
 "odds": 155,
-"t": "2026-12-03T22:39:58Z"
+"t": "2026-12-04T00:26:11Z"
 },
 "line": 70,
 "open": true,
@@ -102,10 +131,10 @@
 "gid": "2026_13_HOU_PIT",
 "hrs_before": 74.7,
 "last": {
-"edge": 0.0443,
-"fair": 0.33,
+"edge": 0.0293,
+"fair": 0.315,
 "odds": 250,
-"t": "2026-12-03T22:39:58Z"
+"t": "2026-12-04T00:26:11Z"
 },
 "line": 80,
 "open": true,
@@ -131,10 +160,10 @@
 "gid": "2026_13_HOU_PIT",
 "hrs_before": 74.7,
 "last": {
-"edge": 0.0317,
-"fair": 0.24,
+"edge": 0.0217,
+"fair": 0.23,
 "odds": 380,
-"t": "2026-12-03T22:39:58Z"
+"t": "2026-12-04T00:26:11Z"
 },
 "line": 90,
 "open": true,
@@ -160,10 +189,10 @@
 "gid": "2026_13_HOU_PIT",
 "hrs_before": 100.3,
 "last": {
-"edge": 0.0396,
-"fair": 0.41,
+"edge": 0.0346,
+"fair": 0.405,
 "odds": 170,
-"t": "2026-12-03T22:39:58Z"
+"t": "2026-12-04T00:26:11Z"
 },
 "line": 30,
 "open": true,
@@ -189,10 +218,10 @@
 "gid": "2026_13_JAX_CHI",
 "hrs_before": 71.6,
 "last": {
-"edge": 0.0155,
-"fair": 0.565,
+"edge": 0.0205,
+"fair": 0.57,
 "odds": -122,
-"t": "2026-12-03T22:39:58Z"
+"t": "2026-12-04T00:26:11Z"
 },
 "line": 3,
 "open": true,
@@ -247,10 +276,10 @@
 "gid": "2026_13_KC_LA",
 "hrs_before": 2.6,
 "last": {
-"edge": 0.0373,
-"fair": 0.345,
+"edge": 0.0273,
+"fair": 0.335,
 "odds": 225,
-"t": "2026-12-03T22:39:58Z"
+"t": "2026-12-04T00:26:11Z"
 },
 "line": 30,
 "open": true,
@@ -276,10 +305,10 @@
 "gid": "2026_13_KC_LA",
 "hrs_before": 28.2,
 "last": {
-"edge": -0.0345,
-"fair": 0.515,
+"edge": -0.0245,
+"fair": 0.525,
 "odds": -122,
-"t": "2026-12-03T22:39:58Z"
+"t": "2026-12-04T00:26:11Z"
 },
 "line": 60,
 "open": false,
@@ -305,13 +334,13 @@
 "gid": "2026_13_KC_LA",
 "hrs_before": 6.8,
 "last": {
-"edge": -0.0023,
-"fair": 0.225,
+"edge": 0.0077,
+"fair": 0.235,
 "odds": 340,
-"t": "2026-12-03T22:39:58Z"
+"t": "2026-12-04T00:26:11Z"
 },
 "line": 90,
-"open": false,
+"open": true,
 "player": "Kenneth Walker III",
 "side": "over",
 "source": "live",
@@ -334,10 +363,10 @@
 "gid": "2026_13_KC_LA",
 "hrs_before": 28.2,
 "last": {
-"edge": -0.0105,
-"fair": 0.535,
+"edge": -0.0205,
+"fair": 0.525,
 "odds": -120,
-"t": "2026-12-03T22:39:58Z"
+"t": "2026-12-04T00:26:11Z"
 },
 "line": 4,
 "open": false,
@@ -363,10 +392,10 @@
 "gid": "2026_13_KC_LA",
 "hrs_before": 2.6,
 "last": {
-"edge": 0.0302,
-"fair": 0.465,
+"edge": 0.0102,
+"fair": 0.445,
 "odds": 130,
-"t": "2026-12-03T22:39:58Z"
+"t": "2026-12-04T00:26:11Z"
 },
 "line": 250,
 "open": true,
@@ -395,7 +424,7 @@
 "edge": 0.0309,
 "fair": 0.325,
 "odds": 240,
-"t": "2026-12-03T22:39:58Z"
+"t": "2026-12-04T00:26:11Z"
 },
 "line": 275,
 "open": true,
@@ -421,13 +450,13 @@
 "gid": "2026_13_KC_LA",
 "hrs_before": 2.6,
 "last": {
-"edge": 0.0348,
-"fair": 0.22,
+"edge": -0.0002,
+"fair": 0.185,
 "odds": 440,
-"t": "2026-12-03T22:39:58Z"
+"t": "2026-12-04T00:26:11Z"
 },
 "line": 300,
-"open": true,
+"open": false,
 "player": "Patrick Mahomes",
 "side": "over",
 "source": "live",
@@ -453,7 +482,7 @@
 "edge": -0.0217,
 "fair": 0.645,
 "odds": -200,
-"t": "2026-12-03T22:39:58Z"
+"t": "2026-12-04T00:26:11Z"
 },
 "line": 2,
 "open": false,
