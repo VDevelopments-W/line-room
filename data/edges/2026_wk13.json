@@ -15,10 +15,10 @@
 "gid": "2026_13_BUF_NE",
 "hrs_before": 70.8,
 "last": {
-"edge": 0.0252,
-"fair": 0.46,
+"edge": 0.0102,
+"fair": 0.445,
 "odds": 130,
-"t": "2026-12-04T00:26:11Z"
+"t": "2026-12-04T11:21:14Z"
 },
 "line": 2,
 "open": true,
@@ -44,10 +44,10 @@
 "gid": "2026_13_CAR_MIN",
 "hrs_before": 69.0,
 "last": {
-"edge": 0.0333,
-"fair": 0.505,
+"edge": 0.0233,
+"fair": 0.495,
 "odds": 112,
-"t": "2026-12-04T00:26:11Z"
+"t": "2026-12-04T11:21:14Z"
 },
 "line": 5,
 "open": true,
@@ -76,7 +76,7 @@
 "edge": 0.0424,
 "fair": 0.615,
 "odds": -134,
-"t": "2026-12-04T00:26:11Z"
+"t": "2026-12-04T11:21:14Z"
 },
 "line": 8,
 "open": true,
@@ -85,6 +85,64 @@
 "source": "live",
 "start": "2026-12-06T18:00:00Z",
 "stat": "receptions"
+},
+"2026_13_HOU_PIT|Germie Bernard|receptions|3|under": {
+"best": {
+"edge": 0.0383,
+"fair": 0.51,
+"odds": 112,
+"t": "2026-12-04T11:21:14Z"
+},
+"first": {
+"edge": 0.0383,
+"fair": 0.51,
+"odds": 112,
+"t": "2026-12-04T11:21:14Z"
+},
+"gid": "2026_13_HOU_PIT",
+"hrs_before": 62.0,
+"last": {
+"edge": 0.0383,
+"fair": 0.51,
+"odds": 112,
+"t": "2026-12-04T11:21:14Z"
+},
+"line": 3,
+"open": true,
+"player": "Germie Bernard",
+"side": "under",
+"source": "live",
+"start": "2026-12-07T01:20:00Z",
+"stat": "receptions"
+},
+"2026_13_HOU_PIT|Jaylen Warren|rushing_yards|60|over": {
+"best": {
+"edge": 0.0302,
+"fair": 0.54,
+"odds": -104,
+"t": "2026-12-04T11:21:14Z"
+},
+"first": {
+"edge": 0.0302,
+"fair": 0.54,
+"odds": -104,
+"t": "2026-12-04T11:21:14Z"
+},
+"gid": "2026_13_HOU_PIT",
+"hrs_before": 62.0,
+"last": {
+"edge": 0.0302,
+"fair": 0.54,
+"odds": -104,
+"t": "2026-12-04T11:21:14Z"
+},
+"line": 60,
+"open": true,
+"player": "Jaylen Warren",
+"side": "over",
+"source": "live",
+"start": "2026-12-07T01:20:00Z",
+"stat": "rushing_yards"
 },
 "2026_13_HOU_PIT|Jaylen Warren|rushing_yards|70|over": {
 "best": {
@@ -105,7 +163,7 @@
 "edge": 0.0328,
 "fair": 0.425,
 "odds": 155,
-"t": "2026-12-04T00:26:11Z"
+"t": "2026-12-04T11:21:14Z"
 },
 "line": 70,
 "open": true,
@@ -131,10 +189,10 @@
 "gid": "2026_13_HOU_PIT",
 "hrs_before": 74.7,
 "last": {
-"edge": 0.0293,
-"fair": 0.315,
-"odds": 250,
-"t": "2026-12-04T00:26:11Z"
+"edge": 0.0401,
+"fair": 0.33,
+"odds": 245,
+"t": "2026-12-04T11:21:14Z"
 },
 "line": 80,
 "open": true,
@@ -146,10 +204,10 @@
 },
 "2026_13_HOU_PIT|Jaylen Warren|rushing_yards|90|over": {
 "best": {
-"edge": 0.0317,
-"fair": 0.24,
+"edge": 0.0367,
+"fair": 0.245,
 "odds": 380,
-"t": "2026-12-03T22:39:58Z"
+"t": "2026-12-04T11:21:14Z"
 },
 "first": {
 "edge": 0.0317,
@@ -160,10 +218,10 @@
 "gid": "2026_13_HOU_PIT",
 "hrs_before": 74.7,
 "last": {
-"edge": 0.0217,
-"fair": 0.23,
+"edge": 0.0367,
+"fair": 0.245,
 "odds": 380,
-"t": "2026-12-04T00:26:11Z"
+"t": "2026-12-04T11:21:14Z"
 },
 "line": 90,
 "open": true,
@@ -189,10 +247,10 @@
 "gid": "2026_13_HOU_PIT",
 "hrs_before": 100.3,
 "last": {
-"edge": 0.0346,
-"fair": 0.405,
+"edge": 0.0246,
+"fair": 0.395,
 "odds": 170,
-"t": "2026-12-04T00:26:11Z"
+"t": "2026-12-04T11:21:14Z"
 },
 "line": 30,
 "open": true,
@@ -218,10 +276,10 @@
 "gid": "2026_13_JAX_CHI",
 "hrs_before": 71.6,
 "last": {
-"edge": 0.0205,
-"fair": 0.57,
+"edge": 0.0155,
+"fair": 0.565,
 "odds": -122,
-"t": "2026-12-04T00:26:11Z"
+"t": "2026-12-04T11:21:14Z"
 },
 "line": 3,
 "open": true,
@@ -490,6 +548,64 @@
 "side": "under",
 "source": "live",
 "start": "2026-12-04T01:15:00Z",
+"stat": "receptions"
+},
+"2026_13_PHI_ARI|Darius Cooper|receptions|3|under": {
+"best": {
+"edge": 0.0655,
+"fair": 0.615,
+"odds": -122,
+"t": "2026-12-04T11:21:14Z"
+},
+"first": {
+"edge": 0.0655,
+"fair": 0.615,
+"odds": -122,
+"t": "2026-12-04T11:21:14Z"
+},
+"gid": "2026_13_PHI_ARI",
+"hrs_before": 57.7,
+"last": {
+"edge": 0.0655,
+"fair": 0.615,
+"odds": -122,
+"t": "2026-12-04T11:21:14Z"
+},
+"line": 3,
+"open": true,
+"player": "Darius Cooper",
+"side": "under",
+"source": "live",
+"start": "2026-12-06T21:05:00Z",
+"stat": "receptions"
+},
+"2026_13_SF_NYG|Isaiah Likely|receptions|5|under": {
+"best": {
+"edge": 0.0342,
+"fair": 0.515,
+"odds": 108,
+"t": "2026-12-04T11:21:14Z"
+},
+"first": {
+"edge": 0.0342,
+"fair": 0.515,
+"odds": 108,
+"t": "2026-12-04T11:21:14Z"
+},
+"gid": "2026_13_SF_NYG",
+"hrs_before": 54.6,
+"last": {
+"edge": 0.0342,
+"fair": 0.515,
+"odds": 108,
+"t": "2026-12-04T11:21:14Z"
+},
+"line": 5,
+"open": true,
+"player": "Isaiah Likely",
+"side": "under",
+"source": "live",
+"start": "2026-12-06T18:00:00Z",
 "stat": "receptions"
 }
 }
