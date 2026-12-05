@@ -18,7 +18,7 @@
 "edge": 0.035,
 "fair": 0.635,
 "odds": -150,
-"t": "2026-12-05T00:26:09Z"
+"t": "2026-12-05T03:09:03Z"
 },
 "line": 4,
 "open": true,
@@ -44,10 +44,10 @@
 "gid": "2026_13_BUF_NE",
 "hrs_before": 70.8,
 "last": {
-"edge": -0.038,
-"fair": 0.425,
+"edge": -0.033,
+"fair": 0.43,
 "odds": 116,
-"t": "2026-12-05T00:26:09Z"
+"t": "2026-12-05T03:09:03Z"
 },
 "line": 2,
 "open": false,
@@ -76,7 +76,7 @@
 "edge": -0.0463,
 "fair": 0.495,
 "odds": -118,
-"t": "2026-12-05T00:26:09Z"
+"t": "2026-12-05T03:09:03Z"
 },
 "line": 5,
 "open": false,
@@ -134,7 +134,7 @@
 "edge": -0.0192,
 "fair": 0.5,
 "odds": -108,
-"t": "2026-12-05T00:26:09Z"
+"t": "2026-12-05T03:09:03Z"
 },
 "line": 3,
 "open": false,
@@ -143,6 +143,35 @@
 "source": "live",
 "start": "2026-12-07T01:20:00Z",
 "stat": "receptions"
+},
+"2026_13_HOU_PIT|Jaylen Warren|carries|17|over": {
+"best": {
+"edge": 0.0352,
+"fair": 0.545,
+"odds": -104,
+"t": "2026-12-05T03:09:03Z"
+},
+"first": {
+"edge": 0.0352,
+"fair": 0.545,
+"odds": -104,
+"t": "2026-12-05T03:09:03Z"
+},
+"gid": "2026_13_HOU_PIT",
+"hrs_before": 46.2,
+"last": {
+"edge": 0.0352,
+"fair": 0.545,
+"odds": -104,
+"t": "2026-12-05T03:09:03Z"
+},
+"line": 17,
+"open": true,
+"player": "Jaylen Warren",
+"side": "over",
+"source": "live",
+"start": "2026-12-07T01:20:00Z",
+"stat": "carries"
 },
 "2026_13_HOU_PIT|Jaylen Warren|rushing_yards|60|over": {
 "best": {
@@ -160,10 +189,10 @@
 "gid": "2026_13_HOU_PIT",
 "hrs_before": 62.0,
 "last": {
-"edge": -0.0345,
+"edge": -0.0055,
 "fair": 0.525,
-"odds": -127,
-"t": "2026-12-05T00:26:09Z"
+"odds": -113,
+"t": "2026-12-05T03:09:03Z"
 },
 "line": 60,
 "open": false,
@@ -189,10 +218,10 @@
 "gid": "2026_13_HOU_PIT",
 "hrs_before": 74.7,
 "last": {
-"edge": -0.0342,
-"fair": 0.395,
-"odds": 133,
-"t": "2026-12-05T00:26:09Z"
+"edge": -0.0032,
+"fair": 0.405,
+"odds": 145,
+"t": "2026-12-05T03:09:03Z"
 },
 "line": 70,
 "open": false,
@@ -218,13 +247,13 @@
 "gid": "2026_13_HOU_PIT",
 "hrs_before": 74.7,
 "last": {
-"edge": -0.0076,
+"edge": 0.012,
 "fair": 0.315,
-"odds": 210,
-"t": "2026-12-05T00:26:09Z"
+"odds": 230,
+"t": "2026-12-05T03:09:03Z"
 },
 "line": 80,
-"open": false,
+"open": true,
 "player": "Jaylen Warren",
 "side": "over",
 "source": "live",
@@ -247,13 +276,13 @@
 "gid": "2026_13_HOU_PIT",
 "hrs_before": 74.7,
 "last": {
-"edge": -0.0103,
+"edge": 0.0076,
 "fair": 0.225,
-"odds": 325,
-"t": "2026-12-05T00:26:09Z"
+"odds": 360,
+"t": "2026-12-05T03:09:03Z"
 },
 "line": 90,
-"open": false,
+"open": true,
 "player": "Jaylen Warren",
 "side": "over",
 "source": "live",
@@ -276,10 +305,10 @@
 "gid": "2026_13_HOU_PIT",
 "hrs_before": 51.7,
 "last": {
-"edge": -0.0195,
-"fair": 0.53,
-"odds": -122,
-"t": "2026-12-05T00:26:09Z"
+"edge": -0.0406,
+"fair": 0.515,
+"odds": -125,
+"t": "2026-12-05T03:09:03Z"
 },
 "line": 3,
 "open": false,
@@ -305,10 +334,10 @@
 "gid": "2026_13_HOU_PIT",
 "hrs_before": 100.3,
 "last": {
-"edge": -0.0194,
+"edge": -0.006,
 "fair": 0.425,
-"odds": 125,
-"t": "2026-12-05T00:26:09Z"
+"odds": 132,
+"t": "2026-12-05T03:09:03Z"
 },
 "line": 30,
 "open": false,
@@ -334,10 +363,10 @@
 "gid": "2026_13_JAX_CHI",
 "hrs_before": 41.6,
 "last": {
-"edge": 0.0313,
-"fair": 0.22,
-"odds": 430,
-"t": "2026-12-05T00:26:09Z"
+"edge": 0.0298,
+"fair": 0.215,
+"odds": 440,
+"t": "2026-12-05T03:09:03Z"
 },
 "line": 275,
 "open": true,
@@ -363,10 +392,10 @@
 "gid": "2026_13_JAX_CHI",
 "hrs_before": 71.6,
 "last": {
-"edge": 0.0017,
-"fair": 0.565,
-"odds": -129,
-"t": "2026-12-05T00:26:09Z"
+"edge": 0.0005,
+"fair": 0.56,
+"odds": -127,
+"t": "2026-12-05T03:09:03Z"
 },
 "line": 3,
 "open": true,
@@ -653,10 +682,10 @@
 "gid": "2026_13_LAC_TB",
 "hrs_before": 47.6,
 "last": {
-"edge": 0.0105,
-"fair": 0.465,
+"edge": 0.0005,
+"fair": 0.455,
 "odds": 120,
-"t": "2026-12-05T00:26:09Z"
+"t": "2026-12-05T03:09:03Z"
 },
 "line": 4,
 "open": true,
@@ -711,10 +740,10 @@
 "gid": "2026_13_SF_NYG",
 "hrs_before": 54.6,
 "last": {
-"edge": -0.0123,
-"fair": 0.455,
+"edge": -0.0173,
+"fair": 0.45,
 "odds": 114,
-"t": "2026-12-05T00:26:09Z"
+"t": "2026-12-05T03:09:03Z"
 },
 "line": 5,
 "open": false,
