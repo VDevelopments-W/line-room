@@ -1,4 +1,33 @@
 {
+"2026_13_BUF_NE|Dalton Kincaid|receptions|4|under": {
+"best": {
+"edge": 0.035,
+"fair": 0.635,
+"odds": -150,
+"t": "2026-12-05T00:26:09Z"
+},
+"first": {
+"edge": 0.035,
+"fair": 0.635,
+"odds": -150,
+"t": "2026-12-05T00:26:09Z"
+},
+"gid": "2026_13_BUF_NE",
+"hrs_before": 45.0,
+"last": {
+"edge": 0.035,
+"fair": 0.635,
+"odds": -150,
+"t": "2026-12-05T00:26:09Z"
+},
+"line": 4,
+"open": true,
+"player": "Dalton Kincaid",
+"side": "under",
+"source": "live",
+"start": "2026-12-06T21:25:00Z",
+"stat": "receptions"
+},
 "2026_13_BUF_NE|Dawson Knox|receptions|2|over": {
 "best": {
 "edge": 0.0302,
@@ -18,7 +47,7 @@
 "edge": -0.038,
 "fair": 0.425,
 "odds": 116,
-"t": "2026-12-04T21:35:47Z"
+"t": "2026-12-05T00:26:09Z"
 },
 "line": 2,
 "open": false,
@@ -44,10 +73,10 @@
 "gid": "2026_13_CAR_MIN",
 "hrs_before": 69.0,
 "last": {
-"edge": -0.0442,
+"edge": -0.0463,
 "fair": 0.495,
-"odds": -117,
-"t": "2026-12-04T21:35:47Z"
+"odds": -118,
+"t": "2026-12-05T00:26:09Z"
 },
 "line": 5,
 "open": false,
@@ -102,10 +131,10 @@
 "gid": "2026_13_HOU_PIT",
 "hrs_before": 62.0,
 "last": {
-"edge": -0.0142,
-"fair": 0.505,
+"edge": -0.0192,
+"fair": 0.5,
 "odds": -108,
-"t": "2026-12-04T21:35:47Z"
+"t": "2026-12-05T00:26:09Z"
 },
 "line": 3,
 "open": false,
@@ -134,7 +163,7 @@
 "edge": -0.0345,
 "fair": 0.525,
 "odds": -127,
-"t": "2026-12-04T21:35:47Z"
+"t": "2026-12-05T00:26:09Z"
 },
 "line": 60,
 "open": false,
@@ -160,10 +189,10 @@
 "gid": "2026_13_HOU_PIT",
 "hrs_before": 74.7,
 "last": {
-"edge": -0.036,
+"edge": -0.0342,
 "fair": 0.395,
-"odds": 132,
-"t": "2026-12-04T21:35:47Z"
+"odds": 133,
+"t": "2026-12-05T00:26:09Z"
 },
 "line": 70,
 "open": false,
@@ -189,10 +218,10 @@
 "gid": "2026_13_HOU_PIT",
 "hrs_before": 74.7,
 "last": {
-"edge": -0.0176,
-"fair": 0.305,
+"edge": -0.0076,
+"fair": 0.315,
 "odds": 210,
-"t": "2026-12-04T21:35:47Z"
+"t": "2026-12-05T00:26:09Z"
 },
 "line": 80,
 "open": false,
@@ -221,7 +250,7 @@
 "edge": -0.0103,
 "fair": 0.225,
 "odds": 325,
-"t": "2026-12-04T21:35:47Z"
+"t": "2026-12-05T00:26:09Z"
 },
 "line": 90,
 "open": false,
@@ -247,13 +276,13 @@
 "gid": "2026_13_HOU_PIT",
 "hrs_before": 51.7,
 "last": {
-"edge": 0.0577,
-"fair": 0.525,
-"odds": 114,
-"t": "2026-12-04T21:35:47Z"
+"edge": -0.0195,
+"fair": 0.53,
+"odds": -122,
+"t": "2026-12-05T00:26:09Z"
 },
 "line": 3,
-"open": true,
+"open": false,
 "player": "Tank Dell",
 "side": "under",
 "source": "live",
@@ -276,10 +305,10 @@
 "gid": "2026_13_HOU_PIT",
 "hrs_before": 100.3,
 "last": {
-"edge": -0.0534,
-"fair": 0.395,
-"odds": 123,
-"t": "2026-12-04T21:35:47Z"
+"edge": -0.0194,
+"fair": 0.425,
+"odds": 125,
+"t": "2026-12-05T00:26:09Z"
 },
 "line": 30,
 "open": false,
@@ -288,6 +317,35 @@
 "source": "live",
 "start": "2026-12-07T01:20:00Z",
 "stat": "rushing_yards"
+},
+"2026_13_JAX_CHI|Caleb Williams|passing_yards|275|over": {
+"best": {
+"edge": 0.0313,
+"fair": 0.22,
+"odds": 430,
+"t": "2026-12-05T00:26:09Z"
+},
+"first": {
+"edge": 0.0313,
+"fair": 0.22,
+"odds": 430,
+"t": "2026-12-05T00:26:09Z"
+},
+"gid": "2026_13_JAX_CHI",
+"hrs_before": 41.6,
+"last": {
+"edge": 0.0313,
+"fair": 0.22,
+"odds": 430,
+"t": "2026-12-05T00:26:09Z"
+},
+"line": 275,
+"open": true,
+"player": "Caleb Williams",
+"side": "over",
+"source": "live",
+"start": "2026-12-06T18:00:00Z",
+"stat": "passing_yards"
 },
 "2026_13_JAX_CHI|D'Andre Swift|receptions|3|under": {
 "best": {
@@ -305,13 +363,13 @@
 "gid": "2026_13_JAX_CHI",
 "hrs_before": 71.6,
 "last": {
-"edge": -0.0002,
+"edge": 0.0017,
 "fair": 0.565,
-"odds": -130,
-"t": "2026-12-04T21:35:47Z"
+"odds": -129,
+"t": "2026-12-05T00:26:09Z"
 },
 "line": 3,
-"open": false,
+"open": true,
 "player": "D'Andre Swift",
 "side": "under",
 "source": "live",
@@ -595,10 +653,10 @@
 "gid": "2026_13_LAC_TB",
 "hrs_before": 47.6,
 "last": {
-"edge": 0.0005,
-"fair": 0.455,
+"edge": 0.0105,
+"fair": 0.465,
 "odds": 120,
-"t": "2026-12-04T21:35:47Z"
+"t": "2026-12-05T00:26:09Z"
 },
 "line": 4,
 "open": true,
@@ -653,10 +711,10 @@
 "gid": "2026_13_SF_NYG",
 "hrs_before": 54.6,
 "last": {
-"edge": 0.0133,
-"fair": 0.485,
-"odds": 112,
-"t": "2026-12-04T18:26:12Z"
+"edge": -0.0123,
+"fair": 0.455,
+"odds": 114,
+"t": "2026-12-05T00:26:09Z"
 },
 "line": 5,
 "open": false,
