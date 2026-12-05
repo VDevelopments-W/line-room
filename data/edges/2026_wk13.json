@@ -15,10 +15,10 @@
 "gid": "2026_13_BUF_NE",
 "hrs_before": 45.0,
 "last": {
-"edge": 0.035,
+"edge": 0.0124,
 "fair": 0.635,
-"odds": -150,
-"t": "2026-12-05T12:05:07Z"
+"odds": -165,
+"t": "2026-12-05T18:26:05Z"
 },
 "line": 4,
 "open": true,
@@ -44,10 +44,10 @@
 "gid": "2026_13_BUF_NE",
 "hrs_before": 70.8,
 "last": {
-"edge": -0.038,
-"fair": 0.425,
-"odds": 116,
-"t": "2026-12-05T12:05:07Z"
+"edge": -0.0451,
+"fair": 0.42,
+"odds": 115,
+"t": "2026-12-05T18:26:05Z"
 },
 "line": 2,
 "open": false,
@@ -73,10 +73,10 @@
 "gid": "2026_13_CAR_MIN",
 "hrs_before": 69.0,
 "last": {
-"edge": -0.0463,
+"edge": -0.0377,
 "fair": 0.495,
-"odds": -118,
-"t": "2026-12-05T12:05:07Z"
+"odds": -114,
+"t": "2026-12-05T18:26:05Z"
 },
 "line": 5,
 "open": false,
@@ -131,13 +131,13 @@
 "gid": "2026_13_CIN_CLE",
 "hrs_before": 29.9,
 "last": {
-"edge": 0.0315,
-"fair": 0.33,
-"odds": 235,
-"t": "2026-12-05T12:05:07Z"
+"edge": -0.0104,
+"fair": 0.36,
+"odds": 170,
+"t": "2026-12-05T18:26:05Z"
 },
 "line": 3,
-"open": true,
+"open": false,
 "player": "Jerry Jeudy",
 "side": "over",
 "source": "live",
@@ -163,7 +163,7 @@
 "edge": -0.0142,
 "fair": 0.505,
 "odds": -108,
-"t": "2026-12-05T12:05:07Z"
+"t": "2026-12-05T18:26:05Z"
 },
 "line": 3,
 "open": false,
@@ -189,10 +189,10 @@
 "gid": "2026_13_HOU_PIT",
 "hrs_before": 46.2,
 "last": {
-"edge": 0.0252,
+"edge": 0.0045,
 "fair": 0.535,
-"odds": -104,
-"t": "2026-12-05T12:05:07Z"
+"odds": -113,
+"t": "2026-12-05T18:26:05Z"
 },
 "line": 17,
 "open": true,
@@ -218,10 +218,10 @@
 "gid": "2026_13_HOU_PIT",
 "hrs_before": 62.0,
 "last": {
-"edge": 0.0045,
+"edge": 0.0135,
 "fair": 0.535,
-"odds": -113,
-"t": "2026-12-05T12:05:07Z"
+"odds": -109,
+"t": "2026-12-05T18:26:05Z"
 },
 "line": 60,
 "open": true,
@@ -247,13 +247,13 @@
 "gid": "2026_13_HOU_PIT",
 "hrs_before": 74.7,
 "last": {
-"edge": -0.0032,
+"edge": 0.0128,
 "fair": 0.405,
-"odds": 145,
-"t": "2026-12-05T12:05:07Z"
+"odds": 155,
+"t": "2026-12-05T18:26:05Z"
 },
 "line": 70,
-"open": false,
+"open": true,
 "player": "Jaylen Warren",
 "side": "over",
 "source": "live",
@@ -276,10 +276,10 @@
 "gid": "2026_13_HOU_PIT",
 "hrs_before": 74.7,
 "last": {
-"edge": 0.002,
+"edge": 0.0151,
 "fair": 0.305,
-"odds": 230,
-"t": "2026-12-05T12:05:07Z"
+"odds": 245,
+"t": "2026-12-05T18:26:05Z"
 },
 "line": 80,
 "open": true,
@@ -305,10 +305,10 @@
 "gid": "2026_13_HOU_PIT",
 "hrs_before": 74.7,
 "last": {
-"edge": 0.0076,
+"edge": 0.0167,
 "fair": 0.225,
-"odds": 360,
-"t": "2026-12-05T12:05:07Z"
+"odds": 380,
+"t": "2026-12-05T18:26:05Z"
 },
 "line": 90,
 "open": true,
@@ -334,10 +334,10 @@
 "gid": "2026_13_HOU_PIT",
 "hrs_before": 51.7,
 "last": {
-"edge": -0.0406,
-"fair": 0.515,
-"odds": -125,
-"t": "2026-12-05T12:05:07Z"
+"edge": -0.0545,
+"fair": 0.505,
+"odds": -127,
+"t": "2026-12-05T18:26:05Z"
 },
 "line": 3,
 "open": false,
@@ -363,13 +363,13 @@
 "gid": "2026_13_HOU_PIT",
 "hrs_before": 100.3,
 "last": {
-"edge": -0.011,
-"fair": 0.42,
-"odds": 132,
-"t": "2026-12-05T12:05:07Z"
+"edge": 0.0048,
+"fair": 0.425,
+"odds": 138,
+"t": "2026-12-05T18:26:05Z"
 },
 "line": 30,
-"open": false,
+"open": true,
 "player": "Woody Marks",
 "side": "over",
 "source": "live",
@@ -392,10 +392,10 @@
 "gid": "2026_13_JAX_CHI",
 "hrs_before": 41.6,
 "last": {
-"edge": 0.0298,
+"edge": 0.015,
 "fair": 0.215,
-"odds": 440,
-"t": "2026-12-05T12:05:07Z"
+"odds": 400,
+"t": "2026-12-05T18:26:05Z"
 },
 "line": 275,
 "open": true,
@@ -424,7 +424,7 @@
 "edge": 0.0055,
 "fair": 0.565,
 "odds": -127,
-"t": "2026-12-05T12:05:07Z"
+"t": "2026-12-05T18:26:05Z"
 },
 "line": 3,
 "open": true,
@@ -711,17 +711,46 @@
 "gid": "2026_13_LAC_TB",
 "hrs_before": 47.6,
 "last": {
-"edge": 0.0105,
+"edge": -0.0424,
 "fair": 0.465,
-"odds": 120,
-"t": "2026-12-05T12:05:07Z"
+"odds": -103,
+"t": "2026-12-05T18:26:05Z"
 },
 "line": 4,
-"open": true,
+"open": false,
 "player": "Emeka Egbuka",
 "side": "under",
 "source": "live",
 "start": "2026-12-06T18:00:00Z",
+"stat": "receptions"
+},
+"2026_13_PHI_ARI|Darius Cooper|receptions|2|under": {
+"best": {
+"edge": 0.0452,
+"fair": 0.39,
+"odds": 190,
+"t": "2026-12-05T18:26:05Z"
+},
+"first": {
+"edge": 0.0452,
+"fair": 0.39,
+"odds": 190,
+"t": "2026-12-05T18:26:05Z"
+},
+"gid": "2026_13_PHI_ARI",
+"hrs_before": 26.6,
+"last": {
+"edge": 0.0452,
+"fair": 0.39,
+"odds": 190,
+"t": "2026-12-05T18:26:05Z"
+},
+"line": 2,
+"open": true,
+"player": "Darius Cooper",
+"side": "under",
+"source": "live",
+"start": "2026-12-06T21:05:00Z",
 "stat": "receptions"
 },
 "2026_13_PHI_ARI|Darius Cooper|receptions|3|under": {
@@ -753,6 +782,35 @@
 "start": "2026-12-06T21:05:00Z",
 "stat": "receptions"
 },
+"2026_13_SF_NYG|Devin Singletary|carries|18|over": {
+"best": {
+"edge": 0.0336,
+"fair": 0.29,
+"odds": 290,
+"t": "2026-12-05T18:26:05Z"
+},
+"first": {
+"edge": 0.0336,
+"fair": 0.29,
+"odds": 290,
+"t": "2026-12-05T18:26:05Z"
+},
+"gid": "2026_13_SF_NYG",
+"hrs_before": 23.6,
+"last": {
+"edge": 0.0336,
+"fair": 0.29,
+"odds": 290,
+"t": "2026-12-05T18:26:05Z"
+},
+"line": 18,
+"open": true,
+"player": "Devin Singletary",
+"side": "over",
+"source": "live",
+"start": "2026-12-06T18:00:00Z",
+"stat": "carries"
+},
 "2026_13_SF_NYG|Isaiah Likely|receptions|5|under": {
 "best": {
 "edge": 0.0342,
@@ -769,10 +827,10 @@
 "gid": "2026_13_SF_NYG",
 "hrs_before": 54.6,
 "last": {
-"edge": -0.0123,
-"fair": 0.455,
-"odds": 114,
-"t": "2026-12-05T12:05:07Z"
+"edge": -0.0358,
+"fair": 0.445,
+"odds": 108,
+"t": "2026-12-05T18:26:05Z"
 },
 "line": 5,
 "open": false,
