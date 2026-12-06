@@ -18,7 +18,7 @@
 "edge": 0.0124,
 "fair": 0.635,
 "odds": -165,
-"t": "2026-12-06T16:26:07Z"
+"t": "2026-12-06T17:25:57Z"
 },
 "line": 4,
 "open": true,
@@ -47,7 +47,7 @@
 "edge": -0.0495,
 "fair": 0.405,
 "odds": 120,
-"t": "2026-12-06T16:26:07Z"
+"t": "2026-12-06T17:25:57Z"
 },
 "line": 2,
 "open": false,
@@ -76,7 +76,7 @@
 "edge": -0.0355,
 "fair": 0.495,
 "odds": -113,
-"t": "2026-12-06T16:26:07Z"
+"t": "2026-12-06T17:25:57Z"
 },
 "line": 5,
 "open": false,
@@ -84,6 +84,35 @@
 "side": "under",
 "source": "live",
 "start": "2026-12-06T21:25:00Z",
+"stat": "receptions"
+},
+"2026_13_CIN_CLE|Harold Fannin Jr.|receptions|4|under": {
+"best": {
+"edge": 0.0348,
+"fair": 0.525,
+"odds": 104,
+"t": "2026-12-06T17:25:57Z"
+},
+"first": {
+"edge": 0.0348,
+"fair": 0.525,
+"odds": 104,
+"t": "2026-12-06T17:25:57Z"
+},
+"gid": "2026_13_CIN_CLE",
+"hrs_before": 0.6,
+"last": {
+"edge": 0.0348,
+"fair": 0.525,
+"odds": 104,
+"t": "2026-12-06T17:25:57Z"
+},
+"line": 4,
+"open": true,
+"player": "Harold Fannin Jr.",
+"side": "under",
+"source": "live",
+"start": "2026-12-06T18:00:00Z",
 "stat": "receptions"
 },
 "2026_13_CIN_CLE|Ja'Marr Chase|receptions|8|under": {
@@ -115,6 +144,35 @@
 "start": "2026-12-06T18:00:00Z",
 "stat": "receptions"
 },
+"2026_13_CIN_CLE|Jerry Jeudy|receptions|2|under": {
+"best": {
+"edge": 0.0363,
+"fair": 0.495,
+"odds": 118,
+"t": "2026-12-06T17:25:57Z"
+},
+"first": {
+"edge": 0.0363,
+"fair": 0.495,
+"odds": 118,
+"t": "2026-12-06T17:25:57Z"
+},
+"gid": "2026_13_CIN_CLE",
+"hrs_before": 0.6,
+"last": {
+"edge": 0.0363,
+"fair": 0.495,
+"odds": 118,
+"t": "2026-12-06T17:25:57Z"
+},
+"line": 2,
+"open": true,
+"player": "Jerry Jeudy",
+"side": "under",
+"source": "live",
+"start": "2026-12-06T18:00:00Z",
+"stat": "receptions"
+},
 "2026_13_CIN_CLE|Jerry Jeudy|receptions|3|over": {
 "best": {
 "edge": 0.0315,
@@ -131,15 +189,44 @@
 "gid": "2026_13_CIN_CLE",
 "hrs_before": 29.9,
 "last": {
-"edge": -0.034,
-"fair": 0.305,
+"edge": -0.074,
+"fair": 0.265,
 "odds": 195,
-"t": "2026-12-06T16:26:07Z"
+"t": "2026-12-06T17:25:57Z"
 },
 "line": 3,
 "open": false,
 "player": "Jerry Jeudy",
 "side": "over",
+"source": "live",
+"start": "2026-12-06T18:00:00Z",
+"stat": "receptions"
+},
+"2026_13_CIN_CLE|Mike Gesicki|receptions|3|under": {
+"best": {
+"edge": 0.0388,
+"fair": 0.515,
+"odds": 110,
+"t": "2026-12-06T17:25:57Z"
+},
+"first": {
+"edge": 0.0388,
+"fair": 0.515,
+"odds": 110,
+"t": "2026-12-06T17:25:57Z"
+},
+"gid": "2026_13_CIN_CLE",
+"hrs_before": 0.6,
+"last": {
+"edge": 0.0388,
+"fair": 0.515,
+"odds": 110,
+"t": "2026-12-06T17:25:57Z"
+},
+"line": 3,
+"open": true,
+"player": "Mike Gesicki",
+"side": "under",
 "source": "live",
 "start": "2026-12-06T18:00:00Z",
 "stat": "receptions"
@@ -160,18 +247,47 @@
 "gid": "2026_13_CIN_CLE",
 "hrs_before": 2.6,
 "last": {
-"edge": -0.0017,
-"fair": 0.415,
+"edge": 0.0083,
+"fair": 0.425,
 "odds": 140,
-"t": "2026-12-06T16:26:07Z"
+"t": "2026-12-06T17:25:57Z"
 },
 "line": 10,
-"open": false,
+"open": true,
 "player": "Samaje Perine",
 "side": "over",
 "source": "live",
 "start": "2026-12-06T18:00:00Z",
 "stat": "receiving_yards"
+},
+"2026_13_GB_NO|Christian Watson|receptions|5|under": {
+"best": {
+"edge": 0.035,
+"fair": 0.535,
+"odds": 100,
+"t": "2026-12-06T17:25:57Z"
+},
+"first": {
+"edge": 0.035,
+"fair": 0.535,
+"odds": 100,
+"t": "2026-12-06T17:25:57Z"
+},
+"gid": "2026_13_GB_NO",
+"hrs_before": 0.6,
+"last": {
+"edge": 0.035,
+"fair": 0.535,
+"odds": 100,
+"t": "2026-12-06T17:25:57Z"
+},
+"line": 5,
+"open": true,
+"player": "Christian Watson",
+"side": "under",
+"source": "live",
+"start": "2026-12-06T18:00:00Z",
+"stat": "receptions"
 },
 "2026_13_HOU_PIT|Germie Bernard|receptions|3|under": {
 "best": {
@@ -192,7 +308,7 @@
 "edge": -0.0288,
 "fair": 0.495,
 "odds": -110,
-"t": "2026-12-06T16:26:07Z"
+"t": "2026-12-06T17:25:57Z"
 },
 "line": 3,
 "open": false,
@@ -218,10 +334,10 @@
 "gid": "2026_13_HOU_PIT",
 "hrs_before": 46.2,
 "last": {
-"edge": -0.0242,
-"fair": 0.515,
+"edge": -0.0342,
+"fair": 0.505,
 "odds": -117,
-"t": "2026-12-06T16:26:07Z"
+"t": "2026-12-06T17:25:57Z"
 },
 "line": 17,
 "open": false,
@@ -250,7 +366,7 @@
 "edge": -0.0225,
 "fair": 0.525,
 "odds": -121,
-"t": "2026-12-06T16:26:07Z"
+"t": "2026-12-06T17:25:57Z"
 },
 "line": 60,
 "open": false,
@@ -276,10 +392,10 @@
 "gid": "2026_13_HOU_PIT",
 "hrs_before": 74.7,
 "last": {
-"edge": -0.0252,
-"fair": 0.395,
+"edge": -0.0152,
+"fair": 0.405,
 "odds": 138,
-"t": "2026-12-06T16:26:07Z"
+"t": "2026-12-06T17:25:57Z"
 },
 "line": 70,
 "open": false,
@@ -308,7 +424,7 @@
 "edge": -0.0225,
 "fair": 0.295,
 "odds": 215,
-"t": "2026-12-06T16:26:07Z"
+"t": "2026-12-06T17:25:57Z"
 },
 "line": 80,
 "open": false,
@@ -337,7 +453,7 @@
 "edge": -0.0249,
 "fair": 0.205,
 "odds": 335,
-"t": "2026-12-06T16:26:07Z"
+"t": "2026-12-06T17:25:57Z"
 },
 "line": 90,
 "open": false,
@@ -366,7 +482,7 @@
 "edge": 0.0367,
 "fair": 0.565,
 "odds": -112,
-"t": "2026-12-06T16:26:07Z"
+"t": "2026-12-06T17:25:57Z"
 },
 "line": 150,
 "open": true,
@@ -395,7 +511,7 @@
 "edge": 0.0341,
 "fair": 0.385,
 "odds": 185,
-"t": "2026-12-06T16:26:07Z"
+"t": "2026-12-06T17:25:57Z"
 },
 "line": 175,
 "open": true,
@@ -421,10 +537,10 @@
 "gid": "2026_13_HOU_PIT",
 "hrs_before": 8.9,
 "last": {
-"edge": 0.0445,
-"fair": 0.255,
+"edge": 0.0345,
+"fair": 0.245,
 "odds": 375,
-"t": "2026-12-06T16:26:07Z"
+"t": "2026-12-06T17:25:57Z"
 },
 "line": 200,
 "open": true,
@@ -453,7 +569,7 @@
 "edge": -0.0483,
 "fair": 0.515,
 "odds": -129,
-"t": "2026-12-06T16:26:07Z"
+"t": "2026-12-06T17:25:57Z"
 },
 "line": 3,
 "open": false,
@@ -482,7 +598,7 @@
 "edge": -0.0117,
 "fair": 0.405,
 "odds": 140,
-"t": "2026-12-06T16:26:07Z"
+"t": "2026-12-06T17:25:57Z"
 },
 "line": 30,
 "open": false,
@@ -569,7 +685,7 @@
 "edge": -0.0045,
 "fair": 0.555,
 "odds": -127,
-"t": "2026-12-06T16:26:07Z"
+"t": "2026-12-06T17:25:57Z"
 },
 "line": 3,
 "open": false,
@@ -578,6 +694,64 @@
 "source": "live",
 "start": "2026-12-06T18:00:00Z",
 "stat": "receptions"
+},
+"2026_13_JAX_CHI|Kyle Monangai|rushing_yards|40|over": {
+"best": {
+"edge": 0.036,
+"fair": 0.375,
+"odds": 195,
+"t": "2026-12-06T17:25:57Z"
+},
+"first": {
+"edge": 0.036,
+"fair": 0.375,
+"odds": 195,
+"t": "2026-12-06T17:25:57Z"
+},
+"gid": "2026_13_JAX_CHI",
+"hrs_before": 0.6,
+"last": {
+"edge": 0.036,
+"fair": 0.375,
+"odds": 195,
+"t": "2026-12-06T17:25:57Z"
+},
+"line": 40,
+"open": true,
+"player": "Kyle Monangai",
+"side": "over",
+"source": "live",
+"start": "2026-12-06T18:00:00Z",
+"stat": "rushing_yards"
+},
+"2026_13_JAX_CHI|Kyle Monangai|rushing_yards|50|over": {
+"best": {
+"edge": 0.0395,
+"fair": 0.25,
+"odds": 375,
+"t": "2026-12-06T17:25:57Z"
+},
+"first": {
+"edge": 0.0395,
+"fair": 0.25,
+"odds": 375,
+"t": "2026-12-06T17:25:57Z"
+},
+"gid": "2026_13_JAX_CHI",
+"hrs_before": 0.6,
+"last": {
+"edge": 0.0395,
+"fair": 0.25,
+"odds": 375,
+"t": "2026-12-06T17:25:57Z"
+},
+"line": 50,
+"open": true,
+"player": "Kyle Monangai",
+"side": "over",
+"source": "live",
+"start": "2026-12-06T18:00:00Z",
+"stat": "rushing_yards"
 },
 "2026_13_JAX_CHI|Sam Roush|receptions|4|under": {
 "best": {
@@ -856,10 +1030,10 @@
 "gid": "2026_13_LAC_TB",
 "hrs_before": 47.6,
 "last": {
-"edge": -0.035,
+"edge": -0.03,
 "fair": 0.465,
-"odds": 100,
-"t": "2026-12-06T16:26:07Z"
+"odds": 102,
+"t": "2026-12-06T17:25:57Z"
 },
 "line": 4,
 "open": false,
@@ -885,10 +1059,10 @@
 "gid": "2026_13_PHI_ARI",
 "hrs_before": 26.6,
 "last": {
-"edge": 0.0114,
-"fair": 0.375,
+"edge": 0.0064,
+"fair": 0.37,
 "odds": 175,
-"t": "2026-12-06T16:26:07Z"
+"t": "2026-12-06T17:25:57Z"
 },
 "line": 2,
 "open": true,
@@ -927,6 +1101,35 @@
 "start": "2026-12-06T21:05:00Z",
 "stat": "receptions"
 },
+"2026_13_SF_NYG|Brock Purdy|rushing_yards|15|under": {
+"best": {
+"edge": 0.0301,
+"fair": 0.565,
+"odds": -115,
+"t": "2026-12-06T17:25:57Z"
+},
+"first": {
+"edge": 0.0301,
+"fair": 0.565,
+"odds": -115,
+"t": "2026-12-06T17:25:57Z"
+},
+"gid": "2026_13_SF_NYG",
+"hrs_before": 0.6,
+"last": {
+"edge": 0.0301,
+"fair": 0.565,
+"odds": -115,
+"t": "2026-12-06T17:25:57Z"
+},
+"line": 15,
+"open": true,
+"player": "Brock Purdy",
+"side": "under",
+"source": "live",
+"start": "2026-12-06T18:00:00Z",
+"stat": "rushing_yards"
+},
 "2026_13_SF_NYG|Devin Singletary|carries|18|over": {
 "best": {
 "edge": 0.0336,
@@ -943,10 +1146,10 @@
 "gid": "2026_13_SF_NYG",
 "hrs_before": 23.6,
 "last": {
-"edge": 0.0077,
+"edge": 0.0051,
 "fair": 0.235,
-"odds": 340,
-"t": "2026-12-06T16:26:07Z"
+"odds": 335,
+"t": "2026-12-06T17:25:57Z"
 },
 "line": 18,
 "open": true,
@@ -972,10 +1175,10 @@
 "gid": "2026_13_SF_NYG",
 "hrs_before": 54.6,
 "last": {
-"edge": 0.0142,
+"edge": 0.0188,
 "fair": 0.495,
-"odds": 108,
-"t": "2026-12-06T16:26:07Z"
+"odds": 110,
+"t": "2026-12-06T17:25:57Z"
 },
 "line": 5,
 "open": true,
