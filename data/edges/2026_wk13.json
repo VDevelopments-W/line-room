@@ -15,10 +15,10 @@
 "gid": "2026_13_BUF_NE",
 "hrs_before": 45.0,
 "last": {
-"edge": 0.0095,
+"edge": 0.0124,
 "fair": 0.635,
-"odds": -167,
-"t": "2026-12-06T10:11:38Z"
+"odds": -165,
+"t": "2026-12-06T15:26:11Z"
 },
 "line": 4,
 "open": true,
@@ -44,10 +44,10 @@
 "gid": "2026_13_BUF_NE",
 "hrs_before": 70.8,
 "last": {
-"edge": -0.0558,
+"edge": -0.0495,
 "fair": 0.405,
-"odds": 117,
-"t": "2026-12-06T10:11:38Z"
+"odds": 120,
+"t": "2026-12-06T15:26:11Z"
 },
 "line": 2,
 "open": false,
@@ -73,10 +73,10 @@
 "gid": "2026_13_CAR_MIN",
 "hrs_before": 69.0,
 "last": {
-"edge": -0.0277,
-"fair": 0.505,
+"edge": -0.0377,
+"fair": 0.495,
 "odds": -114,
-"t": "2026-12-06T10:11:38Z"
+"t": "2026-12-06T15:26:11Z"
 },
 "line": 5,
 "open": false,
@@ -131,10 +131,10 @@
 "gid": "2026_13_CIN_CLE",
 "hrs_before": 29.9,
 "last": {
-"edge": -0.0136,
-"fair": 0.35,
-"odds": 175,
-"t": "2026-12-06T10:11:38Z"
+"edge": -0.0654,
+"fair": 0.305,
+"odds": 170,
+"t": "2026-12-06T15:26:11Z"
 },
 "line": 3,
 "open": false,
@@ -143,6 +143,35 @@
 "source": "live",
 "start": "2026-12-06T18:00:00Z",
 "stat": "receptions"
+},
+"2026_13_CIN_CLE|Samaje Perine|receiving_yards|10|over": {
+"best": {
+"edge": 0.0304,
+"fair": 0.415,
+"odds": 160,
+"t": "2026-12-06T15:26:11Z"
+},
+"first": {
+"edge": 0.0304,
+"fair": 0.415,
+"odds": 160,
+"t": "2026-12-06T15:26:11Z"
+},
+"gid": "2026_13_CIN_CLE",
+"hrs_before": 2.6,
+"last": {
+"edge": 0.0304,
+"fair": 0.415,
+"odds": 160,
+"t": "2026-12-06T15:26:11Z"
+},
+"line": 10,
+"open": true,
+"player": "Samaje Perine",
+"side": "over",
+"source": "live",
+"start": "2026-12-06T18:00:00Z",
+"stat": "receiving_yards"
 },
 "2026_13_HOU_PIT|Germie Bernard|receptions|3|under": {
 "best": {
@@ -160,10 +189,10 @@
 "gid": "2026_13_HOU_PIT",
 "hrs_before": 62.0,
 "last": {
-"edge": -0.0142,
-"fair": 0.505,
+"edge": -0.0242,
+"fair": 0.495,
 "odds": -108,
-"t": "2026-12-06T10:11:38Z"
+"t": "2026-12-06T15:26:11Z"
 },
 "line": 3,
 "open": false,
@@ -189,10 +218,10 @@
 "gid": "2026_13_HOU_PIT",
 "hrs_before": 46.2,
 "last": {
-"edge": -0.0142,
-"fair": 0.525,
+"edge": -0.0242,
+"fair": 0.515,
 "odds": -117,
-"t": "2026-12-06T10:11:38Z"
+"t": "2026-12-06T15:26:11Z"
 },
 "line": 17,
 "open": false,
@@ -221,7 +250,7 @@
 "edge": -0.0245,
 "fair": 0.525,
 "odds": -122,
-"t": "2026-12-06T10:11:38Z"
+"t": "2026-12-06T15:26:11Z"
 },
 "line": 60,
 "open": false,
@@ -250,7 +279,7 @@
 "edge": -0.0252,
 "fair": 0.395,
 "odds": 138,
-"t": "2026-12-06T10:11:38Z"
+"t": "2026-12-06T15:26:11Z"
 },
 "line": 70,
 "open": false,
@@ -276,10 +305,10 @@
 "gid": "2026_13_HOU_PIT",
 "hrs_before": 74.7,
 "last": {
-"edge": -0.0325,
-"fair": 0.285,
+"edge": -0.0225,
+"fair": 0.295,
 "odds": 215,
-"t": "2026-12-06T10:11:38Z"
+"t": "2026-12-06T15:26:11Z"
 },
 "line": 80,
 "open": false,
@@ -305,10 +334,10 @@
 "gid": "2026_13_HOU_PIT",
 "hrs_before": 74.7,
 "last": {
-"edge": -0.0249,
-"fair": 0.205,
+"edge": -0.0299,
+"fair": 0.2,
 "odds": 335,
-"t": "2026-12-06T10:11:38Z"
+"t": "2026-12-06T15:26:11Z"
 },
 "line": 90,
 "open": false,
@@ -337,7 +366,7 @@
 "edge": -0.0445,
 "fair": 0.515,
 "odds": -127,
-"t": "2026-12-06T10:11:38Z"
+"t": "2026-12-06T15:26:11Z"
 },
 "line": 3,
 "open": false,
@@ -366,7 +395,7 @@
 "edge": -0.0152,
 "fair": 0.405,
 "odds": 138,
-"t": "2026-12-06T10:11:38Z"
+"t": "2026-12-06T15:26:11Z"
 },
 "line": 30,
 "open": false,
@@ -398,7 +427,7 @@
 "t": "2026-12-06T10:11:38Z"
 },
 "line": 275,
-"open": true,
+"open": false,
 "player": "Caleb Williams",
 "side": "over",
 "source": "live",
@@ -427,7 +456,7 @@
 "t": "2026-12-06T10:11:38Z"
 },
 "line": 50,
-"open": true,
+"open": false,
 "player": "Chris Rodriguez Jr.",
 "side": "under",
 "source": "live",
@@ -453,7 +482,7 @@
 "edge": -0.0045,
 "fair": 0.555,
 "odds": -127,
-"t": "2026-12-06T10:11:38Z"
+"t": "2026-12-06T15:26:11Z"
 },
 "line": 3,
 "open": false,
@@ -743,7 +772,7 @@
 "edge": -0.0519,
 "fair": 0.465,
 "odds": -107,
-"t": "2026-12-06T10:11:38Z"
+"t": "2026-12-06T15:26:11Z"
 },
 "line": 4,
 "open": false,
@@ -772,7 +801,7 @@
 "edge": 0.0279,
 "fair": 0.385,
 "odds": 180,
-"t": "2026-12-06T10:11:38Z"
+"t": "2026-12-06T15:26:11Z"
 },
 "line": 2,
 "open": true,
@@ -827,13 +856,13 @@
 "gid": "2026_13_SF_NYG",
 "hrs_before": 23.6,
 "last": {
-"edge": -0.0131,
-"fair": 0.225,
-"odds": 320,
-"t": "2026-12-06T10:11:38Z"
+"edge": 0.0077,
+"fair": 0.235,
+"odds": 340,
+"t": "2026-12-06T15:26:11Z"
 },
 "line": 18,
-"open": false,
+"open": true,
 "player": "Devin Singletary",
 "side": "over",
 "source": "live",
@@ -856,10 +885,10 @@
 "gid": "2026_13_SF_NYG",
 "hrs_before": 54.6,
 "last": {
-"edge": -0.0158,
-"fair": 0.465,
+"edge": -0.0058,
+"fair": 0.475,
 "odds": 108,
-"t": "2026-12-06T10:11:38Z"
+"t": "2026-12-06T15:26:11Z"
 },
 "line": 5,
 "open": false,
