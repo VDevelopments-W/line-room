@@ -1,5 +1,5 @@
 {
-"generated": "2026-12-07T00:26:00Z",
+"generated": "2026-12-07T01:06:06Z",
 "series": {
 "KXNFLRSHYDS": "rushing_yards",
 "KXNFLRECYDS": "receiving_yards",
@@ -9,5310 +9,6 @@
 "KXNFLRSHATT": "carries"
 },
 "games": {
-"2026_13_CAR_MIN": [
-{
-"player": "Aaron Jones Sr.",
-"stat": "carries",
-"line": 13,
-"bid": 0.04,
-"ask": 0.38,
-"last": 0.11,
-"volume": 1537.86,
-"ticker": "KXNFLRSHATT-26DEC06CARMIN-MINAJONES33-13"
-},
-{
-"player": "Aaron Jones Sr.",
-"stat": "receiving_yards",
-"line": 5,
-"bid": 0.99,
-"ask": 1.0,
-"last": 0.99,
-"volume": 1507.89,
-"ticker": "KXNFLRECYDS-26DEC06CARMIN-MINAJONES33-5"
-},
-{
-"player": "Aaron Jones Sr.",
-"stat": "receiving_yards",
-"line": 10,
-"bid": 0.99,
-"ask": 1.0,
-"last": 0.99,
-"volume": 2626.02,
-"ticker": "KXNFLRECYDS-26DEC06CARMIN-MINAJONES33-10"
-},
-{
-"player": "Aaron Jones Sr.",
-"stat": "receiving_yards",
-"line": 15,
-"bid": 0.99,
-"ask": 1.0,
-"last": 0.99,
-"volume": 606.19,
-"ticker": "KXNFLRECYDS-26DEC06CARMIN-MINAJONES33-15"
-},
-{
-"player": "Aaron Jones Sr.",
-"stat": "receiving_yards",
-"line": 20,
-"bid": 0.99,
-"ask": 1.0,
-"last": 0.99,
-"volume": 363.39,
-"ticker": "KXNFLRECYDS-26DEC06CARMIN-MINAJONES33-20"
-},
-{
-"player": "Aaron Jones Sr.",
-"stat": "receiving_yards",
-"line": 25,
-"bid": 0.99,
-"ask": 1.0,
-"last": 0.99,
-"volume": 798.57,
-"ticker": "KXNFLRECYDS-26DEC06CARMIN-MINAJONES33-25"
-},
-{
-"player": "Aaron Jones Sr.",
-"stat": "receiving_yards",
-"line": 30,
-"bid": 0.99,
-"ask": 1.0,
-"last": 0.99,
-"volume": 1034.24,
-"ticker": "KXNFLRECYDS-26DEC06CARMIN-MINAJONES33-30"
-},
-{
-"player": "Aaron Jones Sr.",
-"stat": "receiving_yards",
-"line": 40,
-"bid": 0.0,
-"ask": 0.04,
-"last": 0.07,
-"volume": 528.13,
-"ticker": "KXNFLRECYDS-26DEC06CARMIN-MINAJONES33-40"
-},
-{
-"player": "Aaron Jones Sr.",
-"stat": "receptions",
-"line": 2,
-"bid": 0.99,
-"ask": 1.0,
-"last": 0.99,
-"volume": 1372.36,
-"ticker": "KXNFLREC-26DEC06CARMIN-MINAJONES33-2"
-},
-{
-"player": "Aaron Jones Sr.",
-"stat": "receptions",
-"line": 3,
-"bid": 0.0,
-"ask": 0.17,
-"last": 0.07,
-"volume": 515.21,
-"ticker": "KXNFLREC-26DEC06CARMIN-MINAJONES33-3"
-},
-{
-"player": "Aaron Jones Sr.",
-"stat": "receptions",
-"line": 4,
-"bid": 0.0,
-"ask": 0.24,
-"last": 0.05,
-"volume": 845.71,
-"ticker": "KXNFLREC-26DEC06CARMIN-MINAJONES33-4"
-},
-{
-"player": "Aaron Jones Sr.",
-"stat": "receptions",
-"line": 5,
-"bid": 0.0,
-"ask": 0.56,
-"last": 0.04,
-"volume": 271.58,
-"ticker": "KXNFLREC-26DEC06CARMIN-MINAJONES33-5"
-},
-{
-"player": "Aaron Jones Sr.",
-"stat": "rushing_yards",
-"line": 20,
-"bid": 0.99,
-"ask": 1.0,
-"last": 0.99,
-"volume": 11816.29,
-"ticker": "KXNFLRSHYDS-26DEC06CARMIN-MINAJONES33-20"
-},
-{
-"player": "Aaron Jones Sr.",
-"stat": "rushing_yards",
-"line": 25,
-"bid": 0.99,
-"ask": 1.0,
-"last": 0.99,
-"volume": 7708.0,
-"ticker": "KXNFLRSHYDS-26DEC06CARMIN-MINAJONES33-25"
-},
-{
-"player": "Aaron Jones Sr.",
-"stat": "rushing_yards",
-"line": 30,
-"bid": 0.99,
-"ask": 1.0,
-"last": 0.99,
-"volume": 4825.1,
-"ticker": "KXNFLRSHYDS-26DEC06CARMIN-MINAJONES33-30"
-},
-{
-"player": "Aaron Jones Sr.",
-"stat": "rushing_yards",
-"line": 40,
-"bid": 0.99,
-"ask": 1.0,
-"last": 0.99,
-"volume": 25930.17,
-"ticker": "KXNFLRSHYDS-26DEC06CARMIN-MINAJONES33-40"
-},
-{
-"player": "Aaron Jones Sr.",
-"stat": "rushing_yards",
-"line": 50,
-"bid": 0.99,
-"ask": 1.0,
-"last": 0.98,
-"volume": 9530.39,
-"ticker": "KXNFLRSHYDS-26DEC06CARMIN-MINAJONES33-50"
-},
-{
-"player": "Aaron Jones Sr.",
-"stat": "rushing_yards",
-"line": 60,
-"bid": 0.0,
-"ask": 0.09,
-"last": 0.01,
-"volume": 38320.07,
-"ticker": "KXNFLRSHYDS-26DEC06CARMIN-MINAJONES33-60"
-},
-{
-"player": "Aaron Jones Sr.",
-"stat": "rushing_yards",
-"line": 70,
-"bid": 0.01,
-"ask": 0.08,
-"last": 0.02,
-"volume": 7492.65,
-"ticker": "KXNFLRSHYDS-26DEC06CARMIN-MINAJONES33-70"
-},
-{
-"player": "Aaron Jones Sr.",
-"stat": "rushing_yards",
-"line": 80,
-"bid": 0.0,
-"ask": 0.09,
-"last": 0.01,
-"volume": 6490.98,
-"ticker": "KXNFLRSHYDS-26DEC06CARMIN-MINAJONES33-80"
-},
-{
-"player": "Aaron Jones Sr.",
-"stat": "rushing_yards",
-"line": 90,
-"bid": 0.01,
-"ask": 0.03,
-"last": 0.04,
-"volume": 743.39,
-"ticker": "KXNFLRSHYDS-26DEC06CARMIN-MINAJONES33-90"
-},
-{
-"player": "Aaron Jones Sr.",
-"stat": "rushing_yards",
-"line": 100,
-"bid": 0.0,
-"ask": 0.01,
-"last": 0.01,
-"volume": 3783.75,
-"ticker": "KXNFLRSHYDS-26DEC06CARMIN-MINAJONES33-100"
-},
-{
-"player": "Bryce Young",
-"stat": "passing_tds",
-"line": 3,
-"bid": 0.25,
-"ask": 0.26,
-"last": 0.3,
-"volume": 1664.47,
-"ticker": "KXNFLPASSTDS-26DEC06CARMIN-CARBYOUNG9-3"
-},
-{
-"player": "Bryce Young",
-"stat": "passing_tds",
-"line": 4,
-"bid": 0.0,
-"ask": 0.01,
-"last": 0.01,
-"volume": 18.66,
-"ticker": "KXNFLPASSTDS-26DEC06CARMIN-CARBYOUNG9-4"
-},
-{
-"player": "Bryce Young",
-"stat": "passing_yards",
-"line": 100,
-"bid": 0.99,
-"ask": 1.0,
-"last": 0.99,
-"volume": 66.01,
-"ticker": "KXNFLPASSYDS-26DEC06CARMIN-CARBYOUNG9-100"
-},
-{
-"player": "Bryce Young",
-"stat": "passing_yards",
-"line": 125,
-"bid": 0.99,
-"ask": 1.0,
-"last": 0.99,
-"volume": 2849.57,
-"ticker": "KXNFLPASSYDS-26DEC06CARMIN-CARBYOUNG9-125"
-},
-{
-"player": "Bryce Young",
-"stat": "passing_yards",
-"line": 150,
-"bid": 0.99,
-"ask": 1.0,
-"last": 0.99,
-"volume": 47946.29,
-"ticker": "KXNFLPASSYDS-26DEC06CARMIN-CARBYOUNG9-150"
-},
-{
-"player": "Bryce Young",
-"stat": "passing_yards",
-"line": 175,
-"bid": 0.99,
-"ask": 1.0,
-"last": 0.99,
-"volume": 38644.01,
-"ticker": "KXNFLPASSYDS-26DEC06CARMIN-CARBYOUNG9-175"
-},
-{
-"player": "Bryce Young",
-"stat": "passing_yards",
-"line": 200,
-"bid": 0.99,
-"ask": 1.0,
-"last": 0.99,
-"volume": 30234.27,
-"ticker": "KXNFLPASSYDS-26DEC06CARMIN-CARBYOUNG9-200"
-},
-{
-"player": "Bryce Young",
-"stat": "passing_yards",
-"line": 225,
-"bid": 0.99,
-"ask": 1.0,
-"last": 0.99,
-"volume": 57386.12,
-"ticker": "KXNFLPASSYDS-26DEC06CARMIN-CARBYOUNG9-225"
-},
-{
-"player": "Bryce Young",
-"stat": "passing_yards",
-"line": 250,
-"bid": 0.99,
-"ask": 1.0,
-"last": 0.99,
-"volume": 17215.33,
-"ticker": "KXNFLPASSYDS-26DEC06CARMIN-CARBYOUNG9-250"
-},
-{
-"player": "Bryce Young",
-"stat": "passing_yards",
-"line": 275,
-"bid": 0.5,
-"ask": 0.55,
-"last": 0.54,
-"volume": 16695.46,
-"ticker": "KXNFLPASSYDS-26DEC06CARMIN-CARBYOUNG9-275"
-},
-{
-"player": "Bryce Young",
-"stat": "passing_yards",
-"line": 300,
-"bid": 0.14,
-"ask": 0.19,
-"last": 0.16,
-"volume": 7771.39,
-"ticker": "KXNFLPASSYDS-26DEC06CARMIN-CARBYOUNG9-300"
-},
-{
-"player": "Bryce Young",
-"stat": "passing_yards",
-"line": 325,
-"bid": 0.0,
-"ask": 0.05,
-"last": 0.1,
-"volume": 6920.68,
-"ticker": "KXNFLPASSYDS-26DEC06CARMIN-CARBYOUNG9-325"
-},
-{
-"player": "Bryce Young",
-"stat": "rushing_yards",
-"line": 5,
-"bid": 0.05,
-"ask": 0.12,
-"last": 0.08,
-"volume": 939.76,
-"ticker": "KXNFLRSHYDS-26DEC06CARMIN-CARBYOUNG9-5"
-},
-{
-"player": "Bryce Young",
-"stat": "rushing_yards",
-"line": 10,
-"bid": 0.02,
-"ask": 0.04,
-"last": 0.03,
-"volume": 13050.45,
-"ticker": "KXNFLRSHYDS-26DEC06CARMIN-CARBYOUNG9-10"
-},
-{
-"player": "Bryce Young",
-"stat": "rushing_yards",
-"line": 15,
-"bid": 0.0,
-"ask": 0.01,
-"last": 0.01,
-"volume": 11835.38,
-"ticker": "KXNFLRSHYDS-26DEC06CARMIN-CARBYOUNG9-15"
-},
-{
-"player": "Bryce Young",
-"stat": "rushing_yards",
-"line": 20,
-"bid": 0.0,
-"ask": 0.01,
-"last": 0.01,
-"volume": 13089.74,
-"ticker": "KXNFLRSHYDS-26DEC06CARMIN-CARBYOUNG9-20"
-},
-{
-"player": "Bryce Young",
-"stat": "rushing_yards",
-"line": 25,
-"bid": 0.0,
-"ask": 0.01,
-"last": 0.01,
-"volume": 929.0,
-"ticker": "KXNFLRSHYDS-26DEC06CARMIN-CARBYOUNG9-25"
-},
-{
-"player": "Chuba Hubbard",
-"stat": "carries",
-"line": 15,
-"bid": 0.0,
-"ask": 0.01,
-"last": 0.02,
-"volume": 2826.29,
-"ticker": "KXNFLRSHATT-26DEC06CARMIN-CARCHUBBARD30-15"
-},
-{
-"player": "Chuba Hubbard",
-"stat": "carries",
-"line": 18,
-"bid": 0.0,
-"ask": 0.01,
-"last": 0.01,
-"volume": 32343.03,
-"ticker": "KXNFLRSHATT-26DEC06CARMIN-CARCHUBBARD30-18"
-},
-{
-"player": "Chuba Hubbard",
-"stat": "carries",
-"line": 21,
-"bid": 0.0,
-"ask": 0.01,
-"last": 0.02,
-"volume": 2420.79,
-"ticker": "KXNFLRSHATT-26DEC06CARMIN-CARCHUBBARD30-21"
-},
-{
-"player": "Chuba Hubbard",
-"stat": "receiving_yards",
-"line": 5,
-"bid": 0.99,
-"ask": 1.0,
-"last": 0.96,
-"volume": 471.21,
-"ticker": "KXNFLRECYDS-26DEC06CARMIN-CARCHUBBARD30-5"
-},
-{
-"player": "Chuba Hubbard",
-"stat": "receiving_yards",
-"line": 10,
-"bid": 0.99,
-"ask": 1.0,
-"last": 0.99,
-"volume": 3641.8,
-"ticker": "KXNFLRECYDS-26DEC06CARMIN-CARCHUBBARD30-10"
-},
-{
-"player": "Chuba Hubbard",
-"stat": "receiving_yards",
-"line": 15,
-"bid": 0.99,
-"ask": 1.0,
-"last": 0.99,
-"volume": 5215.56,
-"ticker": "KXNFLRECYDS-26DEC06CARMIN-CARCHUBBARD30-15"
-},
-{
-"player": "Chuba Hubbard",
-"stat": "receiving_yards",
-"line": 20,
-"bid": 0.99,
-"ask": 1.0,
-"last": 0.99,
-"volume": 2615.47,
-"ticker": "KXNFLRECYDS-26DEC06CARMIN-CARCHUBBARD30-20"
-},
-{
-"player": "Chuba Hubbard",
-"stat": "receiving_yards",
-"line": 25,
-"bid": 0.99,
-"ask": 1.0,
-"last": 0.99,
-"volume": 3134.85,
-"ticker": "KXNFLRECYDS-26DEC06CARMIN-CARCHUBBARD30-25"
-},
-{
-"player": "Chuba Hubbard",
-"stat": "receiving_yards",
-"line": 30,
-"bid": 0.99,
-"ask": 1.0,
-"last": 0.99,
-"volume": 3881.22,
-"ticker": "KXNFLRECYDS-26DEC06CARMIN-CARCHUBBARD30-30"
-},
-{
-"player": "Chuba Hubbard",
-"stat": "receiving_yards",
-"line": 40,
-"bid": 0.71,
-"ask": 0.99,
-"last": 0.99,
-"volume": 4035.68,
-"ticker": "KXNFLRECYDS-26DEC06CARMIN-CARCHUBBARD30-40"
-},
-{
-"player": "Chuba Hubbard",
-"stat": "receiving_yards",
-"line": 50,
-"bid": 0.0,
-"ask": 0.19,
-"last": 0.24,
-"volume": 3360.36,
-"ticker": "KXNFLRECYDS-26DEC06CARMIN-CARCHUBBARD30-50"
-},
-{
-"player": "Chuba Hubbard",
-"stat": "receiving_yards",
-"line": 60,
-"bid": 0.0,
-"ask": 0.11,
-"last": 0.03,
-"volume": 623.79,
-"ticker": "KXNFLRECYDS-26DEC06CARMIN-CARCHUBBARD30-60"
-},
-{
-"player": "Chuba Hubbard",
-"stat": "receptions",
-"line": 4,
-"bid": 0.99,
-"ask": 1.0,
-"last": 0.99,
-"volume": 8049.02,
-"ticker": "KXNFLREC-26DEC06CARMIN-CARCHUBBARD30-4"
-},
-{
-"player": "Chuba Hubbard",
-"stat": "receptions",
-"line": 5,
-"bid": 0.22,
-"ask": 0.27,
-"last": 0.13,
-"volume": 1518.92,
-"ticker": "KXNFLREC-26DEC06CARMIN-CARCHUBBARD30-5"
-},
-{
-"player": "Chuba Hubbard",
-"stat": "receptions",
-"line": 6,
-"bid": 0.02,
-"ask": 0.09,
-"last": 0.0,
-"volume": 0.0,
-"ticker": "KXNFLREC-26DEC06CARMIN-CARCHUBBARD30-6"
-},
-{
-"player": "Chuba Hubbard",
-"stat": "receptions",
-"line": 7,
-"bid": 0.0,
-"ask": 0.05,
-"last": 0.0,
-"volume": 0.0,
-"ticker": "KXNFLREC-26DEC06CARMIN-CARCHUBBARD30-7"
-},
-{
-"player": "Chuba Hubbard",
-"stat": "receptions",
-"line": 8,
-"bid": 0.0,
-"ask": 0.04,
-"last": 0.01,
-"volume": 10.0,
-"ticker": "KXNFLREC-26DEC06CARMIN-CARCHUBBARD30-8"
-},
-{
-"player": "Chuba Hubbard",
-"stat": "rushing_yards",
-"line": 35,
-"bid": 0.99,
-"ask": 1.0,
-"last": 0.99,
-"volume": 2018.91,
-"ticker": "KXNFLRSHYDS-26DEC06CARMIN-CARCHUBBARD30-35"
-},
-{
-"player": "Chuba Hubbard",
-"stat": "rushing_yards",
-"line": 40,
-"bid": 0.99,
-"ask": 1.0,
-"last": 0.99,
-"volume": 21109.93,
-"ticker": "KXNFLRSHYDS-26DEC06CARMIN-CARCHUBBARD30-40"
-},
-{
-"player": "Chuba Hubbard",
-"stat": "rushing_yards",
-"line": 50,
-"bid": 0.99,
-"ask": 1.0,
-"last": 0.97,
-"volume": 46382.44,
-"ticker": "KXNFLRSHYDS-26DEC06CARMIN-CARCHUBBARD30-50"
-},
-{
-"player": "Chuba Hubbard",
-"stat": "rushing_yards",
-"line": 60,
-"bid": 0.02,
-"ask": 0.14,
-"last": 0.12,
-"volume": 42659.87,
-"ticker": "KXNFLRSHYDS-26DEC06CARMIN-CARCHUBBARD30-60"
-},
-{
-"player": "Chuba Hubbard",
-"stat": "rushing_yards",
-"line": 70,
-"bid": 0.0,
-"ask": 0.05,
-"last": 0.03,
-"volume": 111317.97,
-"ticker": "KXNFLRSHYDS-26DEC06CARMIN-CARCHUBBARD30-70"
-},
-{
-"player": "Chuba Hubbard",
-"stat": "rushing_yards",
-"line": 80,
-"bid": 0.0,
-"ask": 0.04,
-"last": 0.04,
-"volume": 14977.98,
-"ticker": "KXNFLRSHYDS-26DEC06CARMIN-CARCHUBBARD30-80"
-},
-{
-"player": "Chuba Hubbard",
-"stat": "rushing_yards",
-"line": 90,
-"bid": 0.0,
-"ask": 0.01,
-"last": 0.01,
-"volume": 4057.64,
-"ticker": "KXNFLRSHYDS-26DEC06CARMIN-CARCHUBBARD30-90"
-},
-{
-"player": "Chuba Hubbard",
-"stat": "rushing_yards",
-"line": 100,
-"bid": 0.0,
-"ask": 0.01,
-"last": 0.01,
-"volume": 8636.43,
-"ticker": "KXNFLRSHYDS-26DEC06CARMIN-CARCHUBBARD30-100"
-},
-{
-"player": "Chuba Hubbard",
-"stat": "rushing_yards",
-"line": 110,
-"bid": 0.0,
-"ask": 0.01,
-"last": 0.01,
-"volume": 2757.72,
-"ticker": "KXNFLRSHYDS-26DEC06CARMIN-CARCHUBBARD30-110"
-},
-{
-"player": "Chuba Hubbard",
-"stat": "rushing_yards",
-"line": 120,
-"bid": 0.0,
-"ask": 0.01,
-"last": 0.01,
-"volume": 2546.92,
-"ticker": "KXNFLRSHYDS-26DEC06CARMIN-CARCHUBBARD30-120"
-},
-{
-"player": "Chuba Hubbard",
-"stat": "rushing_yards",
-"line": 130,
-"bid": 0.0,
-"ask": 0.01,
-"last": 0.01,
-"volume": 2377.14,
-"ticker": "KXNFLRSHYDS-26DEC06CARMIN-CARCHUBBARD30-130"
-},
-{
-"player": "Chuba Hubbard",
-"stat": "rushing_yards",
-"line": 140,
-"bid": 0.0,
-"ask": 0.01,
-"last": 0.01,
-"volume": 255.25,
-"ticker": "KXNFLRSHYDS-26DEC06CARMIN-CARCHUBBARD30-140"
-},
-{
-"player": "Chuba Hubbard",
-"stat": "rushing_yards",
-"line": 150,
-"bid": 0.0,
-"ask": 0.24,
-"last": 0.01,
-"volume": 1635.12,
-"ticker": "KXNFLRSHYDS-26DEC06CARMIN-CARCHUBBARD30-150"
-},
-{
-"player": "Chuba Hubbard",
-"stat": "rushing_yards",
-"line": 160,
-"bid": 0.0,
-"ask": 0.24,
-"last": 0.01,
-"volume": 813.67,
-"ticker": "KXNFLRSHYDS-26DEC06CARMIN-CARCHUBBARD30-160"
-},
-{
-"player": "Darren Waller",
-"stat": "receiving_yards",
-"line": 5,
-"bid": 0.99,
-"ask": 1.0,
-"last": 0.99,
-"volume": 480.82,
-"ticker": "KXNFLRECYDS-26DEC06CARMIN-CARDWALLER88-5"
-},
-{
-"player": "Darren Waller",
-"stat": "receiving_yards",
-"line": 10,
-"bid": 0.99,
-"ask": 1.0,
-"last": 0.99,
-"volume": 1604.74,
-"ticker": "KXNFLRECYDS-26DEC06CARMIN-CARDWALLER88-10"
-},
-{
-"player": "Darren Waller",
-"stat": "receiving_yards",
-"line": 15,
-"bid": 0.99,
-"ask": 1.0,
-"last": 0.99,
-"volume": 647.2,
-"ticker": "KXNFLRECYDS-26DEC06CARMIN-CARDWALLER88-15"
-},
-{
-"player": "Darren Waller",
-"stat": "receiving_yards",
-"line": 20,
-"bid": 0.99,
-"ask": 1.0,
-"last": 0.99,
-"volume": 6831.68,
-"ticker": "KXNFLRECYDS-26DEC06CARMIN-CARDWALLER88-20"
-},
-{
-"player": "Darren Waller",
-"stat": "receiving_yards",
-"line": 25,
-"bid": 0.99,
-"ask": 1.0,
-"last": 0.99,
-"volume": 4230.66,
-"ticker": "KXNFLRECYDS-26DEC06CARMIN-CARDWALLER88-25"
-},
-{
-"player": "Darren Waller",
-"stat": "receiving_yards",
-"line": 30,
-"bid": 0.95,
-"ask": 1.0,
-"last": 0.96,
-"volume": 4756.47,
-"ticker": "KXNFLRECYDS-26DEC06CARMIN-CARDWALLER88-30"
-},
-{
-"player": "Darren Waller",
-"stat": "receiving_yards",
-"line": 40,
-"bid": 0.13,
-"ask": 0.6,
-"last": 0.25,
-"volume": 2194.57,
-"ticker": "KXNFLRECYDS-26DEC06CARMIN-CARDWALLER88-40"
-},
-{
-"player": "Darren Waller",
-"stat": "receiving_yards",
-"line": 50,
-"bid": 0.03,
-"ask": 0.58,
-"last": 0.09,
-"volume": 1019.8,
-"ticker": "KXNFLRECYDS-26DEC06CARMIN-CARDWALLER88-50"
-},
-{
-"player": "Darren Waller",
-"stat": "receiving_yards",
-"line": 60,
-"bid": 0.0,
-"ask": 0.63,
-"last": 0.0,
-"volume": 0.0,
-"ticker": "KXNFLRECYDS-26DEC06CARMIN-CARDWALLER88-60"
-},
-{
-"player": "Darren Waller",
-"stat": "receiving_yards",
-"line": 70,
-"bid": 0.0,
-"ask": 0.24,
-"last": 0.07,
-"volume": 306.01,
-"ticker": "KXNFLRECYDS-26DEC06CARMIN-CARDWALLER88-70"
-},
-{
-"player": "Darren Waller",
-"stat": "receptions",
-"line": 3,
-"bid": 0.99,
-"ask": 1.0,
-"last": 0.99,
-"volume": 10871.63,
-"ticker": "KXNFLREC-26DEC06CARMIN-CARDWALLER88-3"
-},
-{
-"player": "Darren Waller",
-"stat": "receptions",
-"line": 4,
-"bid": 0.18,
-"ask": 0.22,
-"last": 0.3,
-"volume": 610.12,
-"ticker": "KXNFLREC-26DEC06CARMIN-CARDWALLER88-4"
-},
-{
-"player": "Darren Waller",
-"stat": "receptions",
-"line": 5,
-"bid": 0.0,
-"ask": 0.05,
-"last": 0.02,
-"volume": 155.0,
-"ticker": "KXNFLREC-26DEC06CARMIN-CARDWALLER88-5"
-},
-{
-"player": "Darren Waller",
-"stat": "receptions",
-"line": 6,
-"bid": 0.0,
-"ask": 0.04,
-"last": 0.01,
-"volume": 138.0,
-"ticker": "KXNFLREC-26DEC06CARMIN-CARDWALLER88-6"
-},
-{
-"player": "Jalen Coker",
-"stat": "receiving_yards",
-"line": 10,
-"bid": 0.75,
-"ask": 0.99,
-"last": 0.99,
-"volume": 418.0,
-"ticker": "KXNFLRECYDS-26DEC06CARMIN-CARJCOKER18-10"
-},
-{
-"player": "Jalen Coker",
-"stat": "receiving_yards",
-"line": 15,
-"bid": 0.29,
-"ask": 0.46,
-"last": 0.33,
-"volume": 5853.2,
-"ticker": "KXNFLRECYDS-26DEC06CARMIN-CARJCOKER18-15"
-},
-{
-"player": "Jalen Coker",
-"stat": "receiving_yards",
-"line": 20,
-"bid": 0.15,
-"ask": 0.57,
-"last": 0.18,
-"volume": 6845.88,
-"ticker": "KXNFLRECYDS-26DEC06CARMIN-CARJCOKER18-20"
-},
-{
-"player": "Jalen Coker",
-"stat": "receiving_yards",
-"line": 25,
-"bid": 0.2,
-"ask": 0.5,
-"last": 0.24,
-"volume": 51002.54,
-"ticker": "KXNFLRECYDS-26DEC06CARMIN-CARJCOKER18-25"
-},
-{
-"player": "Jalen Coker",
-"stat": "receiving_yards",
-"line": 30,
-"bid": 0.15,
-"ask": 0.6,
-"last": 0.18,
-"volume": 23697.46,
-"ticker": "KXNFLRECYDS-26DEC06CARMIN-CARJCOKER18-30"
-},
-{
-"player": "Jalen Coker",
-"stat": "receiving_yards",
-"line": 40,
-"bid": 0.13,
-"ask": 0.58,
-"last": 0.14,
-"volume": 26028.04,
-"ticker": "KXNFLRECYDS-26DEC06CARMIN-CARJCOKER18-40"
-},
-{
-"player": "Jalen Coker",
-"stat": "receiving_yards",
-"line": 50,
-"bid": 0.03,
-"ask": 0.06,
-"last": 0.04,
-"volume": 43565.63,
-"ticker": "KXNFLRECYDS-26DEC06CARMIN-CARJCOKER18-50"
-},
-{
-"player": "Jalen Coker",
-"stat": "receiving_yards",
-"line": 60,
-"bid": 0.02,
-"ask": 0.58,
-"last": 0.03,
-"volume": 29121.4,
-"ticker": "KXNFLRECYDS-26DEC06CARMIN-CARJCOKER18-60"
-},
-{
-"player": "Jalen Coker",
-"stat": "receiving_yards",
-"line": 70,
-"bid": 0.0,
-"ask": 0.25,
-"last": 0.04,
-"volume": 14087.95,
-"ticker": "KXNFLRECYDS-26DEC06CARMIN-CARJCOKER18-70"
-},
-{
-"player": "Jalen Coker",
-"stat": "receiving_yards",
-"line": 80,
-"bid": 0.0,
-"ask": 0.25,
-"last": 0.02,
-"volume": 656.96,
-"ticker": "KXNFLRECYDS-26DEC06CARMIN-CARJCOKER18-80"
-},
-{
-"player": "Jalen Coker",
-"stat": "receiving_yards",
-"line": 90,
-"bid": 0.0,
-"ask": 0.58,
-"last": 0.01,
-"volume": 58.68,
-"ticker": "KXNFLRECYDS-26DEC06CARMIN-CARJCOKER18-90"
-},
-{
-"player": "Jalen Coker",
-"stat": "receiving_yards",
-"line": 100,
-"bid": 0.0,
-"ask": 0.25,
-"last": 0.01,
-"volume": 1236.87,
-"ticker": "KXNFLRECYDS-26DEC06CARMIN-CARJCOKER18-100"
-},
-{
-"player": "Jalen Coker",
-"stat": "receiving_yards",
-"line": 110,
-"bid": 0.0,
-"ask": 0.62,
-"last": 0.01,
-"volume": 244.87,
-"ticker": "KXNFLRECYDS-26DEC06CARMIN-CARJCOKER18-110"
-},
-{
-"player": "Jalen Coker",
-"stat": "receptions",
-"line": 1,
-"bid": 0.99,
-"ask": 1.0,
-"last": 0.99,
-"volume": 56.01,
-"ticker": "KXNFLREC-26DEC06CARMIN-CARJCOKER18-1"
-},
-{
-"player": "Jalen Coker",
-"stat": "receptions",
-"line": 2,
-"bid": 0.36,
-"ask": 0.5,
-"last": 0.45,
-"volume": 3266.13,
-"ticker": "KXNFLREC-26DEC06CARMIN-CARJCOKER18-2"
-},
-{
-"player": "Jalen Coker",
-"stat": "receptions",
-"line": 3,
-"bid": 0.2,
-"ask": 0.33,
-"last": 0.2,
-"volume": 2398.24,
-"ticker": "KXNFLREC-26DEC06CARMIN-CARJCOKER18-3"
-},
-{
-"player": "Jalen Coker",
-"stat": "receptions",
-"line": 4,
-"bid": 0.03,
-"ask": 0.2,
-"last": 0.07,
-"volume": 9121.65,
-"ticker": "KXNFLREC-26DEC06CARMIN-CARJCOKER18-4"
-},
-{
-"player": "Jalen Coker",
-"stat": "receptions",
-"line": 5,
-"bid": 0.0,
-"ask": 0.12,
-"last": 0.02,
-"volume": 4621.68,
-"ticker": "KXNFLREC-26DEC06CARMIN-CARJCOKER18-5"
-},
-{
-"player": "Jalen Coker",
-"stat": "receptions",
-"line": 6,
-"bid": 0.0,
-"ask": 0.56,
-"last": 0.02,
-"volume": 3459.07,
-"ticker": "KXNFLREC-26DEC06CARMIN-CARJCOKER18-6"
-},
-{
-"player": "Jalen Coker",
-"stat": "receptions",
-"line": 7,
-"bid": 0.0,
-"ask": 0.42,
-"last": 0.01,
-"volume": 637.0,
-"ticker": "KXNFLREC-26DEC06CARMIN-CARJCOKER18-7"
-},
-{
-"player": "Jalen Coker",
-"stat": "receptions",
-"line": 8,
-"bid": 0.0,
-"ask": 0.42,
-"last": 0.01,
-"volume": 10.0,
-"ticker": "KXNFLREC-26DEC06CARMIN-CARJCOKER18-8"
-},
-{
-"player": "Jalen Coker",
-"stat": "receptions",
-"line": 9,
-"bid": 0.0,
-"ask": 0.39,
-"last": 0.01,
-"volume": 10.0,
-"ticker": "KXNFLREC-26DEC06CARMIN-CARJCOKER18-9"
-},
-{
-"player": "John Metchie III",
-"stat": "receiving_yards",
-"line": 5,
-"bid": 0.95,
-"ask": 1.0,
-"last": 0.99,
-"volume": 3615.41,
-"ticker": "KXNFLRECYDS-26DEC06CARMIN-CARJMETCHIE13-5"
-},
-{
-"player": "John Metchie III",
-"stat": "receiving_yards",
-"line": 10,
-"bid": 0.15,
-"ask": 0.3,
-"last": 0.23,
-"volume": 6330.76,
-"ticker": "KXNFLRECYDS-26DEC06CARMIN-CARJMETCHIE13-10"
-},
-{
-"player": "John Metchie III",
-"stat": "receiving_yards",
-"line": 15,
-"bid": 0.13,
-"ask": 0.6,
-"last": 0.17,
-"volume": 1898.6,
-"ticker": "KXNFLRECYDS-26DEC06CARMIN-CARJMETCHIE13-15"
-},
-{
-"player": "John Metchie III",
-"stat": "receiving_yards",
-"line": 20,
-"bid": 0.05,
-"ask": 0.23,
-"last": 0.17,
-"volume": 4409.84,
-"ticker": "KXNFLRECYDS-26DEC06CARMIN-CARJMETCHIE13-20"
-},
-{
-"player": "John Metchie III",
-"stat": "receiving_yards",
-"line": 25,
-"bid": 0.03,
-"ask": 0.13,
-"last": 0.08,
-"volume": 1179.81,
-"ticker": "KXNFLRECYDS-26DEC06CARMIN-CARJMETCHIE13-25"
-},
-{
-"player": "John Metchie III",
-"stat": "receiving_yards",
-"line": 30,
-"bid": 0.03,
-"ask": 0.57,
-"last": 0.12,
-"volume": 2425.0,
-"ticker": "KXNFLRECYDS-26DEC06CARMIN-CARJMETCHIE13-30"
-},
-{
-"player": "John Metchie III",
-"stat": "receiving_yards",
-"line": 40,
-"bid": 0.0,
-"ask": 0.05,
-"last": 0.02,
-"volume": 742.85,
-"ticker": "KXNFLRECYDS-26DEC06CARMIN-CARJMETCHIE13-40"
-},
-{
-"player": "John Metchie III",
-"stat": "receptions",
-"line": 2,
-"bid": 0.99,
-"ask": 1.0,
-"last": 0.99,
-"volume": 15900.62,
-"ticker": "KXNFLREC-26DEC06CARMIN-CARJMETCHIE13-2"
-},
-{
-"player": "John Metchie III",
-"stat": "receptions",
-"line": 3,
-"bid": 0.13,
-"ask": 0.2,
-"last": 0.26,
-"volume": 2800.78,
-"ticker": "KXNFLREC-26DEC06CARMIN-CARJMETCHIE13-3"
-},
-{
-"player": "John Metchie III",
-"stat": "receptions",
-"line": 4,
-"bid": 0.0,
-"ask": 0.08,
-"last": 0.0,
-"volume": 0.0,
-"ticker": "KXNFLREC-26DEC06CARMIN-CARJMETCHIE13-4"
-},
-{
-"player": "Jonathon Brooks",
-"stat": "rushing_yards",
-"line": 5,
-"bid": 0.04,
-"ask": 0.23,
-"last": 0.18,
-"volume": 18569.5,
-"ticker": "KXNFLRSHYDS-26DEC06CARMIN-CARJBROOKS25-5"
-},
-{
-"player": "Jonathon Brooks",
-"stat": "rushing_yards",
-"line": 10,
-"bid": 0.04,
-"ask": 0.16,
-"last": 0.16,
-"volume": 39209.28,
-"ticker": "KXNFLRSHYDS-26DEC06CARMIN-CARJBROOKS25-10"
-},
-{
-"player": "Jonathon Brooks",
-"stat": "rushing_yards",
-"line": 15,
-"bid": 0.04,
-"ask": 0.13,
-"last": 0.11,
-"volume": 1372.23,
-"ticker": "KXNFLRSHYDS-26DEC06CARMIN-CARJBROOKS25-15"
-},
-{
-"player": "Jonathon Brooks",
-"stat": "rushing_yards",
-"line": 20,
-"bid": 0.01,
-"ask": 0.12,
-"last": 0.1,
-"volume": 1351.5,
-"ticker": "KXNFLRSHYDS-26DEC06CARMIN-CARJBROOKS25-20"
-},
-{
-"player": "Jonathon Brooks",
-"stat": "rushing_yards",
-"line": 25,
-"bid": 0.01,
-"ask": 0.12,
-"last": 0.12,
-"volume": 161.49,
-"ticker": "KXNFLRSHYDS-26DEC06CARMIN-CARJBROOKS25-25"
-},
-{
-"player": "Jonathon Brooks",
-"stat": "rushing_yards",
-"line": 30,
-"bid": 0.0,
-"ask": 0.01,
-"last": 0.01,
-"volume": 149.0,
-"ticker": "KXNFLRSHYDS-26DEC06CARMIN-CARJBROOKS25-30"
-},
-{
-"player": "Jonathon Brooks",
-"stat": "rushing_yards",
-"line": 40,
-"bid": 0.0,
-"ask": 0.01,
-"last": 0.01,
-"volume": 1018.0,
-"ticker": "KXNFLRSHYDS-26DEC06CARMIN-CARJBROOKS25-40"
-},
-{
-"player": "Jordan Mason",
-"stat": "carries",
-"line": 14,
-"bid": 0.99,
-"ask": 1.0,
-"last": 0.99,
-"volume": 3627.57,
-"ticker": "KXNFLRSHATT-26DEC06CARMIN-MINJMASON27-14"
-},
-{
-"player": "Jordan Mason",
-"stat": "carries",
-"line": 17,
-"bid": 0.04,
-"ask": 0.14,
-"last": 0.11,
-"volume": 402.03,
-"ticker": "KXNFLRSHATT-26DEC06CARMIN-MINJMASON27-17"
-},
-{
-"player": "Jordan Mason",
-"stat": "receiving_yards",
-"line": 5,
-"bid": 0.03,
-"ask": 0.17,
-"last": 0.04,
-"volume": 423.72,
-"ticker": "KXNFLRECYDS-26DEC06CARMIN-MINJMASON27-5"
-},
-{
-"player": "Jordan Mason",
-"stat": "receiving_yards",
-"line": 10,
-"bid": 0.0,
-"ask": 0.05,
-"last": 0.02,
-"volume": 1764.79,
-"ticker": "KXNFLRECYDS-26DEC06CARMIN-MINJMASON27-10"
-},
-{
-"player": "Jordan Mason",
-"stat": "receiving_yards",
-"line": 15,
-"bid": 0.0,
-"ask": 0.05,
-"last": 0.07,
-"volume": 4731.22,
-"ticker": "KXNFLRECYDS-26DEC06CARMIN-MINJMASON27-15"
-},
-{
-"player": "Jordan Mason",
-"stat": "receiving_yards",
-"line": 20,
-"bid": 0.01,
-"ask": 0.09,
-"last": 0.02,
-"volume": 1102.5,
-"ticker": "KXNFLRECYDS-26DEC06CARMIN-MINJMASON27-20"
-},
-{
-"player": "Jordan Mason",
-"stat": "receiving_yards",
-"line": 25,
-"bid": 0.0,
-"ask": 0.62,
-"last": 0.02,
-"volume": 313.75,
-"ticker": "KXNFLRECYDS-26DEC06CARMIN-MINJMASON27-25"
-},
-{
-"player": "Jordan Mason",
-"stat": "receiving_yards",
-"line": 30,
-"bid": 0.0,
-"ask": 0.02,
-"last": 0.01,
-"volume": 1063.0,
-"ticker": "KXNFLRECYDS-26DEC06CARMIN-MINJMASON27-30"
-},
-{
-"player": "Jordan Mason",
-"stat": "receiving_yards",
-"line": 40,
-"bid": 0.0,
-"ask": 0.01,
-"last": 0.01,
-"volume": 151.0,
-"ticker": "KXNFLRECYDS-26DEC06CARMIN-MINJMASON27-40"
-},
-{
-"player": "Jordan Mason",
-"stat": "receptions",
-"line": 1,
-"bid": 0.03,
-"ask": 0.14,
-"last": 0.04,
-"volume": 1236.62,
-"ticker": "KXNFLREC-26DEC06CARMIN-MINJMASON27-1"
-},
-{
-"player": "Jordan Mason",
-"stat": "receptions",
-"line": 2,
-"bid": 0.0,
-"ask": 0.56,
-"last": 0.08,
-"volume": 1546.53,
-"ticker": "KXNFLREC-26DEC06CARMIN-MINJMASON27-2"
-},
-{
-"player": "Jordan Mason",
-"stat": "receptions",
-"line": 3,
-"bid": 0.0,
-"ask": 0.57,
-"last": 0.05,
-"volume": 69.3,
-"ticker": "KXNFLREC-26DEC06CARMIN-MINJMASON27-3"
-},
-{
-"player": "Jordan Mason",
-"stat": "receptions",
-"line": 4,
-"bid": 0.0,
-"ask": 0.57,
-"last": 0.01,
-"volume": 35.0,
-"ticker": "KXNFLREC-26DEC06CARMIN-MINJMASON27-4"
-},
-{
-"player": "Jordan Mason",
-"stat": "receptions",
-"line": 5,
-"bid": 0.0,
-"ask": 0.57,
-"last": 0.01,
-"volume": 10.0,
-"ticker": "KXNFLREC-26DEC06CARMIN-MINJMASON27-5"
-},
-{
-"player": "Jordan Mason",
-"stat": "rushing_yards",
-"line": 25,
-"bid": 0.99,
-"ask": 1.0,
-"last": 0.99,
-"volume": 694.04,
-"ticker": "KXNFLRSHYDS-26DEC06CARMIN-MINJMASON27-25"
-},
-{
-"player": "Jordan Mason",
-"stat": "rushing_yards",
-"line": 30,
-"bid": 0.99,
-"ask": 1.0,
-"last": 0.99,
-"volume": 6327.44,
-"ticker": "KXNFLRSHYDS-26DEC06CARMIN-MINJMASON27-30"
-},
-{
-"player": "Jordan Mason",
-"stat": "rushing_yards",
-"line": 40,
-"bid": 0.99,
-"ask": 1.0,
-"last": 0.99,
-"volume": 7287.65,
-"ticker": "KXNFLRSHYDS-26DEC06CARMIN-MINJMASON27-40"
-},
-{
-"player": "Jordan Mason",
-"stat": "rushing_yards",
-"line": 50,
-"bid": 0.99,
-"ask": 1.0,
-"last": 0.9,
-"volume": 13538.38,
-"ticker": "KXNFLRSHYDS-26DEC06CARMIN-MINJMASON27-50"
-},
-{
-"player": "Jordan Mason",
-"stat": "rushing_yards",
-"line": 60,
-"bid": 0.06,
-"ask": 0.13,
-"last": 0.13,
-"volume": 14158.47,
-"ticker": "KXNFLRSHYDS-26DEC06CARMIN-MINJMASON27-60"
-},
-{
-"player": "Jordan Mason",
-"stat": "rushing_yards",
-"line": 70,
-"bid": 0.02,
-"ask": 0.13,
-"last": 0.06,
-"volume": 6730.93,
-"ticker": "KXNFLRSHYDS-26DEC06CARMIN-MINJMASON27-70"
-},
-{
-"player": "Jordan Mason",
-"stat": "rushing_yards",
-"line": 80,
-"bid": 0.02,
-"ask": 0.13,
-"last": 0.18,
-"volume": 630.61,
-"ticker": "KXNFLRSHYDS-26DEC06CARMIN-MINJMASON27-80"
-},
-{
-"player": "Jordan Mason",
-"stat": "rushing_yards",
-"line": 90,
-"bid": 0.01,
-"ask": 0.09,
-"last": 0.07,
-"volume": 402.9,
-"ticker": "KXNFLRSHYDS-26DEC06CARMIN-MINJMASON27-90"
-},
-{
-"player": "Jordan Mason",
-"stat": "rushing_yards",
-"line": 100,
-"bid": 0.01,
-"ask": 0.09,
-"last": 0.09,
-"volume": 251.9,
-"ticker": "KXNFLRSHYDS-26DEC06CARMIN-MINJMASON27-100"
-},
-{
-"player": "Jordan Mason",
-"stat": "rushing_yards",
-"line": 110,
-"bid": 0.0,
-"ask": 0.3,
-"last": 0.01,
-"volume": 1051.0,
-"ticker": "KXNFLRSHYDS-26DEC06CARMIN-MINJMASON27-110"
-},
-{
-"player": "Jordan Mason",
-"stat": "rushing_yards",
-"line": 120,
-"bid": 0.0,
-"ask": 0.01,
-"last": 0.01,
-"volume": 63.0,
-"ticker": "KXNFLRSHYDS-26DEC06CARMIN-MINJMASON27-120"
-},
-{
-"player": "Justin Jefferson",
-"stat": "receiving_yards",
-"line": 40,
-"bid": 0.99,
-"ask": 1.0,
-"last": 0.99,
-"volume": 24283.56,
-"ticker": "KXNFLRECYDS-26DEC06CARMIN-MINJJEFFERSON18-40"
-},
-{
-"player": "Justin Jefferson",
-"stat": "receiving_yards",
-"line": 50,
-"bid": 0.99,
-"ask": 1.0,
-"last": 0.99,
-"volume": 18013.84,
-"ticker": "KXNFLRECYDS-26DEC06CARMIN-MINJJEFFERSON18-50"
-},
-{
-"player": "Justin Jefferson",
-"stat": "receiving_yards",
-"line": 60,
-"bid": 0.99,
-"ask": 1.0,
-"last": 0.99,
-"volume": 29004.22,
-"ticker": "KXNFLRECYDS-26DEC06CARMIN-MINJJEFFERSON18-60"
-},
-{
-"player": "Justin Jefferson",
-"stat": "receiving_yards",
-"line": 70,
-"bid": 0.99,
-"ask": 1.0,
-"last": 0.99,
-"volume": 10471.03,
-"ticker": "KXNFLRECYDS-26DEC06CARMIN-MINJJEFFERSON18-70"
-},
-{
-"player": "Justin Jefferson",
-"stat": "receiving_yards",
-"line": 80,
-"bid": 0.99,
-"ask": 1.0,
-"last": 0.99,
-"volume": 42956.78,
-"ticker": "KXNFLRECYDS-26DEC06CARMIN-MINJJEFFERSON18-80"
-},
-{
-"player": "Justin Jefferson",
-"stat": "receiving_yards",
-"line": 90,
-"bid": 0.99,
-"ask": 1.0,
-"last": 0.99,
-"volume": 42241.19,
-"ticker": "KXNFLRECYDS-26DEC06CARMIN-MINJJEFFERSON18-90"
-},
-{
-"player": "Justin Jefferson",
-"stat": "receiving_yards",
-"line": 100,
-"bid": 0.99,
-"ask": 1.0,
-"last": 0.99,
-"volume": 19266.13,
-"ticker": "KXNFLRECYDS-26DEC06CARMIN-MINJJEFFERSON18-100"
-},
-{
-"player": "Justin Jefferson",
-"stat": "receiving_yards",
-"line": 110,
-"bid": 0.99,
-"ask": 1.0,
-"last": 0.99,
-"volume": 7600.11,
-"ticker": "KXNFLRECYDS-26DEC06CARMIN-MINJJEFFERSON18-110"
-},
-{
-"player": "Justin Jefferson",
-"stat": "receiving_yards",
-"line": 120,
-"bid": 0.99,
-"ask": 1.0,
-"last": 0.99,
-"volume": 6995.4,
-"ticker": "KXNFLRECYDS-26DEC06CARMIN-MINJJEFFERSON18-120"
-},
-{
-"player": "Justin Jefferson",
-"stat": "receiving_yards",
-"line": 130,
-"bid": 0.99,
-"ask": 1.0,
-"last": 0.99,
-"volume": 5188.4,
-"ticker": "KXNFLRECYDS-26DEC06CARMIN-MINJJEFFERSON18-130"
-},
-{
-"player": "Justin Jefferson",
-"stat": "receiving_yards",
-"line": 140,
-"bid": 0.99,
-"ask": 1.0,
-"last": 0.99,
-"volume": 2252.84,
-"ticker": "KXNFLRECYDS-26DEC06CARMIN-MINJJEFFERSON18-140"
-},
-{
-"player": "Justin Jefferson",
-"stat": "receiving_yards",
-"line": 150,
-"bid": 0.99,
-"ask": 1.0,
-"last": 0.99,
-"volume": 13870.6,
-"ticker": "KXNFLRECYDS-26DEC06CARMIN-MINJJEFFERSON18-150"
-},
-{
-"player": "Justin Jefferson",
-"stat": "receiving_yards",
-"line": 160,
-"bid": 0.99,
-"ask": 1.0,
-"last": 0.99,
-"volume": 4167.98,
-"ticker": "KXNFLRECYDS-26DEC06CARMIN-MINJJEFFERSON18-160"
-},
-{
-"player": "Justin Jefferson",
-"stat": "receiving_yards",
-"line": 170,
-"bid": 0.99,
-"ask": 1.0,
-"last": 0.99,
-"volume": 15037.81,
-"ticker": "KXNFLRECYDS-26DEC06CARMIN-MINJJEFFERSON18-170"
-},
-{
-"player": "Justin Jefferson",
-"stat": "receiving_yards",
-"line": 175,
-"bid": 0.99,
-"ask": 1.0,
-"last": 0.99,
-"volume": 4839.51,
-"ticker": "KXNFLRECYDS-26DEC06CARMIN-MINJJEFFERSON18-175"
-},
-{
-"player": "Justin Jefferson",
-"stat": "receiving_yards",
-"line": 180,
-"bid": 0.99,
-"ask": 1.0,
-"last": 0.99,
-"volume": 2780.85,
-"ticker": "KXNFLRECYDS-26DEC06CARMIN-MINJJEFFERSON18-180"
-},
-{
-"player": "Justin Jefferson",
-"stat": "receiving_yards",
-"line": 185,
-"bid": 0.99,
-"ask": 1.0,
-"last": 0.99,
-"volume": 2062.67,
-"ticker": "KXNFLRECYDS-26DEC06CARMIN-MINJJEFFERSON18-185"
-},
-{
-"player": "Justin Jefferson",
-"stat": "receiving_yards",
-"line": 190,
-"bid": 0.99,
-"ask": 1.0,
-"last": 0.99,
-"volume": 2530.44,
-"ticker": "KXNFLRECYDS-26DEC06CARMIN-MINJJEFFERSON18-190"
-},
-{
-"player": "Justin Jefferson",
-"stat": "receiving_yards",
-"line": 195,
-"bid": 0.99,
-"ask": 1.0,
-"last": 0.99,
-"volume": 191.01,
-"ticker": "KXNFLRECYDS-26DEC06CARMIN-MINJJEFFERSON18-195"
-},
-{
-"player": "Justin Jefferson",
-"stat": "receptions",
-"line": 13,
-"bid": 0.99,
-"ask": 1.0,
-"last": 0.99,
-"volume": 1799.45,
-"ticker": "KXNFLREC-26DEC06CARMIN-MINJJEFFERSON18-13"
-},
-{
-"player": "Justin Jefferson",
-"stat": "receptions",
-"line": 14,
-"bid": 0.0,
-"ask": 0.04,
-"last": 0.1,
-"volume": 304.06,
-"ticker": "KXNFLREC-26DEC06CARMIN-MINJJEFFERSON18-14"
-},
-{
-"player": "Kirk Cousins",
-"stat": "passing_tds",
-"line": 3,
-"bid": 0.0,
-"ask": 0.06,
-"last": 0.03,
-"volume": 13342.51,
-"ticker": "KXNFLPASSTDS-26DEC06CARMIN-MINKCOUSINS8-3"
-},
-{
-"player": "Kirk Cousins",
-"stat": "passing_tds",
-"line": 4,
-"bid": 0.0,
-"ask": 0.2,
-"last": 0.03,
-"volume": 2916.23,
-"ticker": "KXNFLPASSTDS-26DEC06CARMIN-MINKCOUSINS8-4"
-},
-{
-"player": "Kirk Cousins",
-"stat": "passing_tds",
-"line": 5,
-"bid": 0.0,
-"ask": 0.21,
-"last": 0.01,
-"volume": 406.48,
-"ticker": "KXNFLPASSTDS-26DEC06CARMIN-MINKCOUSINS8-5"
-},
-{
-"player": "Kirk Cousins",
-"stat": "passing_yards",
-"line": 150,
-"bid": 0.99,
-"ask": 1.0,
-"last": 0.99,
-"volume": 23403.61,
-"ticker": "KXNFLPASSYDS-26DEC06CARMIN-MINKCOUSINS8-150"
-},
-{
-"player": "Kirk Cousins",
-"stat": "passing_yards",
-"line": 175,
-"bid": 0.99,
-"ask": 1.0,
-"last": 0.99,
-"volume": 24903.59,
-"ticker": "KXNFLPASSYDS-26DEC06CARMIN-MINKCOUSINS8-175"
-},
-{
-"player": "Kirk Cousins",
-"stat": "passing_yards",
-"line": 200,
-"bid": 0.99,
-"ask": 1.0,
-"last": 0.99,
-"volume": 11257.16,
-"ticker": "KXNFLPASSYDS-26DEC06CARMIN-MINKCOUSINS8-200"
-},
-{
-"player": "Kirk Cousins",
-"stat": "passing_yards",
-"line": 225,
-"bid": 0.99,
-"ask": 1.0,
-"last": 0.99,
-"volume": 28258.9,
-"ticker": "KXNFLPASSYDS-26DEC06CARMIN-MINKCOUSINS8-225"
-},
-{
-"player": "Kirk Cousins",
-"stat": "passing_yards",
-"line": 250,
-"bid": 0.99,
-"ask": 1.0,
-"last": 0.99,
-"volume": 42993.2,
-"ticker": "KXNFLPASSYDS-26DEC06CARMIN-MINKCOUSINS8-250"
-},
-{
-"player": "Kirk Cousins",
-"stat": "passing_yards",
-"line": 275,
-"bid": 0.99,
-"ask": 1.0,
-"last": 0.99,
-"volume": 31815.85,
-"ticker": "KXNFLPASSYDS-26DEC06CARMIN-MINKCOUSINS8-275"
-},
-{
-"player": "Kirk Cousins",
-"stat": "passing_yards",
-"line": 300,
-"bid": 0.99,
-"ask": 1.0,
-"last": 0.99,
-"volume": 27420.82,
-"ticker": "KXNFLPASSYDS-26DEC06CARMIN-MINKCOUSINS8-300"
-},
-{
-"player": "Kirk Cousins",
-"stat": "passing_yards",
-"line": 325,
-"bid": 0.99,
-"ask": 1.0,
-"last": 0.99,
-"volume": 26789.13,
-"ticker": "KXNFLPASSYDS-26DEC06CARMIN-MINKCOUSINS8-325"
-},
-{
-"player": "Kirk Cousins",
-"stat": "passing_yards",
-"line": 350,
-"bid": 0.99,
-"ask": 1.0,
-"last": 0.99,
-"volume": 29589.27,
-"ticker": "KXNFLPASSYDS-26DEC06CARMIN-MINKCOUSINS8-350"
-},
-{
-"player": "Kirk Cousins",
-"stat": "passing_yards",
-"line": 375,
-"bid": 0.96,
-"ask": 1.0,
-"last": 0.99,
-"volume": 45298.41,
-"ticker": "KXNFLPASSYDS-26DEC06CARMIN-MINKCOUSINS8-375"
-},
-{
-"player": "Kirk Cousins",
-"stat": "passing_yards",
-"line": 400,
-"bid": 0.0,
-"ask": 0.02,
-"last": 0.09,
-"volume": 7677.79,
-"ticker": "KXNFLPASSYDS-26DEC06CARMIN-MINKCOUSINS8-400"
-},
-{
-"player": "Kirk Cousins",
-"stat": "passing_yards",
-"line": 425,
-"bid": 0.0,
-"ask": 0.03,
-"last": 0.09,
-"volume": 317.62,
-"ticker": "KXNFLPASSYDS-26DEC06CARMIN-MINKCOUSINS8-425"
-},
-{
-"player": "Kirk Cousins",
-"stat": "rushing_yards",
-"line": 5,
-"bid": 0.47,
-"ask": 0.54,
-"last": 0.63,
-"volume": 4744.17,
-"ticker": "KXNFLRSHYDS-26DEC06CARMIN-MINKCOUSINS8-5"
-},
-{
-"player": "Kirk Cousins",
-"stat": "rushing_yards",
-"line": 10,
-"bid": 0.02,
-"ask": 0.12,
-"last": 0.03,
-"volume": 10760.08,
-"ticker": "KXNFLRSHYDS-26DEC06CARMIN-MINKCOUSINS8-10"
-},
-{
-"player": "Kirk Cousins",
-"stat": "rushing_yards",
-"line": 15,
-"bid": 0.01,
-"ask": 0.12,
-"last": 0.07,
-"volume": 1276.49,
-"ticker": "KXNFLRSHYDS-26DEC06CARMIN-MINKCOUSINS8-15"
-},
-{
-"player": "Kirk Cousins",
-"stat": "rushing_yards",
-"line": 20,
-"bid": 0.0,
-"ask": 0.11,
-"last": 0.01,
-"volume": 101.0,
-"ticker": "KXNFLRSHYDS-26DEC06CARMIN-MINKCOUSINS8-20"
-},
-{
-"player": "Kirk Cousins",
-"stat": "rushing_yards",
-"line": 25,
-"bid": 0.01,
-"ask": 0.11,
-"last": 0.02,
-"volume": 667.5,
-"ticker": "KXNFLRSHYDS-26DEC06CARMIN-MINKCOUSINS8-25"
-},
-{
-"player": "Mitchell Evans",
-"stat": "receiving_yards",
-"line": 5,
-"bid": 0.99,
-"ask": 1.0,
-"last": 0.99,
-"volume": 37.01,
-"ticker": "KXNFLRECYDS-26DEC06CARMIN-CARMEVANS84-5"
-},
-{
-"player": "Mitchell Evans",
-"stat": "receiving_yards",
-"line": 10,
-"bid": 0.99,
-"ask": 1.0,
-"last": 0.99,
-"volume": 24547.61,
-"ticker": "KXNFLRECYDS-26DEC06CARMIN-CARMEVANS84-10"
-},
-{
-"player": "Mitchell Evans",
-"stat": "receiving_yards",
-"line": 15,
-"bid": 0.99,
-"ask": 1.0,
-"last": 0.99,
-"volume": 6247.99,
-"ticker": "KXNFLRECYDS-26DEC06CARMIN-CARMEVANS84-15"
-},
-{
-"player": "Mitchell Evans",
-"stat": "receiving_yards",
-"line": 20,
-"bid": 0.99,
-"ask": 1.0,
-"last": 0.99,
-"volume": 5643.14,
-"ticker": "KXNFLRECYDS-26DEC06CARMIN-CARMEVANS84-20"
-},
-{
-"player": "Mitchell Evans",
-"stat": "receiving_yards",
-"line": 25,
-"bid": 0.99,
-"ask": 1.0,
-"last": 0.99,
-"volume": 1968.77,
-"ticker": "KXNFLRECYDS-26DEC06CARMIN-CARMEVANS84-25"
-},
-{
-"player": "Mitchell Evans",
-"stat": "receiving_yards",
-"line": 30,
-"bid": 0.13,
-"ask": 0.38,
-"last": 0.2,
-"volume": 3630.7,
-"ticker": "KXNFLRECYDS-26DEC06CARMIN-CARMEVANS84-30"
-},
-{
-"player": "Mitchell Evans",
-"stat": "receiving_yards",
-"line": 40,
-"bid": 0.03,
-"ask": 0.18,
-"last": 0.13,
-"volume": 103.97,
-"ticker": "KXNFLRECYDS-26DEC06CARMIN-CARMEVANS84-40"
-},
-{
-"player": "Mitchell Evans",
-"stat": "receiving_yards",
-"line": 50,
-"bid": 0.0,
-"ask": 0.63,
-"last": 0.06,
-"volume": 35.0,
-"ticker": "KXNFLRECYDS-26DEC06CARMIN-CARMEVANS84-50"
-},
-{
-"player": "Mitchell Evans",
-"stat": "receptions",
-"line": 2,
-"bid": 0.99,
-"ask": 1.0,
-"last": 0.99,
-"volume": 7993.34,
-"ticker": "KXNFLREC-26DEC06CARMIN-CARMEVANS84-2"
-},
-{
-"player": "Mitchell Evans",
-"stat": "receptions",
-"line": 3,
-"bid": 0.2,
-"ask": 0.21,
-"last": 0.24,
-"volume": 3413.67,
-"ticker": "KXNFLREC-26DEC06CARMIN-CARMEVANS84-3"
-},
-{
-"player": "Mitchell Evans",
-"stat": "receptions",
-"line": 4,
-"bid": 0.03,
-"ask": 0.14,
-"last": 0.21,
-"volume": 1329.17,
-"ticker": "KXNFLREC-26DEC06CARMIN-CARMEVANS84-4"
-},
-{
-"player": "Mitchell Evans",
-"stat": "receptions",
-"line": 5,
-"bid": 0.0,
-"ask": 0.05,
-"last": 0.0,
-"volume": 0.0,
-"ticker": "KXNFLREC-26DEC06CARMIN-CARMEVANS84-5"
-},
-{
-"player": "T.J. Hockenson",
-"stat": "receiving_yards",
-"line": 20,
-"bid": 0.99,
-"ask": 1.0,
-"last": 0.99,
-"volume": 5419.35,
-"ticker": "KXNFLRECYDS-26DEC06CARMIN-MINTHOCKENSON87-20"
-},
-{
-"player": "T.J. Hockenson",
-"stat": "receiving_yards",
-"line": 25,
-"bid": 0.99,
-"ask": 1.0,
-"last": 0.99,
-"volume": 2680.67,
-"ticker": "KXNFLRECYDS-26DEC06CARMIN-MINTHOCKENSON87-25"
-},
-{
-"player": "T.J. Hockenson",
-"stat": "receiving_yards",
-"line": 30,
-"bid": 0.99,
-"ask": 1.0,
-"last": 0.99,
-"volume": 8044.98,
-"ticker": "KXNFLRECYDS-26DEC06CARMIN-MINTHOCKENSON87-30"
-},
-{
-"player": "T.J. Hockenson",
-"stat": "receiving_yards",
-"line": 40,
-"bid": 0.99,
-"ask": 1.0,
-"last": 0.99,
-"volume": 7227.74,
-"ticker": "KXNFLRECYDS-26DEC06CARMIN-MINTHOCKENSON87-40"
-},
-{
-"player": "T.J. Hockenson",
-"stat": "receiving_yards",
-"line": 50,
-"bid": 0.99,
-"ask": 1.0,
-"last": 0.99,
-"volume": 82051.23,
-"ticker": "KXNFLRECYDS-26DEC06CARMIN-MINTHOCKENSON87-50"
-},
-{
-"player": "T.J. Hockenson",
-"stat": "receiving_yards",
-"line": 60,
-"bid": 0.99,
-"ask": 1.0,
-"last": 0.99,
-"volume": 8717.03,
-"ticker": "KXNFLRECYDS-26DEC06CARMIN-MINTHOCKENSON87-60"
-},
-{
-"player": "T.J. Hockenson",
-"stat": "receiving_yards",
-"line": 70,
-"bid": 0.0,
-"ask": 0.09,
-"last": 0.1,
-"volume": 27303.79,
-"ticker": "KXNFLRECYDS-26DEC06CARMIN-MINTHOCKENSON87-70"
-},
-{
-"player": "T.J. Hockenson",
-"stat": "receiving_yards",
-"line": 80,
-"bid": 0.03,
-"ask": 0.09,
-"last": 0.07,
-"volume": 7726.73,
-"ticker": "KXNFLRECYDS-26DEC06CARMIN-MINTHOCKENSON87-80"
-},
-{
-"player": "T.J. Hockenson",
-"stat": "receiving_yards",
-"line": 90,
-"bid": 0.0,
-"ask": 0.04,
-"last": 0.03,
-"volume": 2305.15,
-"ticker": "KXNFLRECYDS-26DEC06CARMIN-MINTHOCKENSON87-90"
-},
-{
-"player": "T.J. Hockenson",
-"stat": "receiving_yards",
-"line": 100,
-"bid": 0.0,
-"ask": 0.04,
-"last": 0.07,
-"volume": 1202.44,
-"ticker": "KXNFLRECYDS-26DEC06CARMIN-MINTHOCKENSON87-100"
-},
-{
-"player": "T.J. Hockenson",
-"stat": "receiving_yards",
-"line": 110,
-"bid": 0.0,
-"ask": 0.04,
-"last": 0.0,
-"volume": 0.0,
-"ticker": "KXNFLRECYDS-26DEC06CARMIN-MINTHOCKENSON87-110"
-},
-{
-"player": "T.J. Hockenson",
-"stat": "receiving_yards",
-"line": 120,
-"bid": 0.0,
-"ask": 0.04,
-"last": 0.01,
-"volume": 20.0,
-"ticker": "KXNFLRECYDS-26DEC06CARMIN-MINTHOCKENSON87-120"
-},
-{
-"player": "T.J. Hockenson",
-"stat": "receptions",
-"line": 4,
-"bid": 0.99,
-"ask": 1.0,
-"last": 0.99,
-"volume": 4642.74,
-"ticker": "KXNFLREC-26DEC06CARMIN-MINTHOCKENSON87-4"
-},
-{
-"player": "T.J. Hockenson",
-"stat": "receptions",
-"line": 5,
-"bid": 0.03,
-"ask": 0.15,
-"last": 0.05,
-"volume": 16064.44,
-"ticker": "KXNFLREC-26DEC06CARMIN-MINTHOCKENSON87-5"
-},
-{
-"player": "T.J. Hockenson",
-"stat": "receptions",
-"line": 6,
-"bid": 0.0,
-"ask": 0.05,
-"last": 0.07,
-"volume": 55217.0,
-"ticker": "KXNFLREC-26DEC06CARMIN-MINTHOCKENSON87-6"
-},
-{
-"player": "T.J. Hockenson",
-"stat": "receptions",
-"line": 7,
-"bid": 0.0,
-"ask": 0.56,
-"last": 0.02,
-"volume": 243.09,
-"ticker": "KXNFLREC-26DEC06CARMIN-MINTHOCKENSON87-7"
-},
-{
-"player": "T.J. Hockenson",
-"stat": "receptions",
-"line": 8,
-"bid": 0.0,
-"ask": 0.57,
-"last": 0.01,
-"volume": 1233.6,
-"ticker": "KXNFLREC-26DEC06CARMIN-MINTHOCKENSON87-8"
-},
-{
-"player": "T.J. Hockenson",
-"stat": "receptions",
-"line": 9,
-"bid": 0.0,
-"ask": 0.1,
-"last": 0.01,
-"volume": 169.5,
-"ticker": "KXNFLREC-26DEC06CARMIN-MINTHOCKENSON87-9"
-},
-{
-"player": "T.J. Hockenson",
-"stat": "receptions",
-"line": 10,
-"bid": 0.0,
-"ask": 0.56,
-"last": 0.01,
-"volume": 336.78,
-"ticker": "KXNFLREC-26DEC06CARMIN-MINTHOCKENSON87-10"
-},
-{
-"player": "T.J. Hockenson",
-"stat": "receptions",
-"line": 11,
-"bid": 0.0,
-"ask": 0.57,
-"last": 0.01,
-"volume": 10.0,
-"ticker": "KXNFLREC-26DEC06CARMIN-MINTHOCKENSON87-11"
-},
-{
-"player": "Tai Felton",
-"stat": "receiving_yards",
-"line": 5,
-"bid": 0.99,
-"ask": 1.0,
-"last": 0.99,
-"volume": 32.01,
-"ticker": "KXNFLRECYDS-26DEC06CARMIN-MINTFELTON13-5"
-},
-{
-"player": "Tai Felton",
-"stat": "receiving_yards",
-"line": 10,
-"bid": 0.99,
-"ask": 1.0,
-"last": 0.99,
-"volume": 3573.29,
-"ticker": "KXNFLRECYDS-26DEC06CARMIN-MINTFELTON13-10"
-},
-{
-"player": "Tai Felton",
-"stat": "receiving_yards",
-"line": 15,
-"bid": 0.99,
-"ask": 1.0,
-"last": 0.99,
-"volume": 7282.31,
-"ticker": "KXNFLRECYDS-26DEC06CARMIN-MINTFELTON13-15"
-},
-{
-"player": "Tai Felton",
-"stat": "receiving_yards",
-"line": 20,
-"bid": 0.99,
-"ask": 1.0,
-"last": 0.99,
-"volume": 13090.8,
-"ticker": "KXNFLRECYDS-26DEC06CARMIN-MINTFELTON13-20"
-},
-{
-"player": "Tai Felton",
-"stat": "receiving_yards",
-"line": 25,
-"bid": 0.99,
-"ask": 1.0,
-"last": 0.99,
-"volume": 3182.84,
-"ticker": "KXNFLRECYDS-26DEC06CARMIN-MINTFELTON13-25"
-},
-{
-"player": "Tai Felton",
-"stat": "receiving_yards",
-"line": 30,
-"bid": 0.95,
-"ask": 1.0,
-"last": 0.99,
-"volume": 2898.42,
-"ticker": "KXNFLRECYDS-26DEC06CARMIN-MINTFELTON13-30"
-},
-{
-"player": "Tai Felton",
-"stat": "receiving_yards",
-"line": 40,
-"bid": 0.0,
-"ask": 0.57,
-"last": 0.02,
-"volume": 1017.19,
-"ticker": "KXNFLRECYDS-26DEC06CARMIN-MINTFELTON13-40"
-},
-{
-"player": "Tai Felton",
-"stat": "receiving_yards",
-"line": 50,
-"bid": 0.0,
-"ask": 0.04,
-"last": 0.04,
-"volume": 846.73,
-"ticker": "KXNFLRECYDS-26DEC06CARMIN-MINTFELTON13-50"
-},
-{
-"player": "Tai Felton",
-"stat": "receiving_yards",
-"line": 60,
-"bid": 0.0,
-"ask": 0.04,
-"last": 0.11,
-"volume": 270.18,
-"ticker": "KXNFLRECYDS-26DEC06CARMIN-MINTFELTON13-60"
-},
-{
-"player": "Tai Felton",
-"stat": "receiving_yards",
-"line": 70,
-"bid": 0.0,
-"ask": 0.04,
-"last": 0.01,
-"volume": 10.0,
-"ticker": "KXNFLRECYDS-26DEC06CARMIN-MINTFELTON13-70"
-},
-{
-"player": "Tai Felton",
-"stat": "receiving_yards",
-"line": 80,
-"bid": 0.0,
-"ask": 0.04,
-"last": 0.01,
-"volume": 20.0,
-"ticker": "KXNFLRECYDS-26DEC06CARMIN-MINTFELTON13-80"
-},
-{
-"player": "Tetairoa McMillan",
-"stat": "receiving_yards",
-"line": 25,
-"bid": 0.99,
-"ask": 1.0,
-"last": 0.99,
-"volume": 11132.84,
-"ticker": "KXNFLRECYDS-26DEC06CARMIN-CARTMCMILLAN4-25"
-},
-{
-"player": "Tetairoa McMillan",
-"stat": "receiving_yards",
-"line": 30,
-"bid": 0.99,
-"ask": 1.0,
-"last": 0.99,
-"volume": 9492.11,
-"ticker": "KXNFLRECYDS-26DEC06CARMIN-CARTMCMILLAN4-30"
-},
-{
-"player": "Tetairoa McMillan",
-"stat": "receiving_yards",
-"line": 40,
-"bid": 0.99,
-"ask": 1.0,
-"last": 0.99,
-"volume": 12523.02,
-"ticker": "KXNFLRECYDS-26DEC06CARMIN-CARTMCMILLAN4-40"
-},
-{
-"player": "Tetairoa McMillan",
-"stat": "receiving_yards",
-"line": 50,
-"bid": 0.99,
-"ask": 1.0,
-"last": 0.99,
-"volume": 15674.31,
-"ticker": "KXNFLRECYDS-26DEC06CARMIN-CARTMCMILLAN4-50"
-},
-{
-"player": "Tetairoa McMillan",
-"stat": "receiving_yards",
-"line": 60,
-"bid": 0.99,
-"ask": 1.0,
-"last": 0.99,
-"volume": 15449.43,
-"ticker": "KXNFLRECYDS-26DEC06CARMIN-CARTMCMILLAN4-60"
-},
-{
-"player": "Tetairoa McMillan",
-"stat": "receiving_yards",
-"line": 70,
-"bid": 0.99,
-"ask": 1.0,
-"last": 0.99,
-"volume": 9755.71,
-"ticker": "KXNFLRECYDS-26DEC06CARMIN-CARTMCMILLAN4-70"
-},
-{
-"player": "Tetairoa McMillan",
-"stat": "receiving_yards",
-"line": 80,
-"bid": 0.99,
-"ask": 1.0,
-"last": 0.99,
-"volume": 3291.43,
-"ticker": "KXNFLRECYDS-26DEC06CARMIN-CARTMCMILLAN4-80"
-},
-{
-"player": "Tetairoa McMillan",
-"stat": "receiving_yards",
-"line": 90,
-"bid": 0.99,
-"ask": 1.0,
-"last": 0.99,
-"volume": 2845.29,
-"ticker": "KXNFLRECYDS-26DEC06CARMIN-CARTMCMILLAN4-90"
-},
-{
-"player": "Tetairoa McMillan",
-"stat": "receiving_yards",
-"line": 100,
-"bid": 0.25,
-"ask": 0.57,
-"last": 0.47,
-"volume": 6507.41,
-"ticker": "KXNFLRECYDS-26DEC06CARMIN-CARTMCMILLAN4-100"
-},
-{
-"player": "Tetairoa McMillan",
-"stat": "receiving_yards",
-"line": 110,
-"bid": 0.13,
-"ask": 0.26,
-"last": 0.25,
-"volume": 2098.39,
-"ticker": "KXNFLRECYDS-26DEC06CARMIN-CARTMCMILLAN4-110"
-},
-{
-"player": "Tetairoa McMillan",
-"stat": "receiving_yards",
-"line": 120,
-"bid": 0.06,
-"ask": 0.89,
-"last": 0.94,
-"volume": 175.39,
-"ticker": "KXNFLRECYDS-26DEC06CARMIN-CARTMCMILLAN4-120"
-},
-{
-"player": "Tetairoa McMillan",
-"stat": "receiving_yards",
-"line": 130,
-"bid": 0.0,
-"ask": 0.63,
-"last": 0.09,
-"volume": 40.0,
-"ticker": "KXNFLRECYDS-26DEC06CARMIN-CARTMCMILLAN4-130"
-},
-{
-"player": "Tetairoa McMillan",
-"stat": "receiving_yards",
-"line": 140,
-"bid": 0.0,
-"ask": 0.04,
-"last": 0.03,
-"volume": 35.0,
-"ticker": "KXNFLRECYDS-26DEC06CARMIN-CARTMCMILLAN4-140"
-},
-{
-"player": "Tetairoa McMillan",
-"stat": "receptions",
-"line": 5,
-"bid": 0.99,
-"ask": 1.0,
-"last": 0.99,
-"volume": 13477.87,
-"ticker": "KXNFLREC-26DEC06CARMIN-CARTMCMILLAN4-5"
-},
-{
-"player": "Tetairoa McMillan",
-"stat": "receptions",
-"line": 6,
-"bid": 0.42,
-"ask": 0.49,
-"last": 0.75,
-"volume": 2812.66,
-"ticker": "KXNFLREC-26DEC06CARMIN-CARTMCMILLAN4-6"
-},
-{
-"player": "Tetairoa McMillan",
-"stat": "receptions",
-"line": 7,
-"bid": 0.13,
-"ask": 0.17,
-"last": 0.17,
-"volume": 449.88,
-"ticker": "KXNFLREC-26DEC06CARMIN-CARTMCMILLAN4-7"
-},
-{
-"player": "Tetairoa McMillan",
-"stat": "receptions",
-"line": 8,
-"bid": 0.0,
-"ask": 0.06,
-"last": 0.03,
-"volume": 23.7,
-"ticker": "KXNFLREC-26DEC06CARMIN-CARTMCMILLAN4-8"
-},
-{
-"player": "Tetairoa McMillan",
-"stat": "receptions",
-"line": 9,
-"bid": 0.0,
-"ask": 0.05,
-"last": 0.02,
-"volume": 41.39,
-"ticker": "KXNFLREC-26DEC06CARMIN-CARTMCMILLAN4-9"
-},
-{
-"player": "Tetairoa McMillan",
-"stat": "receptions",
-"line": 10,
-"bid": 0.0,
-"ask": 0.39,
-"last": 0.08,
-"volume": 128.28,
-"ticker": "KXNFLREC-26DEC06CARMIN-CARTMCMILLAN4-10"
-},
-{
-"player": "Tetairoa McMillan",
-"stat": "receptions",
-"line": 11,
-"bid": 0.0,
-"ask": 0.4,
-"last": 0.06,
-"volume": 31.27,
-"ticker": "KXNFLREC-26DEC06CARMIN-CARTMCMILLAN4-11"
-},
-{
-"player": "Tommy Tremble",
-"stat": "receiving_yards",
-"line": 10,
-"bid": 0.99,
-"ask": 1.0,
-"last": 0.99,
-"volume": 390.94,
-"ticker": "KXNFLRECYDS-26DEC06CARMIN-CARTTREMBLE82-10"
-},
-{
-"player": "Tommy Tremble",
-"stat": "receiving_yards",
-"line": 15,
-"bid": 0.99,
-"ask": 1.0,
-"last": 0.99,
-"volume": 548.58,
-"ticker": "KXNFLRECYDS-26DEC06CARMIN-CARTTREMBLE82-15"
-},
-{
-"player": "Tommy Tremble",
-"stat": "receiving_yards",
-"line": 20,
-"bid": 0.99,
-"ask": 1.0,
-"last": 0.99,
-"volume": 2486.15,
-"ticker": "KXNFLRECYDS-26DEC06CARMIN-CARTTREMBLE82-20"
-},
-{
-"player": "Tommy Tremble",
-"stat": "receiving_yards",
-"line": 25,
-"bid": 0.99,
-"ask": 1.0,
-"last": 0.99,
-"volume": 539.81,
-"ticker": "KXNFLRECYDS-26DEC06CARMIN-CARTTREMBLE82-25"
-},
-{
-"player": "Tommy Tremble",
-"stat": "receiving_yards",
-"line": 30,
-"bid": 0.99,
-"ask": 1.0,
-"last": 0.99,
-"volume": 3166.58,
-"ticker": "KXNFLRECYDS-26DEC06CARMIN-CARTTREMBLE82-30"
-},
-{
-"player": "Tommy Tremble",
-"stat": "receiving_yards",
-"line": 40,
-"bid": 0.94,
-"ask": 1.0,
-"last": 0.99,
-"volume": 2036.9,
-"ticker": "KXNFLRECYDS-26DEC06CARMIN-CARTTREMBLE82-40"
-},
-{
-"player": "Tommy Tremble",
-"stat": "receiving_yards",
-"line": 50,
-"bid": 0.03,
-"ask": 0.18,
-"last": 0.15,
-"volume": 1485.45,
-"ticker": "KXNFLRECYDS-26DEC06CARMIN-CARTTREMBLE82-50"
-},
-{
-"player": "Tommy Tremble",
-"stat": "receiving_yards",
-"line": 60,
-"bid": 0.0,
-"ask": 0.11,
-"last": 0.0,
-"volume": 0.0,
-"ticker": "KXNFLRECYDS-26DEC06CARMIN-CARTTREMBLE82-60"
-},
-{
-"player": "Tommy Tremble",
-"stat": "receptions",
-"line": 4,
-"bid": 0.99,
-"ask": 1.0,
-"last": 0.99,
-"volume": 4226.5,
-"ticker": "KXNFLREC-26DEC06CARMIN-CARTTREMBLE82-4"
-},
-{
-"player": "Tommy Tremble",
-"stat": "receptions",
-"line": 5,
-"bid": 0.18,
-"ask": 0.25,
-"last": 0.2,
-"volume": 1879.66,
-"ticker": "KXNFLREC-26DEC06CARMIN-CARTTREMBLE82-5"
-},
-{
-"player": "Tommy Tremble",
-"stat": "receptions",
-"line": 6,
-"bid": 0.0,
-"ask": 0.07,
-"last": 0.09,
-"volume": 407.19,
-"ticker": "KXNFLREC-26DEC06CARMIN-CARTTREMBLE82-6"
-}
-],
-"2026_13_BUF_NE": [
-{
-"player": "Corey Kiner",
-"stat": "carries",
-"line": 6,
-"bid": 0.99,
-"ask": 1.0,
-"last": 0.99,
-"volume": 4575.95,
-"ticker": "KXNFLRSHATT-26DEC06BUFNE-NECKINER9-6"
-},
-{
-"player": "Corey Kiner",
-"stat": "carries",
-"line": 9,
-"bid": 0.05,
-"ask": 0.25,
-"last": 0.25,
-"volume": 893.52,
-"ticker": "KXNFLRSHATT-26DEC06BUFNE-NECKINER9-9"
-},
-{
-"player": "Corey Kiner",
-"stat": "rushing_yards",
-"line": 10,
-"bid": 0.99,
-"ask": 1.0,
-"last": 0.99,
-"volume": 1887.44,
-"ticker": "KXNFLRSHYDS-26DEC06BUFNE-NECKINER9-10"
-},
-{
-"player": "Corey Kiner",
-"stat": "rushing_yards",
-"line": 15,
-"bid": 0.94,
-"ask": 1.0,
-"last": 0.97,
-"volume": 16475.81,
-"ticker": "KXNFLRSHYDS-26DEC06BUFNE-NECKINER9-15"
-},
-{
-"player": "Corey Kiner",
-"stat": "rushing_yards",
-"line": 20,
-"bid": 0.04,
-"ask": 0.64,
-"last": 0.13,
-"volume": 6558.0,
-"ticker": "KXNFLRSHYDS-26DEC06BUFNE-NECKINER9-20"
-},
-{
-"player": "Corey Kiner",
-"stat": "rushing_yards",
-"line": 25,
-"bid": 0.04,
-"ask": 0.47,
-"last": 0.16,
-"volume": 1206.57,
-"ticker": "KXNFLRSHYDS-26DEC06BUFNE-NECKINER9-25"
-},
-{
-"player": "Corey Kiner",
-"stat": "rushing_yards",
-"line": 30,
-"bid": 0.02,
-"ask": 0.34,
-"last": 0.05,
-"volume": 798.57,
-"ticker": "KXNFLRSHYDS-26DEC06BUFNE-NECKINER9-30"
-},
-{
-"player": "Corey Kiner",
-"stat": "rushing_yards",
-"line": 40,
-"bid": 0.01,
-"ask": 0.24,
-"last": 0.03,
-"volume": 2373.89,
-"ticker": "KXNFLRSHYDS-26DEC06BUFNE-NECKINER9-40"
-},
-{
-"player": "Corey Kiner",
-"stat": "rushing_yards",
-"line": 50,
-"bid": 0.01,
-"ask": 0.25,
-"last": 0.01,
-"volume": 631.74,
-"ticker": "KXNFLRSHYDS-26DEC06BUFNE-NECKINER9-50"
-},
-{
-"player": "Corey Kiner",
-"stat": "rushing_yards",
-"line": 60,
-"bid": 0.0,
-"ask": 0.29,
-"last": 0.01,
-"volume": 1.0,
-"ticker": "KXNFLRSHYDS-26DEC06BUFNE-NECKINER9-60"
-},
-{
-"player": "Corey Kiner",
-"stat": "rushing_yards",
-"line": 70,
-"bid": 0.01,
-"ask": 0.24,
-"last": 0.01,
-"volume": 459.48,
-"ticker": "KXNFLRSHYDS-26DEC06BUFNE-NECKINER9-70"
-},
-{
-"player": "DJ Moore",
-"stat": "receiving_yards",
-"line": 15,
-"bid": 0.99,
-"ask": 1.0,
-"last": 0.99,
-"volume": 214.3,
-"ticker": "KXNFLRECYDS-26DEC06BUFNE-BUFDMOORE2-15"
-},
-{
-"player": "DJ Moore",
-"stat": "receiving_yards",
-"line": 20,
-"bid": 0.99,
-"ask": 1.0,
-"last": 0.99,
-"volume": 6759.53,
-"ticker": "KXNFLRECYDS-26DEC06BUFNE-BUFDMOORE2-20"
-},
-{
-"player": "DJ Moore",
-"stat": "receiving_yards",
-"line": 25,
-"bid": 0.99,
-"ask": 1.0,
-"last": 0.99,
-"volume": 4938.78,
-"ticker": "KXNFLRECYDS-26DEC06BUFNE-BUFDMOORE2-25"
-},
-{
-"player": "DJ Moore",
-"stat": "receiving_yards",
-"line": 30,
-"bid": 0.99,
-"ask": 1.0,
-"last": 0.99,
-"volume": 15206.46,
-"ticker": "KXNFLRECYDS-26DEC06BUFNE-BUFDMOORE2-30"
-},
-{
-"player": "DJ Moore",
-"stat": "receiving_yards",
-"line": 40,
-"bid": 0.03,
-"ask": 0.36,
-"last": 0.07,
-"volume": 17686.87,
-"ticker": "KXNFLRECYDS-26DEC06BUFNE-BUFDMOORE2-40"
-},
-{
-"player": "DJ Moore",
-"stat": "receiving_yards",
-"line": 50,
-"bid": 0.0,
-"ask": 0.61,
-"last": 0.02,
-"volume": 22669.3,
-"ticker": "KXNFLRECYDS-26DEC06BUFNE-BUFDMOORE2-50"
-},
-{
-"player": "DJ Moore",
-"stat": "receiving_yards",
-"line": 60,
-"bid": 0.0,
-"ask": 0.58,
-"last": 0.01,
-"volume": 10614.72,
-"ticker": "KXNFLRECYDS-26DEC06BUFNE-BUFDMOORE2-60"
-},
-{
-"player": "DJ Moore",
-"stat": "receiving_yards",
-"line": 70,
-"bid": 0.0,
-"ask": 0.25,
-"last": 0.05,
-"volume": 6262.13,
-"ticker": "KXNFLRECYDS-26DEC06BUFNE-BUFDMOORE2-70"
-},
-{
-"player": "DJ Moore",
-"stat": "receiving_yards",
-"line": 80,
-"bid": 0.0,
-"ask": 0.04,
-"last": 0.03,
-"volume": 7346.45,
-"ticker": "KXNFLRECYDS-26DEC06BUFNE-BUFDMOORE2-80"
-},
-{
-"player": "DJ Moore",
-"stat": "receiving_yards",
-"line": 90,
-"bid": 0.0,
-"ask": 0.24,
-"last": 0.01,
-"volume": 2561.83,
-"ticker": "KXNFLRECYDS-26DEC06BUFNE-BUFDMOORE2-90"
-},
-{
-"player": "DJ Moore",
-"stat": "receiving_yards",
-"line": 100,
-"bid": 0.0,
-"ask": 0.25,
-"last": 0.03,
-"volume": 2471.25,
-"ticker": "KXNFLRECYDS-26DEC06BUFNE-BUFDMOORE2-100"
-},
-{
-"player": "DJ Moore",
-"stat": "receiving_yards",
-"line": 110,
-"bid": 0.0,
-"ask": 0.25,
-"last": 0.01,
-"volume": 131.15,
-"ticker": "KXNFLRECYDS-26DEC06BUFNE-BUFDMOORE2-110"
-},
-{
-"player": "DJ Moore",
-"stat": "receiving_yards",
-"line": 120,
-"bid": 0.0,
-"ask": 0.62,
-"last": 0.07,
-"volume": 16.3,
-"ticker": "KXNFLRECYDS-26DEC06BUFNE-BUFDMOORE2-120"
-},
-{
-"player": "DJ Moore",
-"stat": "receiving_yards",
-"line": 130,
-"bid": 0.0,
-"ask": 0.01,
-"last": 0.01,
-"volume": 1772.31,
-"ticker": "KXNFLRECYDS-26DEC06BUFNE-BUFDMOORE2-130"
-},
-{
-"player": "DJ Moore",
-"stat": "receptions",
-"line": 4,
-"bid": 0.99,
-"ask": 1.0,
-"last": 0.99,
-"volume": 8822.07,
-"ticker": "KXNFLREC-26DEC06BUFNE-BUFDMOORE2-4"
-},
-{
-"player": "DJ Moore",
-"stat": "receptions",
-"line": 5,
-"bid": 0.04,
-"ask": 0.57,
-"last": 0.15,
-"volume": 4993.86,
-"ticker": "KXNFLREC-26DEC06BUFNE-BUFDMOORE2-5"
-},
-{
-"player": "DJ Moore",
-"stat": "receptions",
-"line": 6,
-"bid": 0.01,
-"ask": 0.57,
-"last": 0.17,
-"volume": 2374.45,
-"ticker": "KXNFLREC-26DEC06BUFNE-BUFDMOORE2-6"
-},
-{
-"player": "DJ Moore",
-"stat": "receptions",
-"line": 7,
-"bid": 0.0,
-"ask": 0.43,
-"last": 0.01,
-"volume": 2444.0,
-"ticker": "KXNFLREC-26DEC06BUFNE-BUFDMOORE2-7"
-},
-{
-"player": "DJ Moore",
-"stat": "receptions",
-"line": 8,
-"bid": 0.0,
-"ask": 0.01,
-"last": 0.09,
-"volume": 687.0,
-"ticker": "KXNFLREC-26DEC06BUFNE-BUFDMOORE2-8"
-},
-{
-"player": "DJ Moore",
-"stat": "receptions",
-"line": 9,
-"bid": 0.0,
-"ask": 0.01,
-"last": 0.01,
-"volume": 802.06,
-"ticker": "KXNFLREC-26DEC06BUFNE-BUFDMOORE2-9"
-},
-{
-"player": "Dalton Kincaid",
-"stat": "receiving_yards",
-"line": 10,
-"bid": 0.99,
-"ask": 1.0,
-"last": 0.99,
-"volume": 4677.79,
-"ticker": "KXNFLRECYDS-26DEC06BUFNE-BUFDKINCAID86-10"
-},
-{
-"player": "Dalton Kincaid",
-"stat": "receiving_yards",
-"line": 15,
-"bid": 0.99,
-"ask": 1.0,
-"last": 0.99,
-"volume": 4609.58,
-"ticker": "KXNFLRECYDS-26DEC06BUFNE-BUFDKINCAID86-15"
-},
-{
-"player": "Dalton Kincaid",
-"stat": "receiving_yards",
-"line": 20,
-"bid": 0.99,
-"ask": 1.0,
-"last": 0.99,
-"volume": 8379.2,
-"ticker": "KXNFLRECYDS-26DEC06BUFNE-BUFDKINCAID86-20"
-},
-{
-"player": "Dalton Kincaid",
-"stat": "receiving_yards",
-"line": 25,
-"bid": 0.99,
-"ask": 1.0,
-"last": 0.99,
-"volume": 976.19,
-"ticker": "KXNFLRECYDS-26DEC06BUFNE-BUFDKINCAID86-25"
-},
-{
-"player": "Dalton Kincaid",
-"stat": "receiving_yards",
-"line": 30,
-"bid": 0.99,
-"ask": 1.0,
-"last": 0.98,
-"volume": 26096.74,
-"ticker": "KXNFLRECYDS-26DEC06BUFNE-BUFDKINCAID86-30"
-},
-{
-"player": "Dalton Kincaid",
-"stat": "receiving_yards",
-"line": 40,
-"bid": 0.8,
-"ask": 1.0,
-"last": 0.8,
-"volume": 37628.2,
-"ticker": "KXNFLRECYDS-26DEC06BUFNE-BUFDKINCAID86-40"
-},
-{
-"player": "Dalton Kincaid",
-"stat": "receiving_yards",
-"line": 50,
-"bid": 0.0,
-"ask": 0.58,
-"last": 0.01,
-"volume": 13422.1,
-"ticker": "KXNFLRECYDS-26DEC06BUFNE-BUFDKINCAID86-50"
-},
-{
-"player": "Dalton Kincaid",
-"stat": "receiving_yards",
-"line": 60,
-"bid": 0.0,
-"ask": 0.59,
-"last": 0.01,
-"volume": 6304.38,
-"ticker": "KXNFLRECYDS-26DEC06BUFNE-BUFDKINCAID86-60"
-},
-{
-"player": "Dalton Kincaid",
-"stat": "receiving_yards",
-"line": 70,
-"bid": 0.0,
-"ask": 0.57,
-"last": 0.02,
-"volume": 3171.66,
-"ticker": "KXNFLRECYDS-26DEC06BUFNE-BUFDKINCAID86-70"
-},
-{
-"player": "Dalton Kincaid",
-"stat": "receiving_yards",
-"line": 80,
-"bid": 0.0,
-"ask": 0.57,
-"last": 0.02,
-"volume": 1043.03,
-"ticker": "KXNFLRECYDS-26DEC06BUFNE-BUFDKINCAID86-80"
-},
-{
-"player": "Dalton Kincaid",
-"stat": "receiving_yards",
-"line": 90,
-"bid": 0.0,
-"ask": 0.24,
-"last": 0.03,
-"volume": 147.12,
-"ticker": "KXNFLRECYDS-26DEC06BUFNE-BUFDKINCAID86-90"
-},
-{
-"player": "Dalton Kincaid",
-"stat": "receptions",
-"line": 4,
-"bid": 0.99,
-"ask": 1.0,
-"last": 0.99,
-"volume": 7718.56,
-"ticker": "KXNFLREC-26DEC06BUFNE-BUFDKINCAID86-4"
-},
-{
-"player": "Dalton Kincaid",
-"stat": "receptions",
-"line": 5,
-"bid": 0.13,
-"ask": 0.58,
-"last": 0.27,
-"volume": 3169.91,
-"ticker": "KXNFLREC-26DEC06BUFNE-BUFDKINCAID86-5"
-},
-{
-"player": "Dalton Kincaid",
-"stat": "receptions",
-"line": 6,
-"bid": 0.03,
-"ask": 0.56,
-"last": 0.13,
-"volume": 1183.75,
-"ticker": "KXNFLREC-26DEC06BUFNE-BUFDKINCAID86-6"
-},
-{
-"player": "Dalton Kincaid",
-"stat": "receptions",
-"line": 7,
-"bid": 0.0,
-"ask": 0.42,
-"last": 0.07,
-"volume": 67.0,
-"ticker": "KXNFLREC-26DEC06BUFNE-BUFDKINCAID86-7"
-},
-{
-"player": "Dalton Kincaid",
-"stat": "receptions",
-"line": 8,
-"bid": 0.0,
-"ask": 0.01,
-"last": 0.0,
-"volume": 0.0,
-"ticker": "KXNFLREC-26DEC06BUFNE-BUFDKINCAID86-8"
-},
-{
-"player": "Dawson Knox",
-"stat": "receiving_yards",
-"line": 5,
-"bid": 0.99,
-"ask": 1.0,
-"last": 0.99,
-"volume": 1678.38,
-"ticker": "KXNFLRECYDS-26DEC06BUFNE-BUFDKNOX88-5"
-},
-{
-"player": "Dawson Knox",
-"stat": "receiving_yards",
-"line": 10,
-"bid": 0.99,
-"ask": 1.0,
-"last": 0.99,
-"volume": 9820.52,
-"ticker": "KXNFLRECYDS-26DEC06BUFNE-BUFDKNOX88-10"
-},
-{
-"player": "Dawson Knox",
-"stat": "receiving_yards",
-"line": 15,
-"bid": 0.99,
-"ask": 1.0,
-"last": 0.99,
-"volume": 575.43,
-"ticker": "KXNFLRECYDS-26DEC06BUFNE-BUFDKNOX88-15"
-},
-{
-"player": "Dawson Knox",
-"stat": "receiving_yards",
-"line": 20,
-"bid": 0.94,
-"ask": 1.0,
-"last": 0.99,
-"volume": 779.05,
-"ticker": "KXNFLRECYDS-26DEC06BUFNE-BUFDKNOX88-20"
-},
-{
-"player": "Dawson Knox",
-"stat": "receiving_yards",
-"line": 25,
-"bid": 0.0,
-"ask": 0.58,
-"last": 0.02,
-"volume": 1579.59,
-"ticker": "KXNFLRECYDS-26DEC06BUFNE-BUFDKNOX88-25"
-},
-{
-"player": "Dawson Knox",
-"stat": "receiving_yards",
-"line": 30,
-"bid": 0.0,
-"ask": 0.58,
-"last": 0.02,
-"volume": 1715.06,
-"ticker": "KXNFLRECYDS-26DEC06BUFNE-BUFDKNOX88-30"
-},
-{
-"player": "Dawson Knox",
-"stat": "receiving_yards",
-"line": 40,
-"bid": 0.03,
-"ask": 0.63,
-"last": 0.11,
-"volume": 46.26,
-"ticker": "KXNFLRECYDS-26DEC06BUFNE-BUFDKNOX88-40"
-},
-{
-"player": "Dawson Knox",
-"stat": "receiving_yards",
-"line": 50,
-"bid": 0.01,
-"ask": 0.65,
-"last": 0.0,
-"volume": 0.0,
-"ticker": "KXNFLRECYDS-26DEC06BUFNE-BUFDKNOX88-50"
-},
-{
-"player": "Dawson Knox",
-"stat": "receptions",
-"line": 1,
-"bid": 0.99,
-"ask": 1.0,
-"last": 0.99,
-"volume": 556.16,
-"ticker": "KXNFLREC-26DEC06BUFNE-BUFDKNOX88-1"
-},
-{
-"player": "Dawson Knox",
-"stat": "receptions",
-"line": 2,
-"bid": 0.03,
-"ask": 0.62,
-"last": 0.05,
-"volume": 4591.54,
-"ticker": "KXNFLREC-26DEC06BUFNE-BUFDKNOX88-2"
-},
-{
-"player": "Dawson Knox",
-"stat": "receptions",
-"line": 3,
-"bid": 0.03,
-"ask": 0.56,
-"last": 0.08,
-"volume": 1640.48,
-"ticker": "KXNFLREC-26DEC06BUFNE-BUFDKNOX88-3"
-},
-{
-"player": "Dawson Knox",
-"stat": "receptions",
-"line": 4,
-"bid": 0.0,
-"ask": 0.57,
-"last": 0.02,
-"volume": 297.0,
-"ticker": "KXNFLREC-26DEC06BUFNE-BUFDKNOX88-4"
-},
-{
-"player": "Dawson Knox",
-"stat": "receptions",
-"line": 5,
-"bid": 0.0,
-"ask": 0.57,
-"last": 0.01,
-"volume": 10.0,
-"ticker": "KXNFLREC-26DEC06BUFNE-BUFDKNOX88-5"
-},
-{
-"player": "DeMario Douglas",
-"stat": "receiving_yards",
-"line": 10,
-"bid": 0.99,
-"ask": 1.0,
-"last": 0.99,
-"volume": 684.0,
-"ticker": "KXNFLRECYDS-26DEC06BUFNE-NEDDOUGLAS3-10"
-},
-{
-"player": "DeMario Douglas",
-"stat": "receiving_yards",
-"line": 15,
-"bid": 0.99,
-"ask": 1.0,
-"last": 0.99,
-"volume": 1873.41,
-"ticker": "KXNFLRECYDS-26DEC06BUFNE-NEDDOUGLAS3-15"
-},
-{
-"player": "DeMario Douglas",
-"stat": "receiving_yards",
-"line": 20,
-"bid": 0.99,
-"ask": 1.0,
-"last": 0.99,
-"volume": 3261.65,
-"ticker": "KXNFLRECYDS-26DEC06BUFNE-NEDDOUGLAS3-20"
-},
-{
-"player": "DeMario Douglas",
-"stat": "receiving_yards",
-"line": 25,
-"bid": 0.99,
-"ask": 1.0,
-"last": 0.99,
-"volume": 3351.11,
-"ticker": "KXNFLRECYDS-26DEC06BUFNE-NEDDOUGLAS3-25"
-},
-{
-"player": "DeMario Douglas",
-"stat": "receiving_yards",
-"line": 30,
-"bid": 0.99,
-"ask": 1.0,
-"last": 0.99,
-"volume": 649.37,
-"ticker": "KXNFLRECYDS-26DEC06BUFNE-NEDDOUGLAS3-30"
-},
-{
-"player": "DeMario Douglas",
-"stat": "receiving_yards",
-"line": 40,
-"bid": 0.99,
-"ask": 1.0,
-"last": 0.99,
-"volume": 1605.45,
-"ticker": "KXNFLRECYDS-26DEC06BUFNE-NEDDOUGLAS3-40"
-},
-{
-"player": "DeMario Douglas",
-"stat": "receiving_yards",
-"line": 50,
-"bid": 0.99,
-"ask": 1.0,
-"last": 0.99,
-"volume": 771.96,
-"ticker": "KXNFLRECYDS-26DEC06BUFNE-NEDDOUGLAS3-50"
-},
-{
-"player": "DeMario Douglas",
-"stat": "receiving_yards",
-"line": 60,
-"bid": 0.99,
-"ask": 1.0,
-"last": 0.99,
-"volume": 15154.88,
-"ticker": "KXNFLRECYDS-26DEC06BUFNE-NEDDOUGLAS3-60"
-},
-{
-"player": "DeMario Douglas",
-"stat": "receiving_yards",
-"line": 70,
-"bid": 0.99,
-"ask": 1.0,
-"last": 0.99,
-"volume": 2497.6,
-"ticker": "KXNFLRECYDS-26DEC06BUFNE-NEDDOUGLAS3-70"
-},
-{
-"player": "DeMario Douglas",
-"stat": "receiving_yards",
-"line": 80,
-"bid": 0.13,
-"ask": 0.77,
-"last": 0.29,
-"volume": 3505.33,
-"ticker": "KXNFLRECYDS-26DEC06BUFNE-NEDDOUGLAS3-80"
-},
-{
-"player": "DeMario Douglas",
-"stat": "receiving_yards",
-"line": 85,
-"bid": 0.03,
-"ask": 0.65,
-"last": 0.0,
-"volume": 0.0,
-"ticker": "KXNFLRECYDS-26DEC06BUFNE-NEDDOUGLAS3-85"
-},
-{
-"player": "DeMario Douglas",
-"stat": "receptions",
-"line": 5,
-"bid": 0.99,
-"ask": 1.0,
-"last": 0.99,
-"volume": 623.79,
-"ticker": "KXNFLREC-26DEC06BUFNE-NEDDOUGLAS3-5"
-},
-{
-"player": "DeMario Douglas",
-"stat": "receptions",
-"line": 6,
-"bid": 0.13,
-"ask": 0.64,
-"last": 0.26,
-"volume": 770.61,
-"ticker": "KXNFLREC-26DEC06BUFNE-NEDDOUGLAS3-6"
-},
-{
-"player": "DeMario Douglas",
-"stat": "receptions",
-"line": 7,
-"bid": 0.0,
-"ask": 0.48,
-"last": 0.08,
-"volume": 32.83,
-"ticker": "KXNFLREC-26DEC06BUFNE-NEDDOUGLAS3-7"
-},
-{
-"player": "DeMario Douglas",
-"stat": "receptions",
-"line": 8,
-"bid": 0.01,
-"ask": 0.47,
-"last": 0.01,
-"volume": 10.0,
-"ticker": "KXNFLREC-26DEC06BUFNE-NEDDOUGLAS3-8"
-},
-{
-"player": "Eli Raridon",
-"stat": "receiving_yards",
-"line": 10,
-"bid": 0.99,
-"ask": 1.0,
-"last": 0.99,
-"volume": 127.39,
-"ticker": "KXNFLRECYDS-26DEC06BUFNE-NEERARIDON82-10"
-},
-{
-"player": "Eli Raridon",
-"stat": "receiving_yards",
-"line": 15,
-"bid": 0.99,
-"ask": 1.0,
-"last": 0.99,
-"volume": 289.48,
-"ticker": "KXNFLRECYDS-26DEC06BUFNE-NEERARIDON82-15"
-},
-{
-"player": "Eli Raridon",
-"stat": "receiving_yards",
-"line": 20,
-"bid": 0.99,
-"ask": 1.0,
-"last": 0.99,
-"volume": 5296.0,
-"ticker": "KXNFLRECYDS-26DEC06BUFNE-NEERARIDON82-20"
-},
-{
-"player": "Eli Raridon",
-"stat": "receiving_yards",
-"line": 25,
-"bid": 0.99,
-"ask": 1.0,
-"last": 0.99,
-"volume": 258.55,
-"ticker": "KXNFLRECYDS-26DEC06BUFNE-NEERARIDON82-25"
-},
-{
-"player": "Eli Raridon",
-"stat": "receiving_yards",
-"line": 30,
-"bid": 0.99,
-"ask": 1.0,
-"last": 0.95,
-"volume": 311.34,
-"ticker": "KXNFLRECYDS-26DEC06BUFNE-NEERARIDON82-30"
-},
-{
-"player": "Eli Raridon",
-"stat": "receiving_yards",
-"line": 40,
-"bid": 0.99,
-"ask": 1.0,
-"last": 0.99,
-"volume": 185.44,
-"ticker": "KXNFLRECYDS-26DEC06BUFNE-NEERARIDON82-40"
-},
-{
-"player": "Eli Raridon",
-"stat": "receiving_yards",
-"line": 50,
-"bid": 0.99,
-"ask": 1.0,
-"last": 0.99,
-"volume": 780.53,
-"ticker": "KXNFLRECYDS-26DEC06BUFNE-NEERARIDON82-50"
-},
-{
-"player": "Eli Raridon",
-"stat": "receiving_yards",
-"line": 60,
-"bid": 0.99,
-"ask": 1.0,
-"last": 0.99,
-"volume": 133.01,
-"ticker": "KXNFLRECYDS-26DEC06BUFNE-NEERARIDON82-60"
-},
-{
-"player": "Eli Raridon",
-"stat": "receiving_yards",
-"line": 70,
-"bid": 0.03,
-"ask": 0.74,
-"last": 0.03,
-"volume": 11117.56,
-"ticker": "KXNFLRECYDS-26DEC06BUFNE-NEERARIDON82-70"
-},
-{
-"player": "Eli Raridon",
-"stat": "receiving_yards",
-"line": 80,
-"bid": 0.0,
-"ask": 0.77,
-"last": 0.02,
-"volume": 7632.02,
-"ticker": "KXNFLRECYDS-26DEC06BUFNE-NEERARIDON82-80"
-},
-{
-"player": "Eli Raridon",
-"stat": "receiving_yards",
-"line": 85,
-"bid": 0.02,
-"ask": 0.04,
-"last": 0.03,
-"volume": 591.64,
-"ticker": "KXNFLRECYDS-26DEC06BUFNE-NEERARIDON82-85"
-},
-{
-"player": "Eli Raridon",
-"stat": "receiving_yards",
-"line": 90,
-"bid": 0.01,
-"ask": 0.06,
-"last": 0.03,
-"volume": 218.07,
-"ticker": "KXNFLRECYDS-26DEC06BUFNE-NEERARIDON82-90"
-},
-{
-"player": "Eli Raridon",
-"stat": "receptions",
-"line": 2,
-"bid": 0.99,
-"ask": 1.0,
-"last": 0.99,
-"volume": 824.86,
-"ticker": "KXNFLREC-26DEC06BUFNE-NEERARIDON82-2"
-},
-{
-"player": "Eli Raridon",
-"stat": "receptions",
-"line": 3,
-"bid": 0.2,
-"ask": 0.72,
-"last": 0.25,
-"volume": 3247.02,
-"ticker": "KXNFLREC-26DEC06BUFNE-NEERARIDON82-3"
-},
-{
-"player": "Eli Raridon",
-"stat": "receptions",
-"line": 4,
-"bid": 0.03,
-"ask": 0.19,
-"last": 0.07,
-"volume": 5817.34,
-"ticker": "KXNFLREC-26DEC06BUFNE-NEERARIDON82-4"
-},
-{
-"player": "Eli Raridon",
-"stat": "receptions",
-"line": 5,
-"bid": 0.0,
-"ask": 0.57,
-"last": 0.02,
-"volume": 2061.4,
-"ticker": "KXNFLREC-26DEC06BUFNE-NEERARIDON82-5"
-},
-{
-"player": "Eli Raridon",
-"stat": "receptions",
-"line": 6,
-"bid": 0.0,
-"ask": 0.57,
-"last": 0.02,
-"volume": 245.75,
-"ticker": "KXNFLREC-26DEC06BUFNE-NEERARIDON82-6"
-},
-{
-"player": "Eli Raridon",
-"stat": "receptions",
-"line": 7,
-"bid": 0.0,
-"ask": 0.43,
-"last": 0.1,
-"volume": 239.83,
-"ticker": "KXNFLREC-26DEC06BUFNE-NEERARIDON82-7"
-},
-{
-"player": "Hunter Henry",
-"stat": "receiving_yards",
-"line": 10,
-"bid": 0.99,
-"ask": 1.0,
-"last": 0.99,
-"volume": 771.37,
-"ticker": "KXNFLRECYDS-26DEC06BUFNE-NEHHENRY85-10"
-},
-{
-"player": "Hunter Henry",
-"stat": "receiving_yards",
-"line": 15,
-"bid": 0.99,
-"ask": 1.0,
-"last": 0.99,
-"volume": 4195.73,
-"ticker": "KXNFLRECYDS-26DEC06BUFNE-NEHHENRY85-15"
-},
-{
-"player": "Hunter Henry",
-"stat": "receiving_yards",
-"line": 20,
-"bid": 0.99,
-"ask": 1.0,
-"last": 0.99,
-"volume": 4521.23,
-"ticker": "KXNFLRECYDS-26DEC06BUFNE-NEHHENRY85-20"
-},
-{
-"player": "Hunter Henry",
-"stat": "receiving_yards",
-"line": 25,
-"bid": 0.99,
-"ask": 1.0,
-"last": 0.99,
-"volume": 11109.77,
-"ticker": "KXNFLRECYDS-26DEC06BUFNE-NEHHENRY85-25"
-},
-{
-"player": "Hunter Henry",
-"stat": "receiving_yards",
-"line": 30,
-"bid": 0.99,
-"ask": 1.0,
-"last": 0.99,
-"volume": 11444.06,
-"ticker": "KXNFLRECYDS-26DEC06BUFNE-NEHHENRY85-30"
-},
-{
-"player": "Hunter Henry",
-"stat": "receiving_yards",
-"line": 40,
-"bid": 0.04,
-"ask": 0.13,
-"last": 0.13,
-"volume": 6293.29,
-"ticker": "KXNFLRECYDS-26DEC06BUFNE-NEHHENRY85-40"
-},
-{
-"player": "Hunter Henry",
-"stat": "receiving_yards",
-"line": 50,
-"bid": 0.13,
-"ask": 0.19,
-"last": 0.13,
-"volume": 915.49,
-"ticker": "KXNFLRECYDS-26DEC06BUFNE-NEHHENRY85-50"
-},
-{
-"player": "Hunter Henry",
-"stat": "receiving_yards",
-"line": 60,
-"bid": 0.03,
-"ask": 0.53,
-"last": 0.16,
-"volume": 2268.85,
-"ticker": "KXNFLRECYDS-26DEC06BUFNE-NEHHENRY85-60"
-},
-{
-"player": "Hunter Henry",
-"stat": "receiving_yards",
-"line": 70,
-"bid": 0.03,
-"ask": 0.56,
-"last": 0.08,
-"volume": 100.0,
-"ticker": "KXNFLRECYDS-26DEC06BUFNE-NEHHENRY85-70"
-},
-{
-"player": "Hunter Henry",
-"stat": "receiving_yards",
-"line": 80,
-"bid": 0.0,
-"ask": 0.24,
-"last": 0.1,
-"volume": 303.84,
-"ticker": "KXNFLRECYDS-26DEC06BUFNE-NEHHENRY85-80"
-},
-{
-"player": "Hunter Henry",
-"stat": "receptions",
-"line": 2,
-"bid": 0.99,
-"ask": 1.0,
-"last": 0.99,
-"volume": 5033.14,
-"ticker": "KXNFLREC-26DEC06BUFNE-NEHHENRY85-2"
-},
-{
-"player": "Hunter Henry",
-"stat": "receptions",
-"line": 3,
-"bid": 0.2,
-"ask": 0.72,
-"last": 0.27,
-"volume": 16808.58,
-"ticker": "KXNFLREC-26DEC06BUFNE-NEHHENRY85-3"
-},
-{
-"player": "Hunter Henry",
-"stat": "receptions",
-"line": 4,
-"bid": 0.03,
-"ask": 0.56,
-"last": 0.06,
-"volume": 4463.62,
-"ticker": "KXNFLREC-26DEC06BUFNE-NEHHENRY85-4"
-},
-{
-"player": "Hunter Henry",
-"stat": "receptions",
-"line": 5,
-"bid": 0.0,
-"ask": 0.57,
-"last": 0.03,
-"volume": 1208.94,
-"ticker": "KXNFLREC-26DEC06BUFNE-NEHHENRY85-5"
-},
-{
-"player": "Hunter Henry",
-"stat": "receptions",
-"line": 6,
-"bid": 0.0,
-"ask": 0.57,
-"last": 0.11,
-"volume": 515.46,
-"ticker": "KXNFLREC-26DEC06BUFNE-NEHHENRY85-6"
-},
-{
-"player": "Hunter Henry",
-"stat": "receptions",
-"line": 7,
-"bid": 0.0,
-"ask": 0.57,
-"last": 0.01,
-"volume": 73.0,
-"ticker": "KXNFLREC-26DEC06BUFNE-NEHHENRY85-7"
-},
-{
-"player": "Hunter Henry",
-"stat": "receptions",
-"line": 8,
-"bid": 0.0,
-"ask": 0.01,
-"last": 0.01,
-"volume": 58.09,
-"ticker": "KXNFLREC-26DEC06BUFNE-NEHHENRY85-8"
-},
-{
-"player": "James Cook III",
-"stat": "carries",
-"line": 17,
-"bid": 0.09,
-"ask": 0.45,
-"last": 0.44,
-"volume": 8022.42,
-"ticker": "KXNFLRSHATT-26DEC06BUFNE-BUFJCOOK4-17"
-},
-{
-"player": "James Cook III",
-"stat": "carries",
-"line": 20,
-"bid": 0.0,
-"ask": 0.25,
-"last": 0.25,
-"volume": 22586.89,
-"ticker": "KXNFLRSHATT-26DEC06BUFNE-BUFJCOOK4-20"
-},
-{
-"player": "James Cook III",
-"stat": "carries",
-"line": 23,
-"bid": 0.01,
-"ask": 0.28,
-"last": 0.01,
-"volume": 2278.98,
-"ticker": "KXNFLRSHATT-26DEC06BUFNE-BUFJCOOK4-23"
-},
-{
-"player": "James Cook III",
-"stat": "receiving_yards",
-"line": 5,
-"bid": 0.99,
-"ask": 1.0,
-"last": 0.98,
-"volume": 2189.39,
-"ticker": "KXNFLRECYDS-26DEC06BUFNE-BUFJCOOK4-5"
-},
-{
-"player": "James Cook III",
-"stat": "receiving_yards",
-"line": 10,
-"bid": 0.94,
-"ask": 1.0,
-"last": 0.85,
-"volume": 9522.76,
-"ticker": "KXNFLRECYDS-26DEC06BUFNE-BUFJCOOK4-10"
-},
-{
-"player": "James Cook III",
-"stat": "receiving_yards",
-"line": 15,
-"bid": 0.03,
-"ask": 0.59,
-"last": 0.29,
-"volume": 1268.25,
-"ticker": "KXNFLRECYDS-26DEC06BUFNE-BUFJCOOK4-15"
-},
-{
-"player": "James Cook III",
-"stat": "receiving_yards",
-"line": 20,
-"bid": 0.03,
-"ask": 0.57,
-"last": 0.05,
-"volume": 1065.14,
-"ticker": "KXNFLRECYDS-26DEC06BUFNE-BUFJCOOK4-20"
-},
-{
-"player": "James Cook III",
-"stat": "receiving_yards",
-"line": 25,
-"bid": 0.03,
-"ask": 0.72,
-"last": 0.06,
-"volume": 332.73,
-"ticker": "KXNFLRECYDS-26DEC06BUFNE-BUFJCOOK4-25"
-},
-{
-"player": "James Cook III",
-"stat": "receiving_yards",
-"line": 30,
-"bid": 0.0,
-"ask": 0.25,
-"last": 0.14,
-"volume": 208.48,
-"ticker": "KXNFLRECYDS-26DEC06BUFNE-BUFJCOOK4-30"
-},
-{
-"player": "James Cook III",
-"stat": "receiving_yards",
-"line": 40,
-"bid": 0.0,
-"ask": 0.62,
-"last": 0.02,
-"volume": 182.05,
-"ticker": "KXNFLRECYDS-26DEC06BUFNE-BUFJCOOK4-40"
-},
-{
-"player": "James Cook III",
-"stat": "receiving_yards",
-"line": 50,
-"bid": 0.0,
-"ask": 0.24,
-"last": 0.05,
-"volume": 391.74,
-"ticker": "KXNFLRECYDS-26DEC06BUFNE-BUFJCOOK4-50"
-},
-{
-"player": "James Cook III",
-"stat": "receptions",
-"line": 2,
-"bid": 0.99,
-"ask": 1.0,
-"last": 0.99,
-"volume": 7216.07,
-"ticker": "KXNFLREC-26DEC06BUFNE-BUFJCOOK4-2"
-},
-{
-"player": "James Cook III",
-"stat": "receptions",
-"line": 3,
-"bid": 0.0,
-"ask": 0.57,
-"last": 0.05,
-"volume": 564.31,
-"ticker": "KXNFLREC-26DEC06BUFNE-BUFJCOOK4-3"
-},
-{
-"player": "James Cook III",
-"stat": "receptions",
-"line": 4,
-"bid": 0.0,
-"ask": 0.57,
-"last": 0.01,
-"volume": 160.51,
-"ticker": "KXNFLREC-26DEC06BUFNE-BUFJCOOK4-4"
-},
-{
-"player": "James Cook III",
-"stat": "receptions",
-"line": 5,
-"bid": 0.0,
-"ask": 0.57,
-"last": 0.01,
-"volume": 140.0,
-"ticker": "KXNFLREC-26DEC06BUFNE-BUFJCOOK4-5"
-},
-{
-"player": "James Cook III",
-"stat": "rushing_yards",
-"line": 40,
-"bid": 0.99,
-"ask": 1.0,
-"last": 0.99,
-"volume": 3943.67,
-"ticker": "KXNFLRSHYDS-26DEC06BUFNE-BUFJCOOK4-40"
-},
-{
-"player": "James Cook III",
-"stat": "rushing_yards",
-"line": 45,
-"bid": 0.99,
-"ask": 1.0,
-"last": 0.99,
-"volume": 4345.47,
-"ticker": "KXNFLRSHYDS-26DEC06BUFNE-BUFJCOOK4-45"
-},
-{
-"player": "James Cook III",
-"stat": "rushing_yards",
-"line": 50,
-"bid": 0.99,
-"ask": 1.0,
-"last": 0.99,
-"volume": 66436.28,
-"ticker": "KXNFLRSHYDS-26DEC06BUFNE-BUFJCOOK4-50"
-},
-{
-"player": "James Cook III",
-"stat": "rushing_yards",
-"line": 60,
-"bid": 0.04,
-"ask": 0.17,
-"last": 0.04,
-"volume": 80255.06,
-"ticker": "KXNFLRSHYDS-26DEC06BUFNE-BUFJCOOK4-60"
-},
-{
-"player": "James Cook III",
-"stat": "rushing_yards",
-"line": 70,
-"bid": 0.01,
-"ask": 0.15,
-"last": 0.06,
-"volume": 32249.72,
-"ticker": "KXNFLRSHYDS-26DEC06BUFNE-BUFJCOOK4-70"
-},
-{
-"player": "James Cook III",
-"stat": "rushing_yards",
-"line": 80,
-"bid": 0.0,
-"ask": 0.24,
-"last": 0.01,
-"volume": 72908.5,
-"ticker": "KXNFLRSHYDS-26DEC06BUFNE-BUFJCOOK4-80"
-},
-{
-"player": "James Cook III",
-"stat": "rushing_yards",
-"line": 90,
-"bid": 0.0,
-"ask": 0.24,
-"last": 0.01,
-"volume": 54868.21,
-"ticker": "KXNFLRSHYDS-26DEC06BUFNE-BUFJCOOK4-90"
-},
-{
-"player": "James Cook III",
-"stat": "rushing_yards",
-"line": 100,
-"bid": 0.0,
-"ask": 0.01,
-"last": 0.01,
-"volume": 14671.19,
-"ticker": "KXNFLRSHYDS-26DEC06BUFNE-BUFJCOOK4-100"
-},
-{
-"player": "James Cook III",
-"stat": "rushing_yards",
-"line": 110,
-"bid": 0.0,
-"ask": 0.01,
-"last": 0.01,
-"volume": 11780.71,
-"ticker": "KXNFLRSHYDS-26DEC06BUFNE-BUFJCOOK4-110"
-},
-{
-"player": "James Cook III",
-"stat": "rushing_yards",
-"line": 120,
-"bid": 0.0,
-"ask": 0.01,
-"last": 0.01,
-"volume": 5059.03,
-"ticker": "KXNFLRSHYDS-26DEC06BUFNE-BUFJCOOK4-120"
-},
-{
-"player": "James Cook III",
-"stat": "rushing_yards",
-"line": 130,
-"bid": 0.0,
-"ask": 0.06,
-"last": 0.24,
-"volume": 2107.36,
-"ticker": "KXNFLRSHYDS-26DEC06BUFNE-BUFJCOOK4-130"
-},
-{
-"player": "James Cook III",
-"stat": "rushing_yards",
-"line": 140,
-"bid": 0.0,
-"ask": 0.24,
-"last": 0.01,
-"volume": 286.89,
-"ticker": "KXNFLRSHYDS-26DEC06BUFNE-BUFJCOOK4-140"
-},
-{
-"player": "James Cook III",
-"stat": "rushing_yards",
-"line": 150,
-"bid": 0.0,
-"ask": 0.24,
-"last": 0.01,
-"volume": 2509.71,
-"ticker": "KXNFLRSHYDS-26DEC06BUFNE-BUFJCOOK4-150"
-},
-{
-"player": "James Cook III",
-"stat": "rushing_yards",
-"line": 160,
-"bid": 0.0,
-"ask": 0.24,
-"last": 0.01,
-"volume": 1119.61,
-"ticker": "KXNFLRSHYDS-26DEC06BUFNE-BUFJCOOK4-160"
-},
-{
-"player": "James Cook III",
-"stat": "rushing_yards",
-"line": 170,
-"bid": 0.0,
-"ask": 0.24,
-"last": 0.01,
-"volume": 246.27,
-"ticker": "KXNFLRSHYDS-26DEC06BUFNE-BUFJCOOK4-170"
-},
-{
-"player": "Josh Allen",
-"stat": "carries",
-"line": 10,
-"bid": 0.05,
-"ask": 0.42,
-"last": 0.16,
-"volume": 192.92,
-"ticker": "KXNFLRSHATT-26DEC06BUFNE-BUFJALLEN17-10"
-},
-{
-"player": "Josh Allen",
-"stat": "passing_tds",
-"line": 3,
-"bid": 0.0,
-"ask": 0.19,
-"last": 0.19,
-"volume": 24354.15,
-"ticker": "KXNFLPASSTDS-26DEC06BUFNE-BUFJALLEN17-3"
-},
-{
-"player": "Josh Allen",
-"stat": "passing_tds",
-"line": 4,
-"bid": 0.0,
-"ask": 0.2,
-"last": 0.04,
-"volume": 2691.32,
-"ticker": "KXNFLPASSTDS-26DEC06BUFNE-BUFJALLEN17-4"
-},
-{
-"player": "Josh Allen",
-"stat": "passing_tds",
-"line": 5,
-"bid": 0.0,
-"ask": 0.01,
-"last": 0.01,
-"volume": 640.0,
-"ticker": "KXNFLPASSTDS-26DEC06BUFNE-BUFJALLEN17-5"
-},
-{
-"player": "Josh Allen",
-"stat": "passing_yards",
-"line": 150,
-"bid": 0.99,
-"ask": 1.0,
-"last": 0.99,
-"volume": 36428.63,
-"ticker": "KXNFLPASSYDS-26DEC06BUFNE-BUFJALLEN17-150"
-},
-{
-"player": "Josh Allen",
-"stat": "passing_yards",
-"line": 175,
-"bid": 0.99,
-"ask": 1.0,
-"last": 0.99,
-"volume": 63284.95,
-"ticker": "KXNFLPASSYDS-26DEC06BUFNE-BUFJALLEN17-175"
-},
-{
-"player": "Josh Allen",
-"stat": "passing_yards",
-"line": 200,
-"bid": 0.99,
-"ask": 1.0,
-"last": 0.99,
-"volume": 54873.98,
-"ticker": "KXNFLPASSYDS-26DEC06BUFNE-BUFJALLEN17-200"
-},
-{
-"player": "Josh Allen",
-"stat": "passing_yards",
-"line": 225,
-"bid": 0.19,
-"ask": 0.27,
-"last": 0.18,
-"volume": 75983.95,
-"ticker": "KXNFLPASSYDS-26DEC06BUFNE-BUFJALLEN17-225"
-},
-{
-"player": "Josh Allen",
-"stat": "passing_yards",
-"line": 250,
-"bid": 0.01,
-"ask": 0.13,
-"last": 0.01,
-"volume": 43563.67,
-"ticker": "KXNFLPASSYDS-26DEC06BUFNE-BUFJALLEN17-250"
-},
-{
-"player": "Josh Allen",
-"stat": "passing_yards",
-"line": 275,
-"bid": 0.0,
-"ask": 0.18,
-"last": 0.01,
-"volume": 59220.32,
-"ticker": "KXNFLPASSYDS-26DEC06BUFNE-BUFJALLEN17-275"
-},
-{
-"player": "Josh Allen",
-"stat": "passing_yards",
-"line": 300,
-"bid": 0.0,
-"ask": 0.19,
-"last": 0.04,
-"volume": 20953.72,
-"ticker": "KXNFLPASSYDS-26DEC06BUFNE-BUFJALLEN17-300"
-},
-{
-"player": "Josh Allen",
-"stat": "passing_yards",
-"line": 325,
-"bid": 0.0,
-"ask": 0.01,
-"last": 0.01,
-"volume": 4492.62,
-"ticker": "KXNFLPASSYDS-26DEC06BUFNE-BUFJALLEN17-325"
-},
-{
-"player": "Josh Allen",
-"stat": "passing_yards",
-"line": 350,
-"bid": 0.0,
-"ask": 0.01,
-"last": 0.01,
-"volume": 3310.39,
-"ticker": "KXNFLPASSYDS-26DEC06BUFNE-BUFJALLEN17-350"
-},
-{
-"player": "Josh Allen",
-"stat": "rushing_yards",
-"line": 5,
-"bid": 0.99,
-"ask": 1.0,
-"last": 0.99,
-"volume": 36.01,
-"ticker": "KXNFLRSHYDS-26DEC06BUFNE-BUFJALLEN17-5"
-},
-{
-"player": "Josh Allen",
-"stat": "rushing_yards",
-"line": 10,
-"bid": 0.99,
-"ask": 1.0,
-"last": 0.99,
-"volume": 11569.33,
-"ticker": "KXNFLRSHYDS-26DEC06BUFNE-BUFJALLEN17-10"
-},
-{
-"player": "Josh Allen",
-"stat": "rushing_yards",
-"line": 15,
-"bid": 0.99,
-"ask": 1.0,
-"last": 0.99,
-"volume": 3747.13,
-"ticker": "KXNFLRSHYDS-26DEC06BUFNE-BUFJALLEN17-15"
-},
-{
-"player": "Josh Allen",
-"stat": "rushing_yards",
-"line": 20,
-"bid": 0.99,
-"ask": 1.0,
-"last": 0.99,
-"volume": 14075.81,
-"ticker": "KXNFLRSHYDS-26DEC06BUFNE-BUFJALLEN17-20"
-},
-{
-"player": "Josh Allen",
-"stat": "rushing_yards",
-"line": 25,
-"bid": 0.99,
-"ask": 1.0,
-"last": 0.99,
-"volume": 26524.29,
-"ticker": "KXNFLRSHYDS-26DEC06BUFNE-BUFJALLEN17-25"
-},
-{
-"player": "Josh Allen",
-"stat": "rushing_yards",
-"line": 30,
-"bid": 0.99,
-"ask": 1.0,
-"last": 0.99,
-"volume": 10921.1,
-"ticker": "KXNFLRSHYDS-26DEC06BUFNE-BUFJALLEN17-30"
-},
-{
-"player": "Josh Allen",
-"stat": "rushing_yards",
-"line": 40,
-"bid": 0.99,
-"ask": 1.0,
-"last": 0.99,
-"volume": 43210.37,
-"ticker": "KXNFLRSHYDS-26DEC06BUFNE-BUFJALLEN17-40"
-},
-{
-"player": "Josh Allen",
-"stat": "rushing_yards",
-"line": 50,
-"bid": 0.99,
-"ask": 1.0,
-"last": 0.99,
-"volume": 19361.74,
-"ticker": "KXNFLRSHYDS-26DEC06BUFNE-BUFJALLEN17-50"
-},
-{
-"player": "Josh Allen",
-"stat": "rushing_yards",
-"line": 60,
-"bid": 0.99,
-"ask": 1.0,
-"last": 0.99,
-"volume": 26212.33,
-"ticker": "KXNFLRSHYDS-26DEC06BUFNE-BUFJALLEN17-60"
-},
-{
-"player": "Josh Allen",
-"stat": "rushing_yards",
-"line": 70,
-"bid": 0.44,
-"ask": 0.75,
-"last": 0.35,
-"volume": 16226.9,
-"ticker": "KXNFLRSHYDS-26DEC06BUFNE-BUFJALLEN17-70"
-},
-{
-"player": "Josh Allen",
-"stat": "rushing_yards",
-"line": 80,
-"bid": 0.1,
-"ask": 0.2,
-"last": 0.1,
-"volume": 17862.17,
-"ticker": "KXNFLRSHYDS-26DEC06BUFNE-BUFJALLEN17-80"
-},
-{
-"player": "Khalil Shakir",
-"stat": "receiving_yards",
-"line": 10,
-"bid": 0.99,
-"ask": 1.0,
-"last": 0.99,
-"volume": 4399.78,
-"ticker": "KXNFLRECYDS-26DEC06BUFNE-BUFKSHAKIR10-10"
-},
-{
-"player": "Khalil Shakir",
-"stat": "receiving_yards",
-"line": 15,
-"bid": 0.99,
-"ask": 1.0,
-"last": 0.99,
-"volume": 6107.47,
-"ticker": "KXNFLRECYDS-26DEC06BUFNE-BUFKSHAKIR10-15"
-},
-{
-"player": "Khalil Shakir",
-"stat": "receiving_yards",
-"line": 20,
-"bid": 0.99,
-"ask": 1.0,
-"last": 0.99,
-"volume": 7750.61,
-"ticker": "KXNFLRECYDS-26DEC06BUFNE-BUFKSHAKIR10-20"
-},
-{
-"player": "Khalil Shakir",
-"stat": "receiving_yards",
-"line": 25,
-"bid": 0.99,
-"ask": 1.0,
-"last": 0.99,
-"volume": 9391.72,
-"ticker": "KXNFLRECYDS-26DEC06BUFNE-BUFKSHAKIR10-25"
-},
-{
-"player": "Khalil Shakir",
-"stat": "receiving_yards",
-"line": 30,
-"bid": 0.99,
-"ask": 1.0,
-"last": 0.99,
-"volume": 6493.8,
-"ticker": "KXNFLRECYDS-26DEC06BUFNE-BUFKSHAKIR10-30"
-},
-{
-"player": "Khalil Shakir",
-"stat": "receiving_yards",
-"line": 40,
-"bid": 0.99,
-"ask": 1.0,
-"last": 0.99,
-"volume": 26977.73,
-"ticker": "KXNFLRECYDS-26DEC06BUFNE-BUFKSHAKIR10-40"
-},
-{
-"player": "Khalil Shakir",
-"stat": "receiving_yards",
-"line": 50,
-"bid": 0.99,
-"ask": 1.0,
-"last": 0.99,
-"volume": 4560.11,
-"ticker": "KXNFLRECYDS-26DEC06BUFNE-BUFKSHAKIR10-50"
-},
-{
-"player": "Khalil Shakir",
-"stat": "receiving_yards",
-"line": 60,
-"bid": 0.99,
-"ask": 1.0,
-"last": 0.99,
-"volume": 3973.68,
-"ticker": "KXNFLRECYDS-26DEC06BUFNE-BUFKSHAKIR10-60"
-},
-{
-"player": "Khalil Shakir",
-"stat": "receiving_yards",
-"line": 70,
-"bid": 0.99,
-"ask": 1.0,
-"last": 0.99,
-"volume": 12848.06,
-"ticker": "KXNFLRECYDS-26DEC06BUFNE-BUFKSHAKIR10-70"
-},
-{
-"player": "Khalil Shakir",
-"stat": "receiving_yards",
-"line": 80,
-"bid": 0.99,
-"ask": 1.0,
-"last": 0.98,
-"volume": 10327.43,
-"ticker": "KXNFLRECYDS-26DEC06BUFNE-BUFKSHAKIR10-80"
-},
-{
-"player": "Khalil Shakir",
-"stat": "receiving_yards",
-"line": 90,
-"bid": 0.95,
-"ask": 1.0,
-"last": 0.99,
-"volume": 14310.6,
-"ticker": "KXNFLRECYDS-26DEC06BUFNE-BUFKSHAKIR10-90"
-},
-{
-"player": "Khalil Shakir",
-"stat": "receiving_yards",
-"line": 100,
-"bid": 0.0,
-"ask": 0.58,
-"last": 0.01,
-"volume": 12958.54,
-"ticker": "KXNFLRECYDS-26DEC06BUFNE-BUFKSHAKIR10-100"
-},
-{
-"player": "Khalil Shakir",
-"stat": "receiving_yards",
-"line": 105,
-"bid": 0.0,
-"ask": 0.59,
-"last": 0.01,
-"volume": 6324.55,
-"ticker": "KXNFLRECYDS-26DEC06BUFNE-BUFKSHAKIR10-105"
-},
-{
-"player": "Khalil Shakir",
-"stat": "receiving_yards",
-"line": 110,
-"bid": 0.0,
-"ask": 0.59,
-"last": 0.01,
-"volume": 531.13,
-"ticker": "KXNFLRECYDS-26DEC06BUFNE-BUFKSHAKIR10-110"
-},
-{
-"player": "Khalil Shakir",
-"stat": "receptions",
-"line": 5,
-"bid": 0.99,
-"ask": 1.0,
-"last": 0.99,
-"volume": 9503.23,
-"ticker": "KXNFLREC-26DEC06BUFNE-BUFKSHAKIR10-5"
-},
-{
-"player": "Khalil Shakir",
-"stat": "receptions",
-"line": 6,
-"bid": 0.03,
-"ask": 0.56,
-"last": 0.06,
-"volume": 4407.37,
-"ticker": "KXNFLREC-26DEC06BUFNE-BUFKSHAKIR10-6"
-},
-{
-"player": "Khalil Shakir",
-"stat": "receptions",
-"line": 7,
-"bid": 0.03,
-"ask": 0.52,
-"last": 0.09,
-"volume": 4910.49,
-"ticker": "KXNFLREC-26DEC06BUFNE-BUFKSHAKIR10-7"
-},
-{
-"player": "Khalil Shakir",
-"stat": "receptions",
-"line": 8,
-"bid": 0.04,
-"ask": 0.43,
-"last": 0.04,
-"volume": 431.91,
-"ticker": "KXNFLREC-26DEC06BUFNE-BUFKSHAKIR10-8"
-},
-{
-"player": "Khalil Shakir",
-"stat": "receptions",
-"line": 9,
-"bid": 0.0,
-"ask": 0.42,
-"last": 0.03,
-"volume": 44.89,
-"ticker": "KXNFLREC-26DEC06BUFNE-BUFKSHAKIR10-9"
-},
-{
-"player": "Mack Hollins",
-"stat": "receiving_yards",
-"line": 5,
-"bid": 0.99,
-"ask": 1.0,
-"last": 0.99,
-"volume": 35.01,
-"ticker": "KXNFLRECYDS-26DEC06BUFNE-NEMHOLLINS13-5"
-},
-{
-"player": "Mack Hollins",
-"stat": "receiving_yards",
-"line": 10,
-"bid": 0.99,
-"ask": 1.0,
-"last": 0.99,
-"volume": 2941.63,
-"ticker": "KXNFLRECYDS-26DEC06BUFNE-NEMHOLLINS13-10"
-},
-{
-"player": "Mack Hollins",
-"stat": "receiving_yards",
-"line": 15,
-"bid": 0.99,
-"ask": 1.0,
-"last": 0.99,
-"volume": 962.11,
-"ticker": "KXNFLRECYDS-26DEC06BUFNE-NEMHOLLINS13-15"
-},
-{
-"player": "Mack Hollins",
-"stat": "receiving_yards",
-"line": 20,
-"bid": 0.99,
-"ask": 1.0,
-"last": 0.99,
-"volume": 4609.55,
-"ticker": "KXNFLRECYDS-26DEC06BUFNE-NEMHOLLINS13-20"
-},
-{
-"player": "Mack Hollins",
-"stat": "receiving_yards",
-"line": 25,
-"bid": 0.99,
-"ask": 1.0,
-"last": 0.99,
-"volume": 11991.12,
-"ticker": "KXNFLRECYDS-26DEC06BUFNE-NEMHOLLINS13-25"
-},
-{
-"player": "Mack Hollins",
-"stat": "receiving_yards",
-"line": 30,
-"bid": 0.13,
-"ask": 0.6,
-"last": 0.15,
-"volume": 6572.87,
-"ticker": "KXNFLRECYDS-26DEC06BUFNE-NEMHOLLINS13-30"
-},
-{
-"player": "Mack Hollins",
-"stat": "receiving_yards",
-"line": 40,
-"bid": 0.14,
-"ask": 0.6,
-"last": 0.15,
-"volume": 2469.04,
-"ticker": "KXNFLRECYDS-26DEC06BUFNE-NEMHOLLINS13-40"
-},
-{
-"player": "Mack Hollins",
-"stat": "receiving_yards",
-"line": 50,
-"bid": 0.03,
-"ask": 0.57,
-"last": 0.08,
-"volume": 1118.04,
-"ticker": "KXNFLRECYDS-26DEC06BUFNE-NEMHOLLINS13-50"
-},
-{
-"player": "Mack Hollins",
-"stat": "receiving_yards",
-"line": 60,
-"bid": 0.0,
-"ask": 0.58,
-"last": 0.03,
-"volume": 537.36,
-"ticker": "KXNFLRECYDS-26DEC06BUFNE-NEMHOLLINS13-60"
-},
-{
-"player": "Mack Hollins",
-"stat": "receiving_yards",
-"line": 70,
-"bid": 0.02,
-"ask": 0.25,
-"last": 0.1,
-"volume": 202.51,
-"ticker": "KXNFLRECYDS-26DEC06BUFNE-NEMHOLLINS13-70"
-},
-{
-"player": "Mack Hollins",
-"stat": "receiving_yards",
-"line": 80,
-"bid": 0.0,
-"ask": 0.8,
-"last": 0.02,
-"volume": 256.0,
-"ticker": "KXNFLRECYDS-26DEC06BUFNE-NEMHOLLINS13-80"
-},
-{
-"player": "Mack Hollins",
-"stat": "receiving_yards",
-"line": 90,
-"bid": 0.0,
-"ask": 0.02,
-"last": 0.01,
-"volume": 222.0,
-"ticker": "KXNFLRECYDS-26DEC06BUFNE-NEMHOLLINS13-90"
-},
-{
-"player": "Mack Hollins",
-"stat": "receptions",
-"line": 4,
-"bid": 0.99,
-"ask": 1.0,
-"last": 0.99,
-"volume": 2255.79,
-"ticker": "KXNFLREC-26DEC06BUFNE-NEMHOLLINS13-4"
-},
-{
-"player": "Mack Hollins",
-"stat": "receptions",
-"line": 5,
-"bid": 0.2,
-"ask": 0.57,
-"last": 0.23,
-"volume": 928.29,
-"ticker": "KXNFLREC-26DEC06BUFNE-NEMHOLLINS13-5"
-},
-{
-"player": "Mack Hollins",
-"stat": "receptions",
-"line": 6,
-"bid": 0.03,
-"ask": 0.56,
-"last": 0.15,
-"volume": 928.17,
-"ticker": "KXNFLREC-26DEC06BUFNE-NEMHOLLINS13-6"
-},
-{
-"player": "Mack Hollins",
-"stat": "receptions",
-"line": 7,
-"bid": 0.0,
-"ask": 0.46,
-"last": 0.09,
-"volume": 411.62,
-"ticker": "KXNFLREC-26DEC06BUFNE-NEMHOLLINS13-7"
-},
-{
-"player": "Mack Hollins",
-"stat": "receptions",
-"line": 8,
-"bid": 0.01,
-"ask": 0.46,
-"last": 0.01,
-"volume": 22.0,
-"ticker": "KXNFLREC-26DEC06BUFNE-NEMHOLLINS13-8"
-},
-{
-"player": "Ray Davis",
-"stat": "rushing_yards",
-"line": 5,
-"bid": 0.04,
-"ask": 0.33,
-"last": 0.19,
-"volume": 12.67,
-"ticker": "KXNFLRSHYDS-26DEC06BUFNE-BUFRDAVIS7-5"
-},
-{
-"player": "Ray Davis",
-"stat": "rushing_yards",
-"line": 10,
-"bid": 0.05,
-"ask": 0.47,
-"last": 0.32,
-"volume": 622.03,
-"ticker": "KXNFLRSHYDS-26DEC06BUFNE-BUFRDAVIS7-10"
-},
-{
-"player": "Ray Davis",
-"stat": "rushing_yards",
-"line": 15,
-"bid": 0.04,
-"ask": 0.33,
-"last": 0.05,
-"volume": 288.41,
-"ticker": "KXNFLRSHYDS-26DEC06BUFNE-BUFRDAVIS7-15"
-},
-{
-"player": "Ray Davis",
-"stat": "rushing_yards",
-"line": 20,
-"bid": 0.01,
-"ask": 0.24,
-"last": 0.02,
-"volume": 1736.23,
-"ticker": "KXNFLRSHYDS-26DEC06BUFNE-BUFRDAVIS7-20"
-},
-{
-"player": "Ray Davis",
-"stat": "rushing_yards",
-"line": 25,
-"bid": 0.0,
-"ask": 0.45,
-"last": 0.01,
-"volume": 2496.0,
-"ticker": "KXNFLRSHYDS-26DEC06BUFNE-BUFRDAVIS7-25"
-},
-{
-"player": "Ray Davis",
-"stat": "rushing_yards",
-"line": 30,
-"bid": 0.0,
-"ask": 0.01,
-"last": 0.01,
-"volume": 1856.0,
-"ticker": "KXNFLRSHYDS-26DEC06BUFNE-BUFRDAVIS7-30"
-},
-{
-"player": "Ray Davis",
-"stat": "rushing_yards",
-"line": 40,
-"bid": 0.0,
-"ask": 0.01,
-"last": 0.01,
-"volume": 959.0,
-"ticker": "KXNFLRSHYDS-26DEC06BUFNE-BUFRDAVIS7-40"
-},
-{
-"player": "Rhamondre Stevenson",
-"stat": "carries",
-"line": 17,
-"bid": 0.03,
-"ask": 0.7,
-"last": 0.11,
-"volume": 2447.16,
-"ticker": "KXNFLRSHATT-26DEC06BUFNE-NERSTEVENSON38-17"
-},
-{
-"player": "Rhamondre Stevenson",
-"stat": "receiving_yards",
-"line": 5,
-"bid": 0.99,
-"ask": 1.0,
-"last": 0.99,
-"volume": 32.01,
-"ticker": "KXNFLRECYDS-26DEC06BUFNE-NERSTEVENSON38-5"
-},
-{
-"player": "Rhamondre Stevenson",
-"stat": "receiving_yards",
-"line": 10,
-"bid": 0.99,
-"ask": 1.0,
-"last": 0.99,
-"volume": 2176.56,
-"ticker": "KXNFLRECYDS-26DEC06BUFNE-NERSTEVENSON38-10"
-},
-{
-"player": "Rhamondre Stevenson",
-"stat": "receiving_yards",
-"line": 15,
-"bid": 0.99,
-"ask": 1.0,
-"last": 0.99,
-"volume": 5403.9,
-"ticker": "KXNFLRECYDS-26DEC06BUFNE-NERSTEVENSON38-15"
-},
-{
-"player": "Rhamondre Stevenson",
-"stat": "receiving_yards",
-"line": 20,
-"bid": 0.99,
-"ask": 1.0,
-"last": 0.99,
-"volume": 15079.93,
-"ticker": "KXNFLRECYDS-26DEC06BUFNE-NERSTEVENSON38-20"
-},
-{
-"player": "Rhamondre Stevenson",
-"stat": "receiving_yards",
-"line": 25,
-"bid": 0.2,
-"ask": 0.87,
-"last": 0.34,
-"volume": 8310.94,
-"ticker": "KXNFLRECYDS-26DEC06BUFNE-NERSTEVENSON38-25"
-},
-{
-"player": "Rhamondre Stevenson",
-"stat": "receiving_yards",
-"line": 30,
-"bid": 0.03,
-"ask": 0.57,
-"last": 0.06,
-"volume": 8780.16,
-"ticker": "KXNFLRECYDS-26DEC06BUFNE-NERSTEVENSON38-30"
-},
-{
-"player": "Rhamondre Stevenson",
-"stat": "receiving_yards",
-"line": 40,
-"bid": 0.03,
-"ask": 0.55,
-"last": 0.15,
-"volume": 6003.01,
-"ticker": "KXNFLRECYDS-26DEC06BUFNE-NERSTEVENSON38-40"
-},
-{
-"player": "Rhamondre Stevenson",
-"stat": "receiving_yards",
-"line": 50,
-"bid": 0.03,
-"ask": 0.57,
-"last": 0.11,
-"volume": 4514.71,
-"ticker": "KXNFLRECYDS-26DEC06BUFNE-NERSTEVENSON38-50"
-},
-{
-"player": "Rhamondre Stevenson",
-"stat": "receiving_yards",
-"line": 60,
-"bid": 0.01,
-"ask": 0.25,
-"last": 0.02,
-"volume": 386.49,
-"ticker": "KXNFLRECYDS-26DEC06BUFNE-NERSTEVENSON38-60"
-},
-{
-"player": "Rhamondre Stevenson",
-"stat": "receiving_yards",
-"line": 70,
-"bid": 0.01,
-"ask": 0.02,
-"last": 0.01,
-"volume": 50.0,
-"ticker": "KXNFLRECYDS-26DEC06BUFNE-NERSTEVENSON38-70"
-},
-{
-"player": "Rhamondre Stevenson",
-"stat": "receptions",
-"line": 4,
-"bid": 0.99,
-"ask": 1.0,
-"last": 0.99,
-"volume": 14641.24,
-"ticker": "KXNFLREC-26DEC06BUFNE-NERSTEVENSON38-4"
-},
-{
-"player": "Rhamondre Stevenson",
-"stat": "receptions",
-"line": 5,
-"bid": 0.15,
-"ask": 0.2,
-"last": 0.2,
-"volume": 6999.26,
-"ticker": "KXNFLREC-26DEC06BUFNE-NERSTEVENSON38-5"
-},
-{
-"player": "Rhamondre Stevenson",
-"stat": "receptions",
-"line": 6,
-"bid": 0.03,
-"ask": 0.26,
-"last": 0.08,
-"volume": 6135.69,
-"ticker": "KXNFLREC-26DEC06BUFNE-NERSTEVENSON38-6"
-},
-{
-"player": "Rhamondre Stevenson",
-"stat": "receptions",
-"line": 7,
-"bid": 0.0,
-"ask": 0.44,
-"last": 0.03,
-"volume": 317.98,
-"ticker": "KXNFLREC-26DEC06BUFNE-NERSTEVENSON38-7"
-},
-{
-"player": "Rhamondre Stevenson",
-"stat": "receptions",
-"line": 8,
-"bid": 0.0,
-"ask": 0.33,
-"last": 0.01,
-"volume": 139.0,
-"ticker": "KXNFLREC-26DEC06BUFNE-NERSTEVENSON38-8"
-},
-{
-"player": "Rhamondre Stevenson",
-"stat": "rushing_yards",
-"line": 30,
-"bid": 0.99,
-"ask": 1.0,
-"last": 0.99,
-"volume": 26084.4,
-"ticker": "KXNFLRSHYDS-26DEC06BUFNE-NERSTEVENSON38-30"
-},
-{
-"player": "Rhamondre Stevenson",
-"stat": "rushing_yards",
-"line": 40,
-"bid": 0.62,
-"ask": 0.95,
-"last": 0.93,
-"volume": 26513.46,
-"ticker": "KXNFLRSHYDS-26DEC06BUFNE-NERSTEVENSON38-40"
-},
-{
-"player": "Rhamondre Stevenson",
-"stat": "rushing_yards",
-"line": 50,
-"bid": 0.05,
-"ask": 0.4,
-"last": 0.05,
-"volume": 22802.37,
-"ticker": "KXNFLRSHYDS-26DEC06BUFNE-NERSTEVENSON38-50"
-},
-{
-"player": "Rhamondre Stevenson",
-"stat": "rushing_yards",
-"line": 55,
-"bid": 0.04,
-"ask": 0.24,
-"last": 0.2,
-"volume": 40424.42,
-"ticker": "KXNFLRSHYDS-26DEC06BUFNE-NERSTEVENSON38-55"
-},
-{
-"player": "Rhamondre Stevenson",
-"stat": "rushing_yards",
-"line": 60,
-"bid": 0.04,
-"ask": 0.19,
-"last": 0.04,
-"volume": 87744.59,
-"ticker": "KXNFLRSHYDS-26DEC06BUFNE-NERSTEVENSON38-60"
-},
-{
-"player": "Rhamondre Stevenson",
-"stat": "rushing_yards",
-"line": 70,
-"bid": 0.01,
-"ask": 0.22,
-"last": 0.03,
-"volume": 3236.17,
-"ticker": "KXNFLRSHYDS-26DEC06BUFNE-NERSTEVENSON38-70"
-},
-{
-"player": "Rhamondre Stevenson",
-"stat": "rushing_yards",
-"line": 80,
-"bid": 0.0,
-"ask": 0.22,
-"last": 0.03,
-"volume": 2753.1,
-"ticker": "KXNFLRSHYDS-26DEC06BUFNE-NERSTEVENSON38-80"
-},
-{
-"player": "Rhamondre Stevenson",
-"stat": "rushing_yards",
-"line": 90,
-"bid": 0.0,
-"ask": 0.01,
-"last": 0.01,
-"volume": 742.64,
-"ticker": "KXNFLRSHYDS-26DEC06BUFNE-NERSTEVENSON38-90"
-},
-{
-"player": "Rhamondre Stevenson",
-"stat": "rushing_yards",
-"line": 100,
-"bid": 0.0,
-"ask": 0.01,
-"last": 0.01,
-"volume": 1536.44,
-"ticker": "KXNFLRSHYDS-26DEC06BUFNE-NERSTEVENSON38-100"
-},
-{
-"player": "Rhamondre Stevenson",
-"stat": "rushing_yards",
-"line": 110,
-"bid": 0.0,
-"ask": 0.01,
-"last": 0.01,
-"volume": 61.0,
-"ticker": "KXNFLRSHYDS-26DEC06BUFNE-NERSTEVENSON38-110"
-},
-{
-"player": "Rhamondre Stevenson",
-"stat": "rushing_yards",
-"line": 120,
-"bid": 0.0,
-"ask": 0.01,
-"last": 0.01,
-"volume": 891.86,
-"ticker": "KXNFLRSHYDS-26DEC06BUFNE-NERSTEVENSON38-120"
-},
-{
-"player": "Tommy DeVito",
-"stat": "passing_tds",
-"line": 3,
-"bid": 0.0,
-"ask": 0.22,
-"last": 0.02,
-"volume": 21271.4,
-"ticker": "KXNFLPASSTDS-26DEC06BUFNE-NETDEVITO16-3"
-},
-{
-"player": "Tommy DeVito",
-"stat": "passing_yards",
-"line": 100,
-"bid": 0.99,
-"ask": 1.0,
-"last": 0.99,
-"volume": 7053.77,
-"ticker": "KXNFLPASSYDS-26DEC06BUFNE-NETDEVITO16-100"
-},
-{
-"player": "Tommy DeVito",
-"stat": "passing_yards",
-"line": 125,
-"bid": 0.99,
-"ask": 1.0,
-"last": 0.99,
-"volume": 5446.51,
-"ticker": "KXNFLPASSYDS-26DEC06BUFNE-NETDEVITO16-125"
-},
-{
-"player": "Tommy DeVito",
-"stat": "passing_yards",
-"line": 150,
-"bid": 0.99,
-"ask": 1.0,
-"last": 0.99,
-"volume": 22351.93,
-"ticker": "KXNFLPASSYDS-26DEC06BUFNE-NETDEVITO16-150"
-},
-{
-"player": "Tommy DeVito",
-"stat": "passing_yards",
-"line": 175,
-"bid": 0.99,
-"ask": 1.0,
-"last": 0.99,
-"volume": 37628.89,
-"ticker": "KXNFLPASSYDS-26DEC06BUFNE-NETDEVITO16-175"
-},
-{
-"player": "Tommy DeVito",
-"stat": "passing_yards",
-"line": 200,
-"bid": 0.99,
-"ask": 1.0,
-"last": 0.99,
-"volume": 41806.51,
-"ticker": "KXNFLPASSYDS-26DEC06BUFNE-NETDEVITO16-200"
-},
-{
-"player": "Tommy DeVito",
-"stat": "passing_yards",
-"line": 225,
-"bid": 0.99,
-"ask": 1.0,
-"last": 0.99,
-"volume": 24015.77,
-"ticker": "KXNFLPASSYDS-26DEC06BUFNE-NETDEVITO16-225"
-},
-{
-"player": "Tommy DeVito",
-"stat": "passing_yards",
-"line": 250,
-"bid": 0.99,
-"ask": 1.0,
-"last": 0.99,
-"volume": 64265.54,
-"ticker": "KXNFLPASSYDS-26DEC06BUFNE-NETDEVITO16-250"
-},
-{
-"player": "Tommy DeVito",
-"stat": "passing_yards",
-"line": 275,
-"bid": 0.1,
-"ask": 0.21,
-"last": 0.1,
-"volume": 116244.94,
-"ticker": "KXNFLPASSYDS-26DEC06BUFNE-NETDEVITO16-275"
-},
-{
-"player": "Tommy DeVito",
-"stat": "passing_yards",
-"line": 300,
-"bid": 0.05,
-"ask": 0.23,
-"last": 0.24,
-"volume": 77955.7,
-"ticker": "KXNFLPASSYDS-26DEC06BUFNE-NETDEVITO16-300"
-},
-{
-"player": "Tommy DeVito",
-"stat": "passing_yards",
-"line": 325,
-"bid": 0.01,
-"ask": 0.24,
-"last": 0.06,
-"volume": 10352.3,
-"ticker": "KXNFLPASSYDS-26DEC06BUFNE-NETDEVITO16-325"
-},
-{
-"player": "Tommy DeVito",
-"stat": "rushing_yards",
-"line": 10,
-"bid": 0.99,
-"ask": 1.0,
-"last": 0.99,
-"volume": 3925.51,
-"ticker": "KXNFLRSHYDS-26DEC06BUFNE-NETDEVITO16-10"
-},
-{
-"player": "Tommy DeVito",
-"stat": "rushing_yards",
-"line": 15,
-"bid": 0.99,
-"ask": 1.0,
-"last": 0.96,
-"volume": 2242.07,
-"ticker": "KXNFLRSHYDS-26DEC06BUFNE-NETDEVITO16-15"
-},
-{
-"player": "Tommy DeVito",
-"stat": "rushing_yards",
-"line": 20,
-"bid": 0.99,
-"ask": 1.0,
-"last": 0.99,
-"volume": 18185.83,
-"ticker": "KXNFLRSHYDS-26DEC06BUFNE-NETDEVITO16-20"
-},
-{
-"player": "Tommy DeVito",
-"stat": "rushing_yards",
-"line": 25,
-"bid": 0.99,
-"ask": 1.0,
-"last": 0.99,
-"volume": 24443.41,
-"ticker": "KXNFLRSHYDS-26DEC06BUFNE-NETDEVITO16-25"
-},
-{
-"player": "Tommy DeVito",
-"stat": "rushing_yards",
-"line": 30,
-"bid": 0.79,
-"ask": 0.99,
-"last": 0.95,
-"volume": 8267.79,
-"ticker": "KXNFLRSHYDS-26DEC06BUFNE-NETDEVITO16-30"
-},
-{
-"player": "Tommy DeVito",
-"stat": "rushing_yards",
-"line": 40,
-"bid": 0.04,
-"ask": 0.48,
-"last": 0.2,
-"volume": 2099.86,
-"ticker": "KXNFLRSHYDS-26DEC06BUFNE-NETDEVITO16-40"
-},
-{
-"player": "Tommy DeVito",
-"stat": "rushing_yards",
-"line": 50,
-"bid": 0.01,
-"ask": 0.41,
-"last": 0.04,
-"volume": 1251.51,
-"ticker": "KXNFLRSHYDS-26DEC06BUFNE-NETDEVITO16-50"
-},
-{
-"player": "Ty Johnson",
-"stat": "receiving_yards",
-"line": 5,
-"bid": 0.99,
-"ask": 1.0,
-"last": 0.99,
-"volume": 1115.38,
-"ticker": "KXNFLRECYDS-26DEC06BUFNE-BUFTJOHNSON26-5"
-},
-{
-"player": "Ty Johnson",
-"stat": "receiving_yards",
-"line": 10,
-"bid": 0.99,
-"ask": 1.0,
-"last": 0.99,
-"volume": 3537.01,
-"ticker": "KXNFLRECYDS-26DEC06BUFNE-BUFTJOHNSON26-10"
-},
-{
-"player": "Ty Johnson",
-"stat": "receiving_yards",
-"line": 15,
-"bid": 0.0,
-"ask": 0.58,
-"last": 0.02,
-"volume": 4985.59,
-"ticker": "KXNFLRECYDS-26DEC06BUFNE-BUFTJOHNSON26-15"
-},
-{
-"player": "Ty Johnson",
-"stat": "receiving_yards",
-"line": 20,
-"bid": 0.0,
-"ask": 0.58,
-"last": 0.02,
-"volume": 4813.86,
-"ticker": "KXNFLRECYDS-26DEC06BUFNE-BUFTJOHNSON26-20"
-},
-{
-"player": "Ty Johnson",
-"stat": "receiving_yards",
-"line": 25,
-"bid": 0.0,
-"ask": 0.58,
-"last": 0.02,
-"volume": 628.49,
-"ticker": "KXNFLRECYDS-26DEC06BUFNE-BUFTJOHNSON26-25"
-},
-{
-"player": "Ty Johnson",
-"stat": "receiving_yards",
-"line": 30,
-"bid": 0.03,
-"ask": 0.57,
-"last": 0.13,
-"volume": 2397.96,
-"ticker": "KXNFLRECYDS-26DEC06BUFNE-BUFTJOHNSON26-30"
-},
-{
-"player": "Ty Johnson",
-"stat": "receiving_yards",
-"line": 40,
-"bid": 0.0,
-"ask": 0.24,
-"last": 0.02,
-"volume": 743.39,
-"ticker": "KXNFLRECYDS-26DEC06BUFNE-BUFTJOHNSON26-40"
-},
-{
-"player": "Ty Johnson",
-"stat": "receiving_yards",
-"line": 50,
-"bid": 0.0,
-"ask": 0.01,
-"last": 0.03,
-"volume": 308.43,
-"ticker": "KXNFLRECYDS-26DEC06BUFNE-BUFTJOHNSON26-50"
-},
-{
-"player": "Ty Johnson",
-"stat": "receiving_yards",
-"line": 60,
-"bid": 0.0,
-"ask": 0.01,
-"last": 0.09,
-"volume": 301.32,
-"ticker": "KXNFLRECYDS-26DEC06BUFNE-BUFTJOHNSON26-60"
-},
-{
-"player": "Ty Johnson",
-"stat": "receptions",
-"line": 1,
-"bid": 0.99,
-"ask": 1.0,
-"last": 0.88,
-"volume": 325.79,
-"ticker": "KXNFLREC-26DEC06BUFNE-BUFTJOHNSON26-1"
-},
-{
-"player": "Ty Johnson",
-"stat": "receptions",
-"line": 2,
-"bid": 0.03,
-"ask": 0.57,
-"last": 0.13,
-"volume": 4376.94,
-"ticker": "KXNFLREC-26DEC06BUFNE-BUFTJOHNSON26-2"
-},
-{
-"player": "Ty Johnson",
-"stat": "receptions",
-"line": 3,
-"bid": 0.03,
-"ask": 0.56,
-"last": 0.13,
-"volume": 2807.27,
-"ticker": "KXNFLREC-26DEC06BUFNE-BUFTJOHNSON26-3"
-},
-{
-"player": "Ty Johnson",
-"stat": "receptions",
-"line": 4,
-"bid": 0.0,
-"ask": 0.57,
-"last": 0.02,
-"volume": 421.04,
-"ticker": "KXNFLREC-26DEC06BUFNE-BUFTJOHNSON26-4"
-},
-{
-"player": "Ty Johnson",
-"stat": "receptions",
-"line": 5,
-"bid": 0.0,
-"ask": 0.57,
-"last": 0.01,
-"volume": 930.77,
-"ticker": "KXNFLREC-26DEC06BUFNE-BUFTJOHNSON26-5"
-},
-{
-"player": "Ty Johnson",
-"stat": "receptions",
-"line": 6,
-"bid": 0.0,
-"ask": 0.57,
-"last": 0.01,
-"volume": 26.08,
-"ticker": "KXNFLREC-26DEC06BUFNE-BUFTJOHNSON26-6"
-}
-],
 "2026_13_DAL_SEA": [
 {
 "player": "AJ Barner",
@@ -5351,7 +47,7 @@
 "bid": 0.54,
 "ask": 0.55,
 "last": 0.54,
-"volume": 4863.83,
+"volume": 5039.13,
 "ticker": "KXNFLRECYDS-26DEC07DALSEA-SEAABARNER88-25"
 },
 {
@@ -5371,7 +67,7 @@
 "bid": 0.27,
 "ask": 0.28,
 "last": 0.27,
-"volume": 0.01,
+"volume": 93.08,
 "ticker": "KXNFLRECYDS-26DEC07DALSEA-SEAABARNER88-40"
 },
 {
@@ -5379,7 +75,7 @@
 "stat": "receiving_yards",
 "line": 50,
 "bid": 0.16,
-"ask": 0.17,
+"ask": 0.18,
 "last": 0.0,
 "volume": 0.0,
 "ticker": "KXNFLRECYDS-26DEC07DALSEA-SEAABARNER88-50"
@@ -5389,7 +85,7 @@
 "stat": "receiving_yards",
 "line": 60,
 "bid": 0.09,
-"ask": 0.1,
+"ask": 0.11,
 "last": 0.0,
 "volume": 0.0,
 "ticker": "KXNFLRECYDS-26DEC07DALSEA-SEAABARNER88-60"
@@ -5398,8 +94,8 @@
 "player": "AJ Barner",
 "stat": "receiving_yards",
 "line": 70,
-"bid": 0.04,
-"ask": 0.07,
+"bid": 0.05,
+"ask": 0.06,
 "last": 0.0,
 "volume": 0.0,
 "ticker": "KXNFLRECYDS-26DEC07DALSEA-SEAABARNER88-70"
@@ -5440,8 +136,8 @@
 "line": 3,
 "bid": 0.59,
 "ask": 0.6,
-"last": 0.59,
-"volume": 4.68,
+"last": 0.61,
+"volume": 54.73,
 "ticker": "KXNFLREC-26DEC07DALSEA-SEAABARNER88-3"
 },
 {
@@ -5449,7 +145,7 @@
 "stat": "receptions",
 "line": 4,
 "bid": 0.37,
-"ask": 0.38,
+"ask": 0.39,
 "last": 0.0,
 "volume": 0.0,
 "ticker": "KXNFLREC-26DEC07DALSEA-SEAABARNER88-4"
@@ -5458,8 +154,8 @@
 "player": "AJ Barner",
 "stat": "receptions",
 "line": 5,
-"bid": 0.2,
-"ask": 0.22,
+"bid": 0.21,
+"ask": 0.23,
 "last": 0.0,
 "volume": 0.0,
 "ticker": "KXNFLREC-26DEC07DALSEA-SEAABARNER88-5"
@@ -5501,7 +197,7 @@
 "bid": 0.59,
 "ask": 0.6,
 "last": 0.6,
-"volume": 149.0,
+"volume": 151.0,
 "ticker": "KXNFLRECYDS-26DEC07DALSEA-DALBSPANNFORD89-10"
 },
 {
@@ -5558,8 +254,8 @@
 "player": "Brevyn Spann-Ford",
 "stat": "receiving_yards",
 "line": 50,
-"bid": 0.04,
-"ask": 0.08,
+"bid": 0.03,
+"ask": 0.07,
 "last": 0.0,
 "volume": 0.0,
 "ticker": "KXNFLRECYDS-26DEC07DALSEA-DALBSPANNFORD89-50"
@@ -5568,7 +264,7 @@
 "player": "Brevyn Spann-Ford",
 "stat": "receiving_yards",
 "line": 60,
-"bid": 0.01,
+"bid": 0.0,
 "ask": 0.05,
 "last": 0.0,
 "volume": 0.0,
@@ -5588,8 +284,8 @@
 "player": "Brevyn Spann-Ford",
 "stat": "receptions",
 "line": 3,
-"bid": 0.33,
-"ask": 0.34,
+"bid": 0.34,
+"ask": 0.35,
 "last": 0.33,
 "volume": 20.01,
 "ticker": "KXNFLREC-26DEC07DALSEA-DALBSPANNFORD89-3"
@@ -5599,7 +295,7 @@
 "stat": "receptions",
 "line": 4,
 "bid": 0.16,
-"ask": 0.19,
+"ask": 0.18,
 "last": 0.14,
 "volume": 0.04,
 "ticker": "KXNFLREC-26DEC07DALSEA-DALBSPANNFORD89-4"
@@ -5619,7 +315,7 @@
 "stat": "receptions",
 "line": 6,
 "bid": 0.02,
-"ask": 0.07,
+"ask": 0.04,
 "last": 0.0,
 "volume": 0.0,
 "ticker": "KXNFLREC-26DEC07DALSEA-DALBSPANNFORD89-6"
@@ -5651,7 +347,7 @@
 "bid": 0.72,
 "ask": 0.73,
 "last": 0.73,
-"volume": 82.05,
+"volume": 86.08,
 "ticker": "KXNFLRECYDS-26DEC07DALSEA-DALCLAMB88-60"
 },
 {
@@ -5659,9 +355,9 @@
 "stat": "receiving_yards",
 "line": 70,
 "bid": 0.62,
-"ask": 0.64,
-"last": 0.63,
-"volume": 30.56,
+"ask": 0.63,
+"last": 0.64,
+"volume": 61.05,
 "ticker": "KXNFLRECYDS-26DEC07DALSEA-DALCLAMB88-70"
 },
 {
@@ -5669,9 +365,9 @@
 "stat": "receiving_yards",
 "line": 80,
 "bid": 0.53,
-"ask": 0.55,
-"last": 0.54,
-"volume": 380.53,
+"ask": 0.54,
+"last": 0.55,
+"volume": 387.67,
 "ticker": "KXNFLRECYDS-26DEC07DALSEA-DALCLAMB88-80"
 },
 {
@@ -5681,7 +377,7 @@
 "bid": 0.43,
 "ask": 0.44,
 "last": 0.44,
-"volume": 375.09,
+"volume": 376.18,
 "ticker": "KXNFLRECYDS-26DEC07DALSEA-DALCLAMB88-90"
 },
 {
@@ -5699,7 +395,7 @@
 "stat": "receiving_yards",
 "line": 110,
 "bid": 0.27,
-"ask": 0.3,
+"ask": 0.29,
 "last": 0.28,
 "volume": 12.0,
 "ticker": "KXNFLRECYDS-26DEC07DALSEA-DALCLAMB88-110"
@@ -5748,7 +444,7 @@
 "player": "CeeDee Lamb",
 "stat": "receiving_yards",
 "line": 160,
-"bid": 0.05,
+"bid": 0.06,
 "ask": 0.09,
 "last": 0.09,
 "volume": 5.11,
@@ -5778,8 +474,8 @@
 "player": "CeeDee Lamb",
 "stat": "receptions",
 "line": 6,
-"bid": 0.71,
-"ask": 0.72,
+"bid": 0.72,
+"ask": 0.73,
 "last": 0.72,
 "volume": 12.0,
 "ticker": "KXNFLREC-26DEC07DALSEA-DALCLAMB88-6"
@@ -5789,7 +485,7 @@
 "stat": "receptions",
 "line": 7,
 "bid": 0.57,
-"ask": 0.58,
+"ask": 0.59,
 "last": 0.55,
 "volume": 21.39,
 "ticker": "KXNFLREC-26DEC07DALSEA-DALCLAMB88-7"
@@ -5801,7 +497,7 @@
 "bid": 0.44,
 "ask": 0.45,
 "last": 0.45,
-"volume": 447.97,
+"volume": 458.66,
 "ticker": "KXNFLREC-26DEC07DALSEA-DALCLAMB88-8"
 },
 {
@@ -5868,7 +564,7 @@
 "player": "CeeDee Lamb",
 "stat": "receptions",
 "line": 15,
-"bid": 0.0,
+"bid": 0.01,
 "ask": 0.05,
 "last": 0.0,
 "volume": 0.0,
@@ -5890,8 +586,8 @@
 "line": 15,
 "bid": 0.69,
 "ask": 0.7,
-"last": 0.69,
-"volume": 33.18,
+"last": 0.7,
+"volume": 35.18,
 "ticker": "KXNFLRECYDS-26DEC07DALSEA-SEACKUPP10-15"
 },
 {
@@ -5910,8 +606,8 @@
 "line": 25,
 "bid": 0.52,
 "ask": 0.53,
-"last": 0.52,
-"volume": 854.83,
+"last": 0.53,
+"volume": 866.69,
 "ticker": "KXNFLRECYDS-26DEC07DALSEA-SEACKUPP10-25"
 },
 {
@@ -5930,8 +626,8 @@
 "line": 40,
 "bid": 0.3,
 "ask": 0.31,
-"last": 0.3,
-"volume": 1290.7,
+"last": 0.31,
+"volume": 1293.77,
 "ticker": "KXNFLRECYDS-26DEC07DALSEA-SEACKUPP10-40"
 },
 {
@@ -5949,7 +645,7 @@
 "stat": "receiving_yards",
 "line": 60,
 "bid": 0.11,
-"ask": 0.13,
+"ask": 0.12,
 "last": 0.12,
 "volume": 9.0,
 "ticker": "KXNFLRECYDS-26DEC07DALSEA-SEACKUPP10-60"
@@ -5968,7 +664,7 @@
 "player": "Cooper Kupp",
 "stat": "receiving_yards",
 "line": 80,
-"bid": 0.02,
+"bid": 0.04,
 "ask": 0.06,
 "last": 0.0,
 "volume": 0.0,
@@ -5990,8 +686,8 @@
 "line": 3,
 "bid": 0.48,
 "ask": 0.49,
-"last": 0.0,
-"volume": 0.0,
+"last": 0.49,
+"volume": 19.7,
 "ticker": "KXNFLREC-26DEC07DALSEA-SEACKUPP10-3"
 },
 {
@@ -6029,7 +725,7 @@
 "stat": "receptions",
 "line": 7,
 "bid": 0.01,
-"ask": 0.05,
+"ask": 0.04,
 "last": 0.0,
 "volume": 0.0,
 "ticker": "KXNFLREC-26DEC07DALSEA-SEACKUPP10-7"
@@ -6050,8 +746,8 @@
 "line": 2,
 "bid": 0.49,
 "ask": 0.5,
-"last": 0.5,
-"volume": 350.6,
+"last": 0.49,
+"volume": 361.19,
 "ticker": "KXNFLPASSTDS-26DEC07DALSEA-DALDPRESCOTT4-2"
 },
 {
@@ -6061,14 +757,14 @@
 "bid": 0.2,
 "ask": 0.21,
 "last": 0.21,
-"volume": 247.32,
+"volume": 284.75,
 "ticker": "KXNFLPASSTDS-26DEC07DALSEA-DALDPRESCOTT4-3"
 },
 {
 "player": "Dak Prescott",
 "stat": "passing_tds",
 "line": 4,
-"bid": 0.05,
+"bid": 0.06,
 "ask": 0.07,
 "last": 0.07,
 "volume": 803.64,
@@ -6081,7 +777,7 @@
 "bid": 0.86,
 "ask": 0.88,
 "last": 0.88,
-"volume": 97.66,
+"volume": 98.78,
 "ticker": "KXNFLPASSYDS-26DEC07DALSEA-DALDPRESCOTT4-175"
 },
 {
@@ -6091,7 +787,7 @@
 "bid": 0.79,
 "ask": 0.8,
 "last": 0.8,
-"volume": 66.18,
+"volume": 68.64,
 "ticker": "KXNFLPASSYDS-26DEC07DALSEA-DALDPRESCOTT4-200"
 },
 {
@@ -6101,7 +797,7 @@
 "bid": 0.63,
 "ask": 0.64,
 "last": 0.64,
-"volume": 330.51,
+"volume": 333.55,
 "ticker": "KXNFLPASSYDS-26DEC07DALSEA-DALDPRESCOTT4-225"
 },
 {
@@ -6111,7 +807,7 @@
 "bid": 0.49,
 "ask": 0.5,
 "last": 0.5,
-"volume": 1256.68,
+"volume": 1298.68,
 "ticker": "KXNFLPASSYDS-26DEC07DALSEA-DALDPRESCOTT4-250"
 },
 {
@@ -6128,8 +824,8 @@
 "player": "Dak Prescott",
 "stat": "passing_yards",
 "line": 300,
-"bid": 0.25,
-"ask": 0.26,
+"bid": 0.26,
+"ask": 0.27,
 "last": 0.27,
 "volume": 251.68,
 "ticker": "KXNFLPASSYDS-26DEC07DALSEA-DALDPRESCOTT4-300"
@@ -6138,7 +834,7 @@
 "player": "Dak Prescott",
 "stat": "passing_yards",
 "line": 325,
-"bid": 0.15,
+"bid": 0.16,
 "ask": 0.17,
 "last": 0.17,
 "volume": 34.79,
@@ -6158,7 +854,7 @@
 "player": "Dak Prescott",
 "stat": "passing_yards",
 "line": 375,
-"bid": 0.02,
+"bid": 0.04,
 "ask": 0.05,
 "last": 0.0,
 "volume": 0.0,
@@ -6168,10 +864,10 @@
 "player": "Dak Prescott",
 "stat": "rushing_yards",
 "line": 10,
-"bid": 0.45,
-"ask": 0.46,
-"last": 0.46,
-"volume": 4252.06,
+"bid": 0.44,
+"ask": 0.45,
+"last": 0.44,
+"volume": 4483.69,
 "ticker": "KXNFLRSHYDS-26DEC07DALSEA-DALDPRESCOTT4-10"
 },
 {
@@ -6241,7 +937,7 @@
 "bid": 0.5,
 "ask": 0.51,
 "last": 0.51,
-"volume": 1557.34,
+"volume": 6344.12,
 "ticker": "KXNFLRSHYDS-26DEC07DALSEA-SEAEWILSON23-20"
 },
 {
@@ -6251,17 +947,17 @@
 "bid": 0.39,
 "ask": 0.4,
 "last": 0.4,
-"volume": 159.63,
+"volume": 194.87,
 "ticker": "KXNFLRSHYDS-26DEC07DALSEA-SEAEWILSON23-25"
 },
 {
 "player": "Emanuel Wilson",
 "stat": "rushing_yards",
 "line": 30,
-"bid": 0.32,
+"bid": 0.31,
 "ask": 0.33,
-"last": 0.34,
-"volume": 1727.22,
+"last": 0.33,
+"volume": 1835.22,
 "ticker": "KXNFLRSHYDS-26DEC07DALSEA-SEAEWILSON23-30"
 },
 {
@@ -6280,18 +976,18 @@
 "line": 50,
 "bid": 0.1,
 "ask": 0.11,
-"last": 0.0,
-"volume": 0.0,
+"last": 0.11,
+"volume": 8.55,
 "ticker": "KXNFLRSHYDS-26DEC07DALSEA-SEAEWILSON23-50"
 },
 {
 "player": "Emanuel Wilson",
 "stat": "rushing_yards",
 "line": 60,
-"bid": 0.05,
+"bid": 0.06,
 "ask": 0.07,
-"last": 0.0,
-"volume": 0.0,
+"last": 0.07,
+"volume": 25.0,
 "ticker": "KXNFLRSHYDS-26DEC07DALSEA-SEAEWILSON23-60"
 },
 {
@@ -6299,9 +995,9 @@
 "stat": "rushing_yards",
 "line": 70,
 "bid": 0.02,
-"ask": 0.04,
-"last": 0.06,
-"volume": 215.28,
+"ask": 0.05,
+"last": 0.05,
+"volume": 444.28,
 "ticker": "KXNFLRSHYDS-26DEC07DALSEA-SEAEWILSON23-70"
 },
 {
@@ -6320,8 +1016,8 @@
 "line": 25,
 "bid": 0.87,
 "ask": 0.88,
-"last": 0.88,
-"volume": 15.0,
+"last": 0.87,
+"volume": 65.17,
 "ticker": "KXNFLRECYDS-26DEC07DALSEA-DALGPICKENS3-25"
 },
 {
@@ -6359,9 +1055,9 @@
 "stat": "receiving_yards",
 "line": 60,
 "bid": 0.52,
-"ask": 0.53,
+"ask": 0.54,
 "last": 0.54,
-"volume": 571.11,
+"volume": 603.4,
 "ticker": "KXNFLRECYDS-26DEC07DALSEA-DALGPICKENS3-60"
 },
 {
@@ -6428,8 +1124,8 @@
 "player": "George Pickens",
 "stat": "receiving_yards",
 "line": 130,
-"bid": 0.05,
-"ask": 0.08,
+"bid": 0.06,
+"ask": 0.07,
 "last": 0.1,
 "volume": 20.31,
 "ticker": "KXNFLRECYDS-26DEC07DALSEA-DALGPICKENS3-130"
@@ -6438,7 +1134,7 @@
 "player": "George Pickens",
 "stat": "receiving_yards",
 "line": 140,
-"bid": 0.03,
+"bid": 0.04,
 "ask": 0.06,
 "last": 0.0,
 "volume": 0.0,
@@ -6509,7 +1205,7 @@
 "stat": "receptions",
 "line": 9,
 "bid": 0.09,
-"ask": 0.11,
+"ask": 0.1,
 "last": 0.0,
 "volume": 0.0,
 "ticker": "KXNFLREC-26DEC07DALSEA-DALGPICKENS3-9"
@@ -6548,7 +1244,7 @@
 "player": "Javonte Williams",
 "stat": "carries",
 "line": 14,
-"bid": 0.7,
+"bid": 0.71,
 "ask": 0.72,
 "last": 0.72,
 "volume": 6.28,
@@ -6581,7 +1277,7 @@
 "bid": 0.53,
 "ask": 0.54,
 "last": 0.54,
-"volume": 458.2,
+"volume": 463.58,
 "ticker": "KXNFLRECYDS-26DEC07DALSEA-DALJWILLIAMS33-10"
 },
 {
@@ -6721,7 +1417,7 @@
 "bid": 0.71,
 "ask": 0.72,
 "last": 0.72,
-"volume": 10.67,
+"volume": 116.76,
 "ticker": "KXNFLRSHYDS-26DEC07DALSEA-DALJWILLIAMS33-40"
 },
 {
@@ -6731,7 +1427,7 @@
 "bid": 0.63,
 "ask": 0.64,
 "last": 0.64,
-"volume": 144.09,
+"volume": 157.79,
 "ticker": "KXNFLRSHYDS-26DEC07DALSEA-DALJWILLIAMS33-50"
 },
 {
@@ -6740,8 +1436,8 @@
 "line": 60,
 "bid": 0.49,
 "ask": 0.5,
-"last": 0.5,
-"volume": 698.29,
+"last": 0.49,
+"volume": 794.16,
 "ticker": "KXNFLRSHYDS-26DEC07DALSEA-DALJWILLIAMS33-60"
 },
 {
@@ -6750,8 +1446,8 @@
 "line": 70,
 "bid": 0.37,
 "ask": 0.38,
-"last": 0.39,
-"volume": 855.2,
+"last": 0.38,
+"volume": 856.46,
 "ticker": "KXNFLRSHYDS-26DEC07DALSEA-DALJWILLIAMS33-70"
 },
 {
@@ -6768,7 +1464,7 @@
 "player": "Javonte Williams",
 "stat": "rushing_yards",
 "line": 90,
-"bid": 0.17,
+"bid": 0.18,
 "ask": 0.19,
 "last": 0.0,
 "volume": 0.0,
@@ -6820,8 +1516,8 @@
 "line": 60,
 "bid": 0.87,
 "ask": 0.89,
-"last": 0.88,
-"volume": 194.22,
+"last": 0.89,
+"volume": 204.25,
 "ticker": "KXNFLRECYDS-26DEC07DALSEA-SEAJSMITHNJIGBA11-60"
 },
 {
@@ -6829,9 +1525,9 @@
 "stat": "receiving_yards",
 "line": 70,
 "bid": 0.81,
-"ask": 0.83,
-"last": 0.83,
-"volume": 200.38,
+"ask": 0.84,
+"last": 0.84,
+"volume": 248.82,
 "ticker": "KXNFLRECYDS-26DEC07DALSEA-SEAJSMITHNJIGBA11-70"
 },
 {
@@ -6840,16 +1536,16 @@
 "line": 80,
 "bid": 0.76,
 "ask": 0.78,
-"last": 0.77,
-"volume": 1031.88,
+"last": 0.78,
+"volume": 1148.38,
 "ticker": "KXNFLRECYDS-26DEC07DALSEA-SEAJSMITHNJIGBA11-80"
 },
 {
 "player": "Jaxon Smith-Njigba",
 "stat": "receiving_yards",
 "line": 90,
-"bid": 0.67,
-"ask": 0.68,
+"bid": 0.68,
+"ask": 0.7,
 "last": 0.67,
 "volume": 346.51,
 "ticker": "KXNFLRECYDS-26DEC07DALSEA-SEAJSMITHNJIGBA11-90"
@@ -6870,8 +1566,8 @@
 "line": 110,
 "bid": 0.55,
 "ask": 0.56,
-"last": 0.56,
-"volume": 4948.94,
+"last": 0.55,
+"volume": 4955.35,
 "ticker": "KXNFLRECYDS-26DEC07DALSEA-SEAJSMITHNJIGBA11-110"
 },
 {
@@ -6879,9 +1575,9 @@
 "stat": "receiving_yards",
 "line": 120,
 "bid": 0.46,
-"ask": 0.47,
-"last": 0.47,
-"volume": 3700.57,
+"ask": 0.48,
+"last": 0.48,
+"volume": 4569.06,
 "ticker": "KXNFLRECYDS-26DEC07DALSEA-SEAJSMITHNJIGBA11-120"
 },
 {
@@ -6891,17 +1587,17 @@
 "bid": 0.38,
 "ask": 0.39,
 "last": 0.39,
-"volume": 1959.96,
+"volume": 1989.58,
 "ticker": "KXNFLRECYDS-26DEC07DALSEA-SEAJSMITHNJIGBA11-130"
 },
 {
 "player": "Jaxon Smith-Njigba",
 "stat": "receiving_yards",
 "line": 140,
-"bid": 0.3,
+"bid": 0.29,
 "ask": 0.32,
-"last": 0.32,
-"volume": 475.23,
+"last": 0.33,
+"volume": 510.34,
 "ticker": "KXNFLRECYDS-26DEC07DALSEA-SEAJSMITHNJIGBA11-140"
 },
 {
@@ -6911,15 +1607,15 @@
 "bid": 0.26,
 "ask": 0.27,
 "last": 0.27,
-"volume": 2489.72,
+"volume": 2507.33,
 "ticker": "KXNFLRECYDS-26DEC07DALSEA-SEAJSMITHNJIGBA11-150"
 },
 {
 "player": "Jaxon Smith-Njigba",
 "stat": "receiving_yards",
 "line": 160,
-"bid": 0.19,
-"ask": 0.21,
+"bid": 0.18,
+"ask": 0.22,
 "last": 0.21,
 "volume": 1437.54,
 "ticker": "KXNFLRECYDS-26DEC07DALSEA-SEAJSMITHNJIGBA11-160"
@@ -6928,7 +1624,7 @@
 "player": "Jaxon Smith-Njigba",
 "stat": "receiving_yards",
 "line": 170,
-"bid": 0.15,
+"bid": 0.14,
 "ask": 0.16,
 "last": 0.16,
 "volume": 581.89,
@@ -6948,8 +1644,8 @@
 "player": "Jaxon Smith-Njigba",
 "stat": "receiving_yards",
 "line": 190,
-"bid": 0.09,
-"ask": 0.11,
+"bid": 0.07,
+"ask": 0.1,
 "last": 0.11,
 "volume": 1542.02,
 "ticker": "KXNFLRECYDS-26DEC07DALSEA-SEAJSMITHNJIGBA11-190"
@@ -6958,17 +1654,17 @@
 "player": "Jaxon Smith-Njigba",
 "stat": "receiving_yards",
 "line": 200,
-"bid": 0.07,
-"ask": 0.08,
-"last": 0.08,
-"volume": 5059.34,
+"bid": 0.08,
+"ask": 0.09,
+"last": 0.09,
+"volume": 5174.79,
 "ticker": "KXNFLRECYDS-26DEC07DALSEA-SEAJSMITHNJIGBA11-200"
 },
 {
 "player": "Jaxon Smith-Njigba",
 "stat": "receptions",
 "line": 5,
-"bid": 0.89,
+"bid": 0.88,
 "ask": 0.9,
 "last": 0.89,
 "volume": 32.0,
@@ -6981,7 +1677,7 @@
 "bid": 0.79,
 "ask": 0.8,
 "last": 0.79,
-"volume": 9.16,
+"volume": 11.16,
 "ticker": "KXNFLREC-26DEC07DALSEA-SEAJSMITHNJIGBA11-6"
 },
 {
@@ -6989,7 +1685,7 @@
 "stat": "receptions",
 "line": 7,
 "bid": 0.66,
-"ask": 0.67,
+"ask": 0.69,
 "last": 0.67,
 "volume": 1.82,
 "ticker": "KXNFLREC-26DEC07DALSEA-SEAJSMITHNJIGBA11-7"
@@ -7001,7 +1697,7 @@
 "bid": 0.53,
 "ask": 0.54,
 "last": 0.54,
-"volume": 243.62,
+"volume": 272.32,
 "ticker": "KXNFLREC-26DEC07DALSEA-SEAJSMITHNJIGBA11-8"
 },
 {
@@ -7009,7 +1705,7 @@
 "stat": "receptions",
 "line": 9,
 "bid": 0.38,
-"ask": 0.4,
+"ask": 0.41,
 "last": 0.39,
 "volume": 93.76,
 "ticker": "KXNFLREC-26DEC07DALSEA-SEAJSMITHNJIGBA11-9"
@@ -7019,7 +1715,7 @@
 "stat": "receptions",
 "line": 10,
 "bid": 0.26,
-"ask": 0.29,
+"ask": 0.3,
 "last": 0.29,
 "volume": 14.0,
 "ticker": "KXNFLREC-26DEC07DALSEA-SEAJSMITHNJIGBA11-10"
@@ -7028,8 +1724,8 @@
 "player": "Jaxon Smith-Njigba",
 "stat": "receptions",
 "line": 11,
-"bid": 0.17,
-"ask": 0.2,
+"bid": 0.16,
+"ask": 0.21,
 "last": 0.0,
 "volume": 0.0,
 "ticker": "KXNFLREC-26DEC07DALSEA-SEAJSMITHNJIGBA11-11"
@@ -7038,7 +1734,7 @@
 "player": "Jaxon Smith-Njigba",
 "stat": "receptions",
 "line": 12,
-"bid": 0.11,
+"bid": 0.1,
 "ask": 0.13,
 "last": 0.13,
 "volume": 73.52,
@@ -7048,7 +1744,7 @@
 "player": "Jaxon Smith-Njigba",
 "stat": "receptions",
 "line": 13,
-"bid": 0.05,
+"bid": 0.06,
 "ask": 0.07,
 "last": 0.08,
 "volume": 12.0,
@@ -7058,7 +1754,7 @@
 "player": "Jaxon Smith-Njigba",
 "stat": "receptions",
 "line": 14,
-"bid": 0.03,
+"bid": 0.0,
 "ask": 0.05,
 "last": 0.06,
 "volume": 67.0,
@@ -7100,8 +1796,8 @@
 "line": 20,
 "bid": 0.54,
 "ask": 0.55,
-"last": 0.0,
-"volume": 0.0,
+"last": 0.54,
+"volume": 1.0,
 "ticker": "KXNFLRECYDS-26DEC07DALSEA-SEARSHAHEED22-20"
 },
 {
@@ -7118,8 +1814,8 @@
 "player": "Rashid Shaheed",
 "stat": "receiving_yards",
 "line": 30,
-"bid": 0.39,
-"ask": 0.4,
+"bid": 0.37,
+"ask": 0.38,
 "last": 0.0,
 "volume": 0.0,
 "ticker": "KXNFLRECYDS-26DEC07DALSEA-SEARSHAHEED22-30"
@@ -7128,8 +1824,8 @@
 "player": "Rashid Shaheed",
 "stat": "receiving_yards",
 "line": 40,
-"bid": 0.26,
-"ask": 0.27,
+"bid": 0.25,
+"ask": 0.26,
 "last": 0.27,
 "volume": 83.84,
 "ticker": "KXNFLRECYDS-26DEC07DALSEA-SEARSHAHEED22-40"
@@ -7260,8 +1956,8 @@
 "line": 25,
 "bid": 0.51,
 "ask": 0.52,
-"last": 0.51,
-"volume": 325.13,
+"last": 0.52,
+"volume": 330.71,
 "ticker": "KXNFLRECYDS-26DEC07DALSEA-DALRFLOURNOY19-25"
 },
 {
@@ -7270,8 +1966,8 @@
 "line": 30,
 "bid": 0.43,
 "ask": 0.44,
-"last": 0.43,
-"volume": 241.01,
+"last": 0.44,
+"volume": 262.87,
 "ticker": "KXNFLRECYDS-26DEC07DALSEA-DALRFLOURNOY19-30"
 },
 {
@@ -7290,8 +1986,8 @@
 "line": 50,
 "bid": 0.19,
 "ask": 0.2,
-"last": 0.0,
-"volume": 0.0,
+"last": 0.2,
+"volume": 1.0,
 "ticker": "KXNFLRECYDS-26DEC07DALSEA-DALRFLOURNOY19-50"
 },
 {
@@ -7308,7 +2004,7 @@
 "player": "Ryan Flournoy",
 "stat": "receiving_yards",
 "line": 70,
-"bid": 0.05,
+"bid": 0.07,
 "ask": 0.08,
 "last": 0.0,
 "volume": 0.0,
@@ -7318,7 +2014,7 @@
 "player": "Ryan Flournoy",
 "stat": "receptions",
 "line": 2,
-"bid": 0.69,
+"bid": 0.7,
 "ask": 0.71,
 "last": 0.0,
 "volume": 0.0,
@@ -7331,7 +2027,7 @@
 "bid": 0.47,
 "ask": 0.48,
 "last": 0.48,
-"volume": 729.74,
+"volume": 740.74,
 "ticker": "KXNFLREC-26DEC07DALSEA-DALRFLOURNOY19-3"
 },
 {
@@ -7378,7 +2074,7 @@
 "player": "Sam Darnold",
 "stat": "passing_tds",
 "line": 1,
-"bid": 0.89,
+"bid": 0.88,
 "ask": 0.91,
 "last": 0.91,
 "volume": 241.72,
@@ -7389,19 +2085,19 @@
 "stat": "passing_tds",
 "line": 2,
 "bid": 0.64,
-"ask": 0.66,
+"ask": 0.65,
 "last": 0.66,
-"volume": 655.77,
+"volume": 660.2,
 "ticker": "KXNFLPASSTDS-26DEC07DALSEA-SEASDARNOLD14-2"
 },
 {
 "player": "Sam Darnold",
 "stat": "passing_tds",
 "line": 3,
-"bid": 0.34,
-"ask": 0.35,
+"bid": 0.35,
+"ask": 0.36,
 "last": 0.35,
-"volume": 20.22,
+"volume": 25.68,
 "ticker": "KXNFLPASSTDS-26DEC07DALSEA-SEASDARNOLD14-3"
 },
 {
@@ -7419,7 +2115,7 @@
 "stat": "passing_tds",
 "line": 5,
 "bid": 0.02,
-"ask": 0.05,
+"ask": 0.06,
 "last": 0.0,
 "volume": 0.0,
 "ticker": "KXNFLPASSTDS-26DEC07DALSEA-SEASDARNOLD14-5"
@@ -7429,7 +2125,7 @@
 "stat": "passing_yards",
 "line": 150,
 "bid": 0.91,
-"ask": 0.93,
+"ask": 0.92,
 "last": 0.0,
 "volume": 0.0,
 "ticker": "KXNFLPASSYDS-26DEC07DALSEA-SEASDARNOLD14-150"
@@ -7441,17 +2137,17 @@
 "bid": 0.85,
 "ask": 0.86,
 "last": 0.86,
-"volume": 13.28,
+"volume": 14.43,
 "ticker": "KXNFLPASSYDS-26DEC07DALSEA-SEASDARNOLD14-175"
 },
 {
 "player": "Sam Darnold",
 "stat": "passing_yards",
 "line": 200,
-"bid": 0.75,
+"bid": 0.76,
 "ask": 0.77,
 "last": 0.77,
-"volume": 82.43,
+"volume": 86.26,
 "ticker": "KXNFLPASSYDS-26DEC07DALSEA-SEASDARNOLD14-200"
 },
 {
@@ -7468,10 +2164,10 @@
 "player": "Sam Darnold",
 "stat": "passing_yards",
 "line": 250,
-"bid": 0.5,
-"ask": 0.51,
-"last": 0.51,
-"volume": 626.72,
+"bid": 0.49,
+"ask": 0.5,
+"last": 0.5,
+"volume": 649.83,
 "ticker": "KXNFLPASSYDS-26DEC07DALSEA-SEASDARNOLD14-250"
 },
 {
@@ -7488,8 +2184,8 @@
 "player": "Sam Darnold",
 "stat": "passing_yards",
 "line": 300,
-"bid": 0.19,
-"ask": 0.22,
+"bid": 0.22,
+"ask": 0.23,
 "last": 0.23,
 "volume": 61.87,
 "ticker": "KXNFLPASSYDS-26DEC07DALSEA-SEASDARNOLD14-300"
@@ -7521,7 +2217,7 @@
 "bid": 0.55,
 "ask": 0.56,
 "last": 0.56,
-"volume": 4550.68,
+"volume": 4561.07,
 "ticker": "KXNFLRSHYDS-26DEC07DALSEA-SEASDARNOLD14-5"
 },
 {
@@ -7531,15 +2227,15 @@
 "bid": 0.38,
 "ask": 0.39,
 "last": 0.39,
-"volume": 703.79,
+"volume": 706.24,
 "ticker": "KXNFLRSHYDS-26DEC07DALSEA-SEASDARNOLD14-10"
 },
 {
 "player": "Sam Darnold",
 "stat": "rushing_yards",
 "line": 15,
-"bid": 0.24,
-"ask": 0.25,
+"bid": 0.25,
+"ask": 0.26,
 "last": 0.26,
 "volume": 669.87,
 "ticker": "KXNFLRSHYDS-26DEC07DALSEA-SEASDARNOLD14-15"
@@ -7590,8 +2286,8 @@
 "line": 10,
 "bid": 0.36,
 "ask": 0.37,
-"last": 0.37,
-"volume": 180.51,
+"last": 0.36,
+"volume": 192.13,
 "ticker": "KXNFLRECYDS-26DEC07DALSEA-SEATHORTON15-10"
 },
 {
@@ -7619,7 +2315,7 @@
 "stat": "receiving_yards",
 "line": 25,
 "bid": 0.15,
-"ask": 0.17,
+"ask": 0.16,
 "last": 0.16,
 "volume": 502.08,
 "ticker": "KXNFLRECYDS-26DEC07DALSEA-SEATHORTON15-25"
@@ -7649,9 +2345,9 @@
 "stat": "receiving_yards",
 "line": 50,
 "bid": 0.03,
-"ask": 0.04,
-"last": 0.07,
-"volume": 1009.42,
+"ask": 0.05,
+"last": 0.04,
+"volume": 1502.42,
 "ticker": "KXNFLRECYDS-26DEC07DALSEA-SEATHORTON15-50"
 },
 {
@@ -7730,18 +2426,18 @@
 "line": 10,
 "bid": 0.58,
 "ask": 0.59,
-"last": 0.54,
-"volume": 149.17,
+"last": 0.59,
+"volume": 150.17,
 "ticker": "KXNFLRECYDS-26DEC07DALSEA-SEAZCHARBONNET26-10"
 },
 {
 "player": "Zach Charbonnet",
 "stat": "receiving_yards",
 "line": 15,
-"bid": 0.43,
+"bid": 0.44,
 "ask": 0.45,
 "last": 0.46,
-"volume": 70.31,
+"volume": 144.19,
 "ticker": "KXNFLRECYDS-26DEC07DALSEA-SEAZCHARBONNET26-15"
 },
 {
@@ -7758,7 +2454,7 @@
 "player": "Zach Charbonnet",
 "stat": "receiving_yards",
 "line": 25,
-"bid": 0.24,
+"bid": 0.25,
 "ask": 0.26,
 "last": 0.0,
 "volume": 0.0,
@@ -7810,8 +2506,8 @@
 "line": 3,
 "bid": 0.33,
 "ask": 0.35,
-"last": 0.36,
-"volume": 252.85,
+"last": 0.35,
+"volume": 302.86,
 "ticker": "KXNFLREC-26DEC07DALSEA-SEAZCHARBONNET26-3"
 },
 {
@@ -7861,7 +2557,7 @@
 "bid": 0.79,
 "ask": 0.81,
 "last": 0.81,
-"volume": 201.65,
+"volume": 204.08,
 "ticker": "KXNFLRSHYDS-26DEC07DALSEA-SEAZCHARBONNET26-50"
 },
 {
@@ -7881,17 +2577,17 @@
 "bid": 0.61,
 "ask": 0.62,
 "last": 0.62,
-"volume": 4385.87,
+"volume": 4389.01,
 "ticker": "KXNFLRSHYDS-26DEC07DALSEA-SEAZCHARBONNET26-70"
 },
 {
 "player": "Zach Charbonnet",
 "stat": "rushing_yards",
 "line": 80,
-"bid": 0.47,
-"ask": 0.48,
-"last": 0.47,
-"volume": 9500.05,
+"bid": 0.48,
+"ask": 0.49,
+"last": 0.48,
+"volume": 9643.7,
 "ticker": "KXNFLRSHYDS-26DEC07DALSEA-SEAZCHARBONNET26-80"
 },
 {
@@ -7928,10 +2624,10 @@
 "player": "Zach Charbonnet",
 "stat": "rushing_yards",
 "line": 120,
-"bid": 0.14,
+"bid": 0.15,
 "ask": 0.16,
-"last": 0.17,
-"volume": 186.84,
+"last": 0.16,
+"volume": 225.84,
 "ticker": "KXNFLRSHYDS-26DEC07DALSEA-SEAZCHARBONNET26-120"
 },
 {
@@ -7960,8 +2656,8 @@
 "player": "C.J. Stroud",
 "stat": "carries",
 "line": 1,
-"bid": 0.93,
-"ask": 0.97,
+"bid": 0.94,
+"ask": 0.96,
 "last": 0.0,
 "volume": 0.0,
 "ticker": "KXNFLRSHATT-26DEC06HOUPIT-HOUCSTROUD7-1"
@@ -7970,17 +2666,17 @@
 "player": "C.J. Stroud",
 "stat": "carries",
 "line": 4,
-"bid": 0.43,
+"bid": 0.44,
 "ask": 0.45,
-"last": 0.44,
-"volume": 187.33,
+"last": 0.45,
+"volume": 937.23,
 "ticker": "KXNFLRSHATT-26DEC06HOUPIT-HOUCSTROUD7-4"
 },
 {
 "player": "C.J. Stroud",
 "stat": "carries",
 "line": 7,
-"bid": 0.04,
+"bid": 0.05,
 "ask": 0.09,
 "last": 0.06,
 "volume": 5.0,
@@ -7993,17 +2689,17 @@
 "bid": 0.71,
 "ask": 0.72,
 "last": 0.72,
-"volume": 206.63,
+"volume": 2935.5,
 "ticker": "KXNFLPASSTDS-26DEC06HOUPIT-HOUCSTROUD7-1"
 },
 {
 "player": "C.J. Stroud",
 "stat": "passing_tds",
 "line": 2,
-"bid": 0.32,
-"ask": 0.33,
-"last": 0.33,
-"volume": 14124.17,
+"bid": 0.33,
+"ask": 0.34,
+"last": 0.34,
+"volume": 55577.91,
 "ticker": "KXNFLPASSTDS-26DEC06HOUPIT-HOUCSTROUD7-2"
 },
 {
@@ -8013,7 +2709,7 @@
 "bid": 0.11,
 "ask": 0.12,
 "last": 0.12,
-"volume": 26059.38,
+"volume": 54739.04,
 "ticker": "KXNFLPASSTDS-26DEC06HOUPIT-HOUCSTROUD7-3"
 },
 {
@@ -8023,7 +2719,7 @@
 "bid": 0.03,
 "ask": 0.04,
 "last": 0.04,
-"volume": 1150.27,
+"volume": 2481.76,
 "ticker": "KXNFLPASSTDS-26DEC06HOUPIT-HOUCSTROUD7-4"
 },
 {
@@ -8033,7 +2729,7 @@
 "bid": 0.83,
 "ask": 0.84,
 "last": 0.84,
-"volume": 3511.07,
+"volume": 7871.92,
 "ticker": "KXNFLPASSYDS-26DEC06HOUPIT-HOUCSTROUD7-150"
 },
 {
@@ -8042,8 +2738,8 @@
 "line": 175,
 "bid": 0.73,
 "ask": 0.74,
-"last": 0.73,
-"volume": 2416.94,
+"last": 0.74,
+"volume": 6280.7,
 "ticker": "KXNFLPASSYDS-26DEC06HOUPIT-HOUCSTROUD7-175"
 },
 {
@@ -8053,7 +2749,7 @@
 "bid": 0.59,
 "ask": 0.6,
 "last": 0.6,
-"volume": 3607.28,
+"volume": 17858.62,
 "ticker": "KXNFLPASSYDS-26DEC06HOUPIT-HOUCSTROUD7-200"
 },
 {
@@ -8063,7 +2759,7 @@
 "bid": 0.44,
 "ask": 0.45,
 "last": 0.45,
-"volume": 22926.76,
+"volume": 40645.46,
 "ticker": "KXNFLPASSYDS-26DEC06HOUPIT-HOUCSTROUD7-225"
 },
 {
@@ -8072,48 +2768,48 @@
 "line": 250,
 "bid": 0.31,
 "ask": 0.32,
-"last": 0.32,
-"volume": 4923.24,
+"last": 0.31,
+"volume": 30833.48,
 "ticker": "KXNFLPASSYDS-26DEC06HOUPIT-HOUCSTROUD7-250"
 },
 {
 "player": "C.J. Stroud",
 "stat": "passing_yards",
 "line": 275,
-"bid": 0.19,
-"ask": 0.2,
-"last": 0.2,
-"volume": 2599.06,
+"bid": 0.2,
+"ask": 0.21,
+"last": 0.21,
+"volume": 3877.65,
 "ticker": "KXNFLPASSYDS-26DEC06HOUPIT-HOUCSTROUD7-275"
 },
 {
 "player": "C.J. Stroud",
 "stat": "passing_yards",
 "line": 300,
-"bid": 0.12,
-"ask": 0.13,
-"last": 0.13,
-"volume": 3400.94,
+"bid": 0.13,
+"ask": 0.14,
+"last": 0.14,
+"volume": 5970.24,
 "ticker": "KXNFLPASSYDS-26DEC06HOUPIT-HOUCSTROUD7-300"
 },
 {
 "player": "C.J. Stroud",
 "stat": "passing_yards",
 "line": 325,
-"bid": 0.05,
+"bid": 0.06,
 "ask": 0.07,
-"last": 0.08,
-"volume": 1332.65,
+"last": 0.07,
+"volume": 1379.39,
 "ticker": "KXNFLPASSYDS-26DEC06HOUPIT-HOUCSTROUD7-325"
 },
 {
 "player": "C.J. Stroud",
 "stat": "passing_yards",
 "line": 350,
-"bid": 0.02,
+"bid": 0.03,
 "ask": 0.05,
-"last": 0.0,
-"volume": 0.0,
+"last": 0.05,
+"volume": 14.28,
 "ticker": "KXNFLPASSYDS-26DEC06HOUPIT-HOUCSTROUD7-350"
 },
 {
@@ -8121,19 +2817,19 @@
 "stat": "passing_yards",
 "line": 375,
 "bid": 0.01,
-"ask": 0.04,
-"last": 0.03,
-"volume": 4.0,
+"ask": 0.06,
+"last": 0.05,
+"volume": 80.71,
 "ticker": "KXNFLPASSYDS-26DEC06HOUPIT-HOUCSTROUD7-375"
 },
 {
 "player": "C.J. Stroud",
 "stat": "rushing_yards",
 "line": 10,
-"bid": 0.58,
-"ask": 0.59,
-"last": 0.59,
-"volume": 644.1,
+"bid": 0.59,
+"ask": 0.6,
+"last": 0.6,
+"volume": 3221.73,
 "ticker": "KXNFLRSHYDS-26DEC06HOUPIT-HOUCSTROUD7-10"
 },
 {
@@ -8143,17 +2839,17 @@
 "bid": 0.43,
 "ask": 0.44,
 "last": 0.44,
-"volume": 3820.58,
+"volume": 7661.04,
 "ticker": "KXNFLRSHYDS-26DEC06HOUPIT-HOUCSTROUD7-15"
 },
 {
 "player": "C.J. Stroud",
 "stat": "rushing_yards",
 "line": 20,
-"bid": 0.3,
-"ask": 0.31,
-"last": 0.31,
-"volume": 208.75,
+"bid": 0.31,
+"ask": 0.32,
+"last": 0.32,
+"volume": 2214.65,
 "ticker": "KXNFLRSHYDS-26DEC06HOUPIT-HOUCSTROUD7-20"
 },
 {
@@ -8162,8 +2858,8 @@
 "line": 25,
 "bid": 0.21,
 "ask": 0.22,
-"last": 0.23,
-"volume": 121.88,
+"last": 0.22,
+"volume": 574.65,
 "ticker": "KXNFLRSHYDS-26DEC06HOUPIT-HOUCSTROUD7-25"
 },
 {
@@ -8173,7 +2869,7 @@
 "bid": 0.15,
 "ask": 0.16,
 "last": 0.16,
-"volume": 102.51,
+"volume": 397.65,
 "ticker": "KXNFLRSHYDS-26DEC06HOUPIT-HOUCSTROUD7-30"
 },
 {
@@ -8190,7 +2886,7 @@
 "player": "C.J. Stroud",
 "stat": "rushing_yards",
 "line": 50,
-"bid": 0.01,
+"bid": 0.03,
 "ask": 0.04,
 "last": 0.0,
 "volume": 0.0,
@@ -8200,10 +2896,10 @@
 "player": "DK Metcalf",
 "stat": "receiving_yards",
 "line": 10,
-"bid": 0.79,
-"ask": 0.8,
+"bid": 0.8,
+"ask": 0.82,
 "last": 0.82,
-"volume": 19.22,
+"volume": 34.91,
 "ticker": "KXNFLRECYDS-26DEC06HOUPIT-PITDMETCALF4-10"
 },
 {
@@ -8213,7 +2909,7 @@
 "bid": 0.72,
 "ask": 0.75,
 "last": 0.75,
-"volume": 6.55,
+"volume": 134.34,
 "ticker": "KXNFLRECYDS-26DEC06HOUPIT-PITDMETCALF4-15"
 },
 {
@@ -8222,8 +2918,8 @@
 "line": 20,
 "bid": 0.66,
 "ask": 0.67,
-"last": 0.65,
-"volume": 157.64,
+"last": 0.67,
+"volume": 553.86,
 "ticker": "KXNFLRECYDS-26DEC06HOUPIT-PITDMETCALF4-20"
 },
 {
@@ -8231,49 +2927,49 @@
 "stat": "receiving_yards",
 "line": 25,
 "bid": 0.59,
-"ask": 0.6,
-"last": 0.6,
-"volume": 561.91,
+"ask": 0.61,
+"last": 0.61,
+"volume": 3021.88,
 "ticker": "KXNFLRECYDS-26DEC06HOUPIT-PITDMETCALF4-25"
 },
 {
 "player": "DK Metcalf",
 "stat": "receiving_yards",
 "line": 30,
-"bid": 0.52,
-"ask": 0.53,
-"last": 0.52,
-"volume": 2702.26,
+"bid": 0.53,
+"ask": 0.54,
+"last": 0.54,
+"volume": 11692.55,
 "ticker": "KXNFLRECYDS-26DEC06HOUPIT-PITDMETCALF4-30"
 },
 {
 "player": "DK Metcalf",
 "stat": "receiving_yards",
 "line": 40,
-"bid": 0.38,
-"ask": 0.39,
-"last": 0.39,
-"volume": 920.51,
+"bid": 0.39,
+"ask": 0.4,
+"last": 0.4,
+"volume": 6120.44,
 "ticker": "KXNFLRECYDS-26DEC06HOUPIT-PITDMETCALF4-40"
 },
 {
 "player": "DK Metcalf",
 "stat": "receiving_yards",
 "line": 50,
-"bid": 0.27,
-"ask": 0.28,
-"last": 0.28,
-"volume": 62.0,
+"bid": 0.28,
+"ask": 0.29,
+"last": 0.29,
+"volume": 5426.71,
 "ticker": "KXNFLRECYDS-26DEC06HOUPIT-PITDMETCALF4-50"
 },
 {
 "player": "DK Metcalf",
 "stat": "receiving_yards",
 "line": 60,
-"bid": 0.19,
-"ask": 0.2,
-"last": 0.2,
-"volume": 95.64,
+"bid": 0.21,
+"ask": 0.22,
+"last": 0.22,
+"volume": 3699.95,
 "ticker": "KXNFLRECYDS-26DEC06HOUPIT-PITDMETCALF4-60"
 },
 {
@@ -8283,7 +2979,7 @@
 "bid": 0.15,
 "ask": 0.16,
 "last": 0.16,
-"volume": 6184.81,
+"volume": 16610.11,
 "ticker": "KXNFLRECYDS-26DEC06HOUPIT-PITDMETCALF4-70"
 },
 {
@@ -8293,7 +2989,7 @@
 "bid": 0.09,
 "ask": 0.1,
 "last": 0.1,
-"volume": 435.76,
+"volume": 4524.85,
 "ticker": "KXNFLRECYDS-26DEC06HOUPIT-PITDMETCALF4-80"
 },
 {
@@ -8302,8 +2998,8 @@
 "line": 90,
 "bid": 0.07,
 "ask": 0.08,
-"last": 0.07,
-"volume": 4836.92,
+"last": 0.08,
+"volume": 5023.07,
 "ticker": "KXNFLRECYDS-26DEC06HOUPIT-PITDMETCALF4-90"
 },
 {
@@ -8311,9 +3007,9 @@
 "stat": "receiving_yards",
 "line": 100,
 "bid": 0.03,
-"ask": 0.05,
+"ask": 0.06,
 "last": 0.06,
-"volume": 1252.02,
+"volume": 2828.65,
 "ticker": "KXNFLRECYDS-26DEC06HOUPIT-PITDMETCALF4-100"
 },
 {
@@ -8323,7 +3019,7 @@
 "bid": 0.73,
 "ask": 0.74,
 "last": 0.74,
-"volume": 66.35,
+"volume": 128.18,
 "ticker": "KXNFLREC-26DEC06HOUPIT-PITDMETCALF4-2"
 },
 {
@@ -8333,7 +3029,7 @@
 "bid": 0.51,
 "ask": 0.52,
 "last": 0.52,
-"volume": 4443.97,
+"volume": 7958.93,
 "ticker": "KXNFLREC-26DEC06HOUPIT-PITDMETCALF4-3"
 },
 {
@@ -8343,17 +3039,17 @@
 "bid": 0.3,
 "ask": 0.31,
 "last": 0.31,
-"volume": 417.96,
+"volume": 473.34,
 "ticker": "KXNFLREC-26DEC06HOUPIT-PITDMETCALF4-4"
 },
 {
 "player": "DK Metcalf",
 "stat": "receptions",
 "line": 5,
-"bid": 0.15,
-"ask": 0.16,
-"last": 0.18,
-"volume": 611.47,
+"bid": 0.16,
+"ask": 0.17,
+"last": 0.16,
+"volume": 617.37,
 "ticker": "KXNFLREC-26DEC06HOUPIT-PITDMETCALF4-5"
 },
 {
@@ -8361,19 +3057,19 @@
 "stat": "receptions",
 "line": 6,
 "bid": 0.07,
-"ask": 0.08,
-"last": 0.08,
-"volume": 32.53,
+"ask": 0.09,
+"last": 0.09,
+"volume": 365.2,
 "ticker": "KXNFLREC-26DEC06HOUPIT-PITDMETCALF4-6"
 },
 {
 "player": "DK Metcalf",
 "stat": "receptions",
 "line": 7,
-"bid": 0.0,
+"bid": 0.02,
 "ask": 0.04,
-"last": 0.0,
-"volume": 0.0,
+"last": 0.05,
+"volume": 157.82,
 "ticker": "KXNFLREC-26DEC06HOUPIT-PITDMETCALF4-7"
 },
 {
@@ -8383,7 +3079,7 @@
 "bid": 0.76,
 "ask": 0.77,
 "last": 0.77,
-"volume": 337.07,
+"volume": 375.53,
 "ticker": "KXNFLRECYDS-26DEC06HOUPIT-HOUDSCHULTZ86-10"
 },
 {
@@ -8391,9 +3087,9 @@
 "stat": "receiving_yards",
 "line": 15,
 "bid": 0.65,
-"ask": 0.67,
-"last": 0.67,
-"volume": 144.31,
+"ask": 0.66,
+"last": 0.66,
+"volume": 590.79,
 "ticker": "KXNFLRECYDS-26DEC06HOUPIT-HOUDSCHULTZ86-15"
 },
 {
@@ -8402,18 +3098,18 @@
 "line": 20,
 "bid": 0.56,
 "ask": 0.57,
-"last": 0.57,
-"volume": 864.6,
+"last": 0.56,
+"volume": 2368.28,
 "ticker": "KXNFLRECYDS-26DEC06HOUPIT-HOUDSCHULTZ86-20"
 },
 {
 "player": "Dalton Schultz",
 "stat": "receiving_yards",
 "line": 25,
-"bid": 0.48,
-"ask": 0.49,
-"last": 0.49,
-"volume": 1125.4,
+"bid": 0.47,
+"ask": 0.48,
+"last": 0.48,
+"volume": 10828.74,
 "ticker": "KXNFLRECYDS-26DEC06HOUPIT-HOUDSCHULTZ86-25"
 },
 {
@@ -8423,7 +3119,7 @@
 "bid": 0.38,
 "ask": 0.39,
 "last": 0.39,
-"volume": 59.23,
+"volume": 296.32,
 "ticker": "KXNFLRECYDS-26DEC06HOUPIT-HOUDSCHULTZ86-30"
 },
 {
@@ -8432,18 +3128,18 @@
 "line": 40,
 "bid": 0.25,
 "ask": 0.26,
-"last": 0.25,
-"volume": 839.0,
+"last": 0.26,
+"volume": 882.87,
 "ticker": "KXNFLRECYDS-26DEC06HOUPIT-HOUDSCHULTZ86-40"
 },
 {
 "player": "Dalton Schultz",
 "stat": "receiving_yards",
 "line": 50,
-"bid": 0.14,
+"bid": 0.15,
 "ask": 0.16,
-"last": 0.0,
-"volume": 0.0,
+"last": 0.16,
+"volume": 1.47,
 "ticker": "KXNFLRECYDS-26DEC06HOUPIT-HOUDSCHULTZ86-50"
 },
 {
@@ -8452,8 +3148,8 @@
 "line": 60,
 "bid": 0.09,
 "ask": 0.1,
-"last": 0.09,
-"volume": 116.18,
+"last": 0.1,
+"volume": 146.28,
 "ticker": "KXNFLRECYDS-26DEC06HOUPIT-HOUDSCHULTZ86-60"
 },
 {
@@ -8462,8 +3158,8 @@
 "line": 70,
 "bid": 0.04,
 "ask": 0.05,
-"last": 0.05,
-"volume": 1.0,
+"last": 0.06,
+"volume": 17.63,
 "ticker": "KXNFLRECYDS-26DEC06HOUPIT-HOUDSCHULTZ86-70"
 },
 {
@@ -8472,8 +3168,8 @@
 "line": 80,
 "bid": 0.0,
 "ask": 0.03,
-"last": 0.03,
-"volume": 38.0,
+"last": 0.02,
+"volume": 42.0,
 "ticker": "KXNFLRECYDS-26DEC06HOUPIT-HOUDSCHULTZ86-80"
 },
 {
@@ -8482,8 +3178,8 @@
 "line": 2,
 "bid": 0.72,
 "ask": 0.73,
-"last": 0.0,
-"volume": 0.0,
+"last": 0.73,
+"volume": 1.39,
 "ticker": "KXNFLREC-26DEC06HOUPIT-HOUDSCHULTZ86-2"
 },
 {
@@ -8492,26 +3188,26 @@
 "line": 3,
 "bid": 0.49,
 "ask": 0.5,
-"last": 0.5,
-"volume": 2651.5,
+"last": 0.49,
+"volume": 5936.41,
 "ticker": "KXNFLREC-26DEC06HOUPIT-HOUDSCHULTZ86-3"
 },
 {
 "player": "Dalton Schultz",
 "stat": "receptions",
 "line": 4,
-"bid": 0.28,
-"ask": 0.31,
+"bid": 0.29,
+"ask": 0.3,
 "last": 0.31,
-"volume": 685.2,
+"volume": 777.5,
 "ticker": "KXNFLREC-26DEC06HOUPIT-HOUDSCHULTZ86-4"
 },
 {
 "player": "Dalton Schultz",
 "stat": "receptions",
 "line": 5,
-"bid": 0.15,
-"ask": 0.16,
+"bid": 0.14,
+"ask": 0.15,
 "last": 0.17,
 "volume": 1135.59,
 "ticker": "KXNFLREC-26DEC06HOUPIT-HOUDSCHULTZ86-5"
@@ -8520,18 +3216,18 @@
 "player": "Dalton Schultz",
 "stat": "receptions",
 "line": 6,
-"bid": 0.06,
+"bid": 0.07,
 "ask": 0.08,
-"last": 0.09,
-"volume": 368.17,
+"last": 0.08,
+"volume": 403.4,
 "ticker": "KXNFLREC-26DEC06HOUPIT-HOUDSCHULTZ86-6"
 },
 {
 "player": "Dalton Schultz",
 "stat": "receptions",
 "line": 7,
-"bid": 0.0,
-"ask": 0.04,
+"bid": 0.02,
+"ask": 0.03,
 "last": 0.06,
 "volume": 160.42,
 "ticker": "KXNFLREC-26DEC06HOUPIT-HOUDSCHULTZ86-7"
@@ -8540,70 +3236,70 @@
 "player": "Darnell Washington",
 "stat": "receiving_yards",
 "line": 10,
-"bid": 0.56,
+"bid": 0.57,
 "ask": 0.58,
 "last": 0.58,
-"volume": 96.05,
+"volume": 884.03,
 "ticker": "KXNFLRECYDS-26DEC06HOUPIT-PITDWASHINGTON80-10"
 },
 {
 "player": "Darnell Washington",
 "stat": "receiving_yards",
 "line": 15,
-"bid": 0.45,
+"bid": 0.43,
 "ask": 0.46,
-"last": 0.46,
-"volume": 2035.4,
+"last": 0.44,
+"volume": 4276.81,
 "ticker": "KXNFLRECYDS-26DEC06HOUPIT-PITDWASHINGTON80-15"
 },
 {
 "player": "Darnell Washington",
 "stat": "receiving_yards",
 "line": 20,
-"bid": 0.35,
+"bid": 0.34,
 "ask": 0.36,
 "last": 0.36,
-"volume": 43.04,
+"volume": 215.84,
 "ticker": "KXNFLRECYDS-26DEC06HOUPIT-PITDWASHINGTON80-20"
 },
 {
 "player": "Darnell Washington",
 "stat": "receiving_yards",
 "line": 25,
-"bid": 0.26,
+"bid": 0.25,
 "ask": 0.28,
-"last": 0.0,
-"volume": 0.0,
+"last": 0.27,
+"volume": 70.47,
 "ticker": "KXNFLRECYDS-26DEC06HOUPIT-PITDWASHINGTON80-25"
 },
 {
 "player": "Darnell Washington",
 "stat": "receiving_yards",
 "line": 30,
-"bid": 0.2,
-"ask": 0.21,
-"last": 0.22,
-"volume": 21.55,
+"bid": 0.19,
+"ask": 0.22,
+"last": 0.21,
+"volume": 44.11,
 "ticker": "KXNFLRECYDS-26DEC06HOUPIT-PITDWASHINGTON80-30"
 },
 {
 "player": "Darnell Washington",
 "stat": "receiving_yards",
 "line": 40,
-"bid": 0.11,
+"bid": 0.1,
 "ask": 0.12,
-"last": 0.13,
-"volume": 54.0,
+"last": 0.12,
+"volume": 145.24,
 "ticker": "KXNFLRECYDS-26DEC06HOUPIT-PITDWASHINGTON80-40"
 },
 {
 "player": "Darnell Washington",
 "stat": "receiving_yards",
 "line": 50,
-"bid": 0.05,
+"bid": 0.06,
 "ask": 0.07,
-"last": 0.0,
-"volume": 0.0,
+"last": 0.08,
+"volume": 294.46,
 "ticker": "KXNFLRECYDS-26DEC06HOUPIT-PITDWASHINGTON80-50"
 },
 {
@@ -8620,20 +3316,20 @@
 "player": "Darnell Washington",
 "stat": "receptions",
 "line": 2,
-"bid": 0.47,
-"ask": 0.48,
-"last": 0.48,
-"volume": 4771.5,
+"bid": 0.46,
+"ask": 0.47,
+"last": 0.47,
+"volume": 5321.5,
 "ticker": "KXNFLREC-26DEC06HOUPIT-PITDWASHINGTON80-2"
 },
 {
 "player": "Darnell Washington",
 "stat": "receptions",
 "line": 3,
-"bid": 0.21,
-"ask": 0.23,
-"last": 0.0,
-"volume": 0.0,
+"bid": 0.2,
+"ask": 0.22,
+"last": 0.23,
+"volume": 417.88,
 "ticker": "KXNFLREC-26DEC06HOUPIT-PITDWASHINGTON80-3"
 },
 {
@@ -8643,7 +3339,7 @@
 "bid": 0.08,
 "ask": 0.09,
 "last": 0.09,
-"volume": 480.0,
+"volume": 1040.72,
 "ticker": "KXNFLREC-26DEC06HOUPIT-PITDWASHINGTON80-4"
 },
 {
@@ -8652,8 +3348,8 @@
 "line": 5,
 "bid": 0.03,
 "ask": 0.04,
-"last": 0.0,
-"volume": 0.0,
+"last": 0.06,
+"volume": 277.69,
 "ticker": "KXNFLREC-26DEC06HOUPIT-PITDWASHINGTON80-5"
 },
 {
@@ -8663,7 +3359,7 @@
 "bid": 0.68,
 "ask": 0.69,
 "last": 0.69,
-"volume": 631.29,
+"volume": 683.15,
 "ticker": "KXNFLRSHATT-26DEC06HOUPIT-HOUDMONTGOMERY32-11"
 },
 {
@@ -8672,28 +3368,28 @@
 "line": 14,
 "bid": 0.46,
 "ask": 0.47,
-"last": 0.47,
-"volume": 652.03,
+"last": 0.46,
+"volume": 9658.09,
 "ticker": "KXNFLRSHATT-26DEC06HOUPIT-HOUDMONTGOMERY32-14"
 },
 {
 "player": "David Montgomery",
 "stat": "carries",
 "line": 17,
-"bid": 0.2,
-"ask": 0.24,
-"last": 0.24,
-"volume": 60.0,
+"bid": 0.22,
+"ask": 0.23,
+"last": 0.25,
+"volume": 261.8,
 "ticker": "KXNFLRSHATT-26DEC06HOUPIT-HOUDMONTGOMERY32-17"
 },
 {
 "player": "David Montgomery",
 "stat": "receiving_yards",
 "line": 10,
-"bid": 0.5,
-"ask": 0.51,
-"last": 0.51,
-"volume": 2117.56,
+"bid": 0.49,
+"ask": 0.5,
+"last": 0.5,
+"volume": 8434.86,
 "ticker": "KXNFLRECYDS-26DEC06HOUPIT-HOUDMONTGOMERY32-10"
 },
 {
@@ -8702,8 +3398,8 @@
 "line": 15,
 "bid": 0.36,
 "ask": 0.37,
-"last": 0.36,
-"volume": 1260.45,
+"last": 0.37,
+"volume": 1389.85,
 "ticker": "KXNFLRECYDS-26DEC06HOUPIT-HOUDMONTGOMERY32-15"
 },
 {
@@ -8712,18 +3408,18 @@
 "line": 20,
 "bid": 0.26,
 "ask": 0.27,
-"last": 0.27,
-"volume": 1529.03,
+"last": 0.26,
+"volume": 1529.09,
 "ticker": "KXNFLRECYDS-26DEC06HOUPIT-HOUDMONTGOMERY32-20"
 },
 {
 "player": "David Montgomery",
 "stat": "receiving_yards",
 "line": 25,
-"bid": 0.16,
+"bid": 0.18,
 "ask": 0.19,
 "last": 0.19,
-"volume": 12.09,
+"volume": 104.22,
 "ticker": "KXNFLRECYDS-26DEC06HOUPIT-HOUDMONTGOMERY32-25"
 },
 {
@@ -8732,38 +3428,38 @@
 "line": 30,
 "bid": 0.13,
 "ask": 0.14,
-"last": 0.13,
-"volume": 255.82,
+"last": 0.14,
+"volume": 467.99,
 "ticker": "KXNFLRECYDS-26DEC06HOUPIT-HOUDMONTGOMERY32-30"
 },
 {
 "player": "David Montgomery",
 "stat": "receiving_yards",
 "line": 40,
-"bid": 0.04,
-"ask": 0.06,
-"last": 0.06,
-"volume": 6.0,
+"bid": 0.05,
+"ask": 0.07,
+"last": 0.08,
+"volume": 155.34,
 "ticker": "KXNFLRECYDS-26DEC06HOUPIT-HOUDMONTGOMERY32-40"
 },
 {
 "player": "David Montgomery",
 "stat": "receiving_yards",
 "line": 50,
-"bid": 0.0,
+"bid": 0.02,
 "ask": 0.03,
-"last": 0.03,
-"volume": 90.0,
+"last": 0.04,
+"volume": 559.99,
 "ticker": "KXNFLRECYDS-26DEC06HOUPIT-HOUDMONTGOMERY32-50"
 },
 {
 "player": "David Montgomery",
 "stat": "receptions",
 "line": 2,
-"bid": 0.52,
-"ask": 0.53,
-"last": 0.53,
-"volume": 2175.11,
+"bid": 0.51,
+"ask": 0.52,
+"last": 0.52,
+"volume": 2607.21,
 "ticker": "KXNFLREC-26DEC06HOUPIT-HOUDMONTGOMERY32-2"
 },
 {
@@ -8772,8 +3468,8 @@
 "line": 3,
 "bid": 0.27,
 "ask": 0.28,
-"last": 0.0,
-"volume": 0.0,
+"last": 0.28,
+"volume": 2.64,
 "ticker": "KXNFLREC-26DEC06HOUPIT-HOUDMONTGOMERY32-3"
 },
 {
@@ -8782,8 +3478,8 @@
 "line": 4,
 "bid": 0.11,
 "ask": 0.12,
-"last": 0.13,
-"volume": 200.0,
+"last": 0.12,
+"volume": 292.61,
 "ticker": "KXNFLREC-26DEC06HOUPIT-HOUDMONTGOMERY32-4"
 },
 {
@@ -8792,8 +3488,8 @@
 "line": 5,
 "bid": 0.03,
 "ask": 0.05,
-"last": 0.0,
-"volume": 0.0,
+"last": 0.05,
+"volume": 28.12,
 "ticker": "KXNFLREC-26DEC06HOUPIT-HOUDMONTGOMERY32-5"
 },
 {
@@ -8801,49 +3497,49 @@
 "stat": "receptions",
 "line": 6,
 "bid": 0.01,
-"ask": 0.02,
-"last": 0.0,
-"volume": 0.0,
+"ask": 0.03,
+"last": 0.04,
+"volume": 41.16,
 "ticker": "KXNFLREC-26DEC06HOUPIT-HOUDMONTGOMERY32-6"
 },
 {
 "player": "David Montgomery",
 "stat": "rushing_yards",
 "line": 20,
-"bid": 0.82,
-"ask": 0.83,
-"last": 0.83,
-"volume": 362.75,
+"bid": 0.81,
+"ask": 0.82,
+"last": 0.82,
+"volume": 1118.02,
 "ticker": "KXNFLRSHYDS-26DEC06HOUPIT-HOUDMONTGOMERY32-20"
 },
 {
 "player": "David Montgomery",
 "stat": "rushing_yards",
 "line": 25,
-"bid": 0.73,
+"bid": 0.74,
 "ask": 0.75,
 "last": 0.75,
-"volume": 105.53,
+"volume": 424.02,
 "ticker": "KXNFLRSHYDS-26DEC06HOUPIT-HOUDMONTGOMERY32-25"
 },
 {
 "player": "David Montgomery",
 "stat": "rushing_yards",
 "line": 30,
-"bid": 0.67,
-"ask": 0.68,
-"last": 0.68,
-"volume": 601.64,
+"bid": 0.66,
+"ask": 0.67,
+"last": 0.67,
+"volume": 1450.29,
 "ticker": "KXNFLRSHYDS-26DEC06HOUPIT-HOUDMONTGOMERY32-30"
 },
 {
 "player": "David Montgomery",
 "stat": "rushing_yards",
 "line": 40,
-"bid": 0.5,
-"ask": 0.51,
-"last": 0.51,
-"volume": 4340.87,
+"bid": 0.49,
+"ask": 0.5,
+"last": 0.5,
+"volume": 32240.17,
 "ticker": "KXNFLRSHYDS-26DEC06HOUPIT-HOUDMONTGOMERY32-40"
 },
 {
@@ -8853,27 +3549,27 @@
 "bid": 0.36,
 "ask": 0.37,
 "last": 0.37,
-"volume": 4247.01,
+"volume": 5163.33,
 "ticker": "KXNFLRSHYDS-26DEC06HOUPIT-HOUDMONTGOMERY32-50"
 },
 {
 "player": "David Montgomery",
 "stat": "rushing_yards",
 "line": 60,
-"bid": 0.22,
-"ask": 0.24,
-"last": 0.24,
-"volume": 103.22,
+"bid": 0.24,
+"ask": 0.25,
+"last": 0.25,
+"volume": 878.47,
 "ticker": "KXNFLRSHYDS-26DEC06HOUPIT-HOUDMONTGOMERY32-60"
 },
 {
 "player": "David Montgomery",
 "stat": "rushing_yards",
 "line": 70,
-"bid": 0.16,
-"ask": 0.17,
-"last": 0.17,
-"volume": 11.11,
+"bid": 0.17,
+"ask": 0.18,
+"last": 0.18,
+"volume": 725.16,
 "ticker": "KXNFLRSHYDS-26DEC06HOUPIT-HOUDMONTGOMERY32-70"
 },
 {
@@ -8883,7 +3579,7 @@
 "bid": 0.1,
 "ask": 0.11,
 "last": 0.11,
-"volume": 58.11,
+"volume": 547.1,
 "ticker": "KXNFLRSHYDS-26DEC06HOUPIT-HOUDMONTGOMERY32-80"
 },
 {
@@ -8892,18 +3588,18 @@
 "line": 90,
 "bid": 0.06,
 "ask": 0.08,
-"last": 0.09,
-"volume": 492.21,
+"last": 0.08,
+"volume": 842.21,
 "ticker": "KXNFLRSHYDS-26DEC06HOUPIT-HOUDMONTGOMERY32-90"
 },
 {
 "player": "David Montgomery",
 "stat": "rushing_yards",
 "line": 100,
-"bid": 0.02,
-"ask": 0.05,
-"last": 0.05,
-"volume": 600.7,
+"bid": 0.03,
+"ask": 0.06,
+"last": 0.06,
+"volume": 2814.01,
 "ticker": "KXNFLRSHYDS-26DEC06HOUPIT-HOUDMONTGOMERY32-100"
 },
 {
@@ -8913,7 +3609,7 @@
 "bid": 0.75,
 "ask": 0.76,
 "last": 0.76,
-"volume": 30.47,
+"volume": 42.55,
 "ticker": "KXNFLRECYDS-26DEC06HOUPIT-PITGBERNARD17-10"
 },
 {
@@ -8923,37 +3619,37 @@
 "bid": 0.65,
 "ask": 0.66,
 "last": 0.66,
-"volume": 149.46,
+"volume": 169.46,
 "ticker": "KXNFLRECYDS-26DEC06HOUPIT-PITGBERNARD17-15"
 },
 {
 "player": "Germie Bernard",
 "stat": "receiving_yards",
 "line": 20,
-"bid": 0.55,
-"ask": 0.56,
-"last": 0.56,
-"volume": 930.2,
+"bid": 0.56,
+"ask": 0.57,
+"last": 0.57,
+"volume": 3382.07,
 "ticker": "KXNFLRECYDS-26DEC06HOUPIT-PITGBERNARD17-20"
 },
 {
 "player": "Germie Bernard",
 "stat": "receiving_yards",
 "line": 25,
-"bid": 0.47,
-"ask": 0.48,
-"last": 0.48,
-"volume": 1799.94,
+"bid": 0.48,
+"ask": 0.49,
+"last": 0.49,
+"volume": 7218.84,
 "ticker": "KXNFLRECYDS-26DEC06HOUPIT-PITGBERNARD17-25"
 },
 {
 "player": "Germie Bernard",
 "stat": "receiving_yards",
 "line": 30,
-"bid": 0.38,
-"ask": 0.39,
-"last": 0.39,
-"volume": 725.57,
+"bid": 0.39,
+"ask": 0.4,
+"last": 0.4,
+"volume": 1308.01,
 "ticker": "KXNFLRECYDS-26DEC06HOUPIT-PITGBERNARD17-30"
 },
 {
@@ -8963,27 +3659,27 @@
 "bid": 0.25,
 "ask": 0.26,
 "last": 0.26,
-"volume": 624.12,
+"volume": 854.92,
 "ticker": "KXNFLRECYDS-26DEC06HOUPIT-PITGBERNARD17-40"
 },
 {
 "player": "Germie Bernard",
 "stat": "receiving_yards",
 "line": 50,
-"bid": 0.16,
-"ask": 0.17,
-"last": 0.17,
-"volume": 40.0,
+"bid": 0.17,
+"ask": 0.18,
+"last": 0.18,
+"volume": 880.58,
 "ticker": "KXNFLRECYDS-26DEC06HOUPIT-PITGBERNARD17-50"
 },
 {
 "player": "Germie Bernard",
 "stat": "receiving_yards",
 "line": 60,
-"bid": 0.1,
-"ask": 0.11,
-"last": 0.11,
-"volume": 474.87,
+"bid": 0.11,
+"ask": 0.12,
+"last": 0.12,
+"volume": 853.94,
 "ticker": "KXNFLRECYDS-26DEC06HOUPIT-PITGBERNARD17-60"
 },
 {
@@ -8992,8 +3688,8 @@
 "line": 70,
 "bid": 0.05,
 "ask": 0.07,
-"last": 0.07,
-"volume": 102.06,
+"last": 0.08,
+"volume": 973.54,
 "ticker": "KXNFLRECYDS-26DEC06HOUPIT-PITGBERNARD17-70"
 },
 {
@@ -9001,9 +3697,9 @@
 "stat": "receiving_yards",
 "line": 80,
 "bid": 0.04,
-"ask": 0.05,
-"last": 0.07,
-"volume": 3193.64,
+"ask": 0.06,
+"last": 0.06,
+"volume": 3506.39,
 "ticker": "KXNFLRECYDS-26DEC06HOUPIT-PITGBERNARD17-80"
 },
 {
@@ -9013,7 +3709,7 @@
 "bid": 0.73,
 "ask": 0.75,
 "last": 0.75,
-"volume": 12.02,
+"volume": 25.81,
 "ticker": "KXNFLREC-26DEC06HOUPIT-PITGBERNARD17-2"
 },
 {
@@ -9023,17 +3719,17 @@
 "bid": 0.5,
 "ask": 0.51,
 "last": 0.51,
-"volume": 361.69,
+"volume": 1521.24,
 "ticker": "KXNFLREC-26DEC06HOUPIT-PITGBERNARD17-3"
 },
 {
 "player": "Germie Bernard",
 "stat": "receptions",
 "line": 4,
-"bid": 0.3,
-"ask": 0.31,
-"last": 0.32,
-"volume": 36.89,
+"bid": 0.31,
+"ask": 0.33,
+"last": 0.33,
+"volume": 254.23,
 "ticker": "KXNFLREC-26DEC06HOUPIT-PITGBERNARD17-4"
 },
 {
@@ -9043,7 +3739,7 @@
 "bid": 0.16,
 "ask": 0.17,
 "last": 0.18,
-"volume": 73.27,
+"volume": 654.45,
 "ticker": "KXNFLREC-26DEC06HOUPIT-PITGBERNARD17-5"
 },
 {
@@ -9061,29 +3757,29 @@
 "stat": "receptions",
 "line": 7,
 "bid": 0.0,
-"ask": 0.05,
-"last": 0.0,
-"volume": 0.0,
+"ask": 0.04,
+"last": 0.04,
+"volume": 5.0,
 "ticker": "KXNFLREC-26DEC06HOUPIT-PITGBERNARD17-7"
 },
 {
 "player": "Jaylen Warren",
 "stat": "carries",
 "line": 14,
-"bid": 0.7,
+"bid": 0.71,
 "ask": 0.72,
-"last": 0.73,
-"volume": 88.73,
+"last": 0.72,
+"volume": 310.4,
 "ticker": "KXNFLRSHATT-26DEC06HOUPIT-PITJWARREN30-14"
 },
 {
 "player": "Jaylen Warren",
 "stat": "carries",
 "line": 17,
-"bid": 0.5,
-"ask": 0.51,
-"last": 0.51,
-"volume": 7365.0,
+"bid": 0.49,
+"ask": 0.5,
+"last": 0.5,
+"volume": 19839.79,
 "ticker": "KXNFLRSHATT-26DEC06HOUPIT-PITJWARREN30-17"
 },
 {
@@ -9093,7 +3789,7 @@
 "bid": 0.26,
 "ask": 0.27,
 "last": 0.27,
-"volume": 359.97,
+"volume": 2351.61,
 "ticker": "KXNFLRSHATT-26DEC06HOUPIT-PITJWARREN30-20"
 },
 {
@@ -9103,7 +3799,7 @@
 "bid": 0.64,
 "ask": 0.65,
 "last": 0.65,
-"volume": 352.86,
+"volume": 429.1,
 "ticker": "KXNFLRECYDS-26DEC06HOUPIT-PITJWARREN30-10"
 },
 {
@@ -9113,37 +3809,37 @@
 "bid": 0.52,
 "ask": 0.53,
 "last": 0.53,
-"volume": 2738.12,
+"volume": 5180.54,
 "ticker": "KXNFLRECYDS-26DEC06HOUPIT-PITJWARREN30-15"
 },
 {
 "player": "Jaylen Warren",
 "stat": "receiving_yards",
 "line": 20,
-"bid": 0.4,
-"ask": 0.41,
-"last": 0.41,
-"volume": 1103.54,
+"bid": 0.41,
+"ask": 0.42,
+"last": 0.42,
+"volume": 2592.72,
 "ticker": "KXNFLRECYDS-26DEC06HOUPIT-PITJWARREN30-20"
 },
 {
 "player": "Jaylen Warren",
 "stat": "receiving_yards",
 "line": 25,
-"bid": 0.3,
+"bid": 0.31,
 "ask": 0.32,
-"last": 0.33,
-"volume": 75.34,
+"last": 0.32,
+"volume": 1224.52,
 "ticker": "KXNFLRECYDS-26DEC06HOUPIT-PITJWARREN30-25"
 },
 {
 "player": "Jaylen Warren",
 "stat": "receiving_yards",
 "line": 30,
-"bid": 0.25,
+"bid": 0.24,
 "ask": 0.26,
-"last": 0.25,
-"volume": 36.82,
+"last": 0.26,
+"volume": 1567.98,
 "ticker": "KXNFLRECYDS-26DEC06HOUPIT-PITJWARREN30-30"
 },
 {
@@ -9153,7 +3849,7 @@
 "bid": 0.12,
 "ask": 0.14,
 "last": 0.14,
-"volume": 230.17,
+"volume": 263.85,
 "ticker": "KXNFLRECYDS-26DEC06HOUPIT-PITJWARREN30-40"
 },
 {
@@ -9161,9 +3857,9 @@
 "stat": "receiving_yards",
 "line": 50,
 "bid": 0.06,
-"ask": 0.08,
-"last": 0.1,
-"volume": 152.61,
+"ask": 0.09,
+"last": 0.09,
+"volume": 722.66,
 "ticker": "KXNFLRECYDS-26DEC06HOUPIT-PITJWARREN30-50"
 },
 {
@@ -9171,9 +3867,9 @@
 "stat": "receiving_yards",
 "line": 60,
 "bid": 0.02,
-"ask": 0.05,
-"last": 0.0,
-"volume": 0.0,
+"ask": 0.04,
+"last": 0.06,
+"volume": 111.72,
 "ticker": "KXNFLRECYDS-26DEC06HOUPIT-PITJWARREN30-60"
 },
 {
@@ -9183,7 +3879,7 @@
 "bid": 0.71,
 "ask": 0.72,
 "last": 0.72,
-"volume": 34.01,
+"volume": 294.15,
 "ticker": "KXNFLREC-26DEC06HOUPIT-PITJWARREN30-2"
 },
 {
@@ -9192,18 +3888,18 @@
 "line": 3,
 "bid": 0.48,
 "ask": 0.49,
-"last": 0.48,
-"volume": 906.59,
+"last": 0.49,
+"volume": 3564.14,
 "ticker": "KXNFLREC-26DEC06HOUPIT-PITJWARREN30-3"
 },
 {
 "player": "Jaylen Warren",
 "stat": "receptions",
 "line": 4,
-"bid": 0.26,
-"ask": 0.27,
+"bid": 0.27,
+"ask": 0.29,
 "last": 0.29,
-"volume": 49.67,
+"volume": 1543.18,
 "ticker": "KXNFLREC-26DEC06HOUPIT-PITJWARREN30-4"
 },
 {
@@ -9211,19 +3907,19 @@
 "stat": "receptions",
 "line": 5,
 "bid": 0.14,
-"ask": 0.15,
-"last": 0.0,
-"volume": 0.0,
+"ask": 0.16,
+"last": 0.16,
+"volume": 1596.16,
 "ticker": "KXNFLREC-26DEC06HOUPIT-PITJWARREN30-5"
 },
 {
 "player": "Jaylen Warren",
 "stat": "receptions",
 "line": 6,
-"bid": 0.06,
-"ask": 0.07,
-"last": 0.07,
-"volume": 5.0,
+"bid": 0.07,
+"ask": 0.09,
+"last": 0.09,
+"volume": 1078.85,
 "ticker": "KXNFLREC-26DEC06HOUPIT-PITJWARREN30-6"
 },
 {
@@ -9243,27 +3939,27 @@
 "bid": 0.77,
 "ask": 0.78,
 "last": 0.78,
-"volume": 404.55,
+"volume": 1972.08,
 "ticker": "KXNFLRSHYDS-26DEC06HOUPIT-PITJWARREN30-40"
 },
 {
 "player": "Jaylen Warren",
 "stat": "rushing_yards",
 "line": 50,
-"bid": 0.65,
-"ask": 0.66,
-"last": 0.66,
-"volume": 465.71,
+"bid": 0.66,
+"ask": 0.67,
+"last": 0.67,
+"volume": 3555.72,
 "ticker": "KXNFLRSHYDS-26DEC06HOUPIT-PITJWARREN30-50"
 },
 {
 "player": "Jaylen Warren",
 "stat": "rushing_yards",
 "line": 60,
-"bid": 0.52,
-"ask": 0.53,
-"last": 0.52,
-"volume": 4154.54,
+"bid": 0.53,
+"ask": 0.54,
+"last": 0.54,
+"volume": 16542.15,
 "ticker": "KXNFLRSHYDS-26DEC06HOUPIT-PITJWARREN30-60"
 },
 {
@@ -9272,28 +3968,28 @@
 "line": 70,
 "bid": 0.4,
 "ask": 0.41,
-"last": 0.4,
-"volume": 2507.88,
+"last": 0.41,
+"volume": 5652.16,
 "ticker": "KXNFLRSHYDS-26DEC06HOUPIT-PITJWARREN30-70"
 },
 {
 "player": "Jaylen Warren",
 "stat": "rushing_yards",
 "line": 80,
-"bid": 0.29,
-"ask": 0.3,
+"bid": 0.3,
+"ask": 0.31,
 "last": 0.3,
-"volume": 1617.31,
+"volume": 4247.75,
 "ticker": "KXNFLRSHYDS-26DEC06HOUPIT-PITJWARREN30-80"
 },
 {
 "player": "Jaylen Warren",
 "stat": "rushing_yards",
 "line": 90,
-"bid": 0.2,
-"ask": 0.21,
-"last": 0.22,
-"volume": 969.47,
+"bid": 0.22,
+"ask": 0.23,
+"last": 0.23,
+"volume": 3884.04,
 "ticker": "KXNFLRSHYDS-26DEC06HOUPIT-PITJWARREN30-90"
 },
 {
@@ -9303,7 +3999,7 @@
 "bid": 0.15,
 "ask": 0.16,
 "last": 0.16,
-"volume": 783.86,
+"volume": 2649.07,
 "ticker": "KXNFLRSHYDS-26DEC06HOUPIT-PITJWARREN30-100"
 },
 {
@@ -9322,8 +4018,8 @@
 "line": 120,
 "bid": 0.05,
 "ask": 0.07,
-"last": 0.0,
-"volume": 0.0,
+"last": 0.07,
+"volume": 737.81,
 "ticker": "KXNFLRSHYDS-26DEC06HOUPIT-PITJWARREN30-120"
 },
 {
@@ -9331,9 +4027,9 @@
 "stat": "rushing_yards",
 "line": 130,
 "bid": 0.02,
-"ask": 0.05,
-"last": 0.06,
-"volume": 105.97,
+"ask": 0.04,
+"last": 0.05,
+"volume": 1058.68,
 "ticker": "KXNFLRSHYDS-26DEC06HOUPIT-PITJWARREN30-130"
 },
 {
@@ -9343,7 +4039,7 @@
 "bid": 0.69,
 "ask": 0.7,
 "last": 0.7,
-"volume": 203.23,
+"volume": 512.24,
 "ticker": "KXNFLRECYDS-26DEC06HOUPIT-HOUMHARRISON18-10"
 },
 {
@@ -9351,29 +4047,29 @@
 "stat": "receiving_yards",
 "line": 15,
 "bid": 0.61,
-"ask": 0.63,
-"last": 0.62,
-"volume": 379.65,
+"ask": 0.62,
+"last": 0.61,
+"volume": 836.98,
 "ticker": "KXNFLRECYDS-26DEC06HOUPIT-HOUMHARRISON18-15"
 },
 {
 "player": "Marvin Harrison Jr.",
 "stat": "receiving_yards",
 "line": 20,
-"bid": 0.53,
+"bid": 0.52,
 "ask": 0.54,
 "last": 0.54,
-"volume": 242.98,
+"volume": 630.29,
 "ticker": "KXNFLRECYDS-26DEC06HOUPIT-HOUMHARRISON18-20"
 },
 {
 "player": "Marvin Harrison Jr.",
 "stat": "receiving_yards",
 "line": 25,
-"bid": 0.45,
-"ask": 0.46,
-"last": 0.46,
-"volume": 2302.43,
+"bid": 0.44,
+"ask": 0.45,
+"last": 0.44,
+"volume": 2991.71,
 "ticker": "KXNFLRECYDS-26DEC06HOUPIT-HOUMHARRISON18-25"
 },
 {
@@ -9381,9 +4077,9 @@
 "stat": "receiving_yards",
 "line": 30,
 "bid": 0.37,
-"ask": 0.38,
+"ask": 0.39,
 "last": 0.39,
-"volume": 536.65,
+"volume": 1368.04,
 "ticker": "KXNFLRECYDS-26DEC06HOUPIT-HOUMHARRISON18-30"
 },
 {
@@ -9393,7 +4089,7 @@
 "bid": 0.25,
 "ask": 0.26,
 "last": 0.26,
-"volume": 577.95,
+"volume": 1875.18,
 "ticker": "KXNFLRECYDS-26DEC06HOUPIT-HOUMHARRISON18-40"
 },
 {
@@ -9403,27 +4099,27 @@
 "bid": 0.18,
 "ask": 0.19,
 "last": 0.2,
-"volume": 611.15,
+"volume": 1035.22,
 "ticker": "KXNFLRECYDS-26DEC06HOUPIT-HOUMHARRISON18-50"
 },
 {
 "player": "Marvin Harrison Jr.",
 "stat": "receiving_yards",
 "line": 60,
-"bid": 0.12,
+"bid": 0.11,
 "ask": 0.13,
-"last": 0.15,
-"volume": 6804.77,
+"last": 0.13,
+"volume": 10550.03,
 "ticker": "KXNFLRECYDS-26DEC06HOUPIT-HOUMHARRISON18-60"
 },
 {
 "player": "Marvin Harrison Jr.",
 "stat": "receiving_yards",
 "line": 70,
-"bid": 0.07,
-"ask": 0.09,
+"bid": 0.06,
+"ask": 0.08,
 "last": 0.08,
-"volume": 1022.54,
+"volume": 2707.16,
 "ticker": "KXNFLRECYDS-26DEC06HOUPIT-HOUMHARRISON18-70"
 },
 {
@@ -9431,9 +4127,9 @@
 "stat": "receiving_yards",
 "line": 80,
 "bid": 0.04,
-"ask": 0.07,
-"last": 0.08,
-"volume": 4030.85,
+"ask": 0.06,
+"last": 0.07,
+"volume": 4035.85,
 "ticker": "KXNFLRECYDS-26DEC06HOUPIT-HOUMHARRISON18-80"
 },
 {
@@ -9442,18 +4138,18 @@
 "line": 90,
 "bid": 0.03,
 "ask": 0.04,
-"last": 0.05,
-"volume": 93.76,
+"last": 0.04,
+"volume": 293.76,
 "ticker": "KXNFLRECYDS-26DEC06HOUPIT-HOUMHARRISON18-90"
 },
 {
 "player": "Marvin Harrison Jr.",
 "stat": "receptions",
 "line": 2,
-"bid": 0.55,
+"bid": 0.56,
 "ask": 0.57,
-"last": 0.58,
-"volume": 100.49,
+"last": 0.57,
+"volume": 1736.29,
 "ticker": "KXNFLREC-26DEC06HOUPIT-HOUMHARRISON18-2"
 },
 {
@@ -9462,15 +4158,15 @@
 "line": 3,
 "bid": 0.3,
 "ask": 0.33,
-"last": 0.0,
-"volume": 0.0,
+"last": 0.33,
+"volume": 190.48,
 "ticker": "KXNFLREC-26DEC06HOUPIT-HOUMHARRISON18-3"
 },
 {
 "player": "Marvin Harrison Jr.",
 "stat": "receptions",
 "line": 4,
-"bid": 0.13,
+"bid": 0.14,
 "ask": 0.15,
 "last": 0.0,
 "volume": 0.0,
@@ -9480,10 +4176,10 @@
 "player": "Marvin Harrison Jr.",
 "stat": "receptions",
 "line": 5,
-"bid": 0.02,
+"bid": 0.06,
 "ask": 0.07,
-"last": 0.04,
-"volume": 0.29,
+"last": 0.08,
+"volume": 361.53,
 "ticker": "KXNFLREC-26DEC06HOUPIT-HOUMHARRISON18-5"
 },
 {
@@ -9500,10 +4196,10 @@
 "player": "Mason Rudolph",
 "stat": "passing_tds",
 "line": 1,
-"bid": 0.61,
-"ask": 0.62,
-"last": 0.62,
-"volume": 1242.32,
+"bid": 0.62,
+"ask": 0.63,
+"last": 0.63,
+"volume": 7364.96,
 "ticker": "KXNFLPASSTDS-26DEC06HOUPIT-PITMRUDOLPH2-1"
 },
 {
@@ -9513,7 +4209,7 @@
 "bid": 0.22,
 "ask": 0.23,
 "last": 0.23,
-"volume": 649.45,
+"volume": 5046.16,
 "ticker": "KXNFLPASSTDS-26DEC06HOUPIT-PITMRUDOLPH2-2"
 },
 {
@@ -9523,7 +4219,7 @@
 "bid": 0.06,
 "ask": 0.07,
 "last": 0.07,
-"volume": 427.31,
+"volume": 945.79,
 "ticker": "KXNFLPASSTDS-26DEC06HOUPIT-PITMRUDOLPH2-3"
 },
 {
@@ -9532,8 +4228,8 @@
 "line": 125,
 "bid": 0.73,
 "ask": 0.74,
-"last": 0.74,
-"volume": 1196.9,
+"last": 0.73,
+"volume": 1875.6,
 "ticker": "KXNFLPASSYDS-26DEC06HOUPIT-PITMRUDOLPH2-125"
 },
 {
@@ -9541,9 +4237,9 @@
 "stat": "passing_yards",
 "line": 150,
 "bid": 0.57,
-"ask": 0.58,
-"last": 0.58,
-"volume": 10217.01,
+"ask": 0.59,
+"last": 0.57,
+"volume": 16287.55,
 "ticker": "KXNFLPASSYDS-26DEC06HOUPIT-PITMRUDOLPH2-150"
 },
 {
@@ -9551,19 +4247,19 @@
 "stat": "passing_yards",
 "line": 175,
 "bid": 0.4,
-"ask": 0.41,
-"last": 0.41,
-"volume": 13349.15,
+"ask": 0.42,
+"last": 0.42,
+"volume": 46556.49,
 "ticker": "KXNFLPASSYDS-26DEC06HOUPIT-PITMRUDOLPH2-175"
 },
 {
 "player": "Mason Rudolph",
 "stat": "passing_yards",
 "line": 200,
-"bid": 0.25,
-"ask": 0.26,
-"last": 0.26,
-"volume": 19254.98,
+"bid": 0.27,
+"ask": 0.28,
+"last": 0.28,
+"volume": 68183.34,
 "ticker": "KXNFLPASSYDS-26DEC06HOUPIT-PITMRUDOLPH2-200"
 },
 {
@@ -9572,8 +4268,8 @@
 "line": 225,
 "bid": 0.16,
 "ask": 0.17,
-"last": 0.17,
-"volume": 1260.01,
+"last": 0.16,
+"volume": 9175.02,
 "ticker": "KXNFLPASSYDS-26DEC06HOUPIT-PITMRUDOLPH2-225"
 },
 {
@@ -9582,8 +4278,8 @@
 "line": 250,
 "bid": 0.08,
 "ask": 0.09,
-"last": 0.09,
-"volume": 2366.13,
+"last": 0.07,
+"volume": 7323.55,
 "ticker": "KXNFLPASSYDS-26DEC06HOUPIT-PITMRUDOLPH2-250"
 },
 {
@@ -9591,9 +4287,9 @@
 "stat": "passing_yards",
 "line": 275,
 "bid": 0.03,
-"ask": 0.05,
-"last": 0.06,
-"volume": 1791.48,
+"ask": 0.04,
+"last": 0.04,
+"volume": 2552.56,
 "ticker": "KXNFLPASSYDS-26DEC06HOUPIT-PITMRUDOLPH2-275"
 },
 {
@@ -9601,29 +4297,29 @@
 "stat": "passing_yards",
 "line": 300,
 "bid": 0.02,
-"ask": 0.03,
+"ask": 0.04,
 "last": 0.04,
-"volume": 794.34,
+"volume": 1746.11,
 "ticker": "KXNFLPASSYDS-26DEC06HOUPIT-PITMRUDOLPH2-300"
 },
 {
 "player": "Mason Rudolph",
 "stat": "rushing_yards",
 "line": 5,
-"bid": 0.54,
-"ask": 0.55,
-"last": 0.55,
-"volume": 491.47,
+"bid": 0.55,
+"ask": 0.56,
+"last": 0.56,
+"volume": 5274.45,
 "ticker": "KXNFLRSHYDS-26DEC06HOUPIT-PITMRUDOLPH2-5"
 },
 {
 "player": "Mason Rudolph",
 "stat": "rushing_yards",
 "line": 10,
-"bid": 0.36,
-"ask": 0.37,
-"last": 0.37,
-"volume": 1690.13,
+"bid": 0.37,
+"ask": 0.38,
+"last": 0.38,
+"volume": 1958.6,
 "ticker": "KXNFLRSHYDS-26DEC06HOUPIT-PITMRUDOLPH2-10"
 },
 {
@@ -9632,25 +4328,25 @@
 "line": 15,
 "bid": 0.25,
 "ask": 0.26,
-"last": 0.26,
-"volume": 3233.59,
+"last": 0.25,
+"volume": 3455.8,
 "ticker": "KXNFLRSHYDS-26DEC06HOUPIT-PITMRUDOLPH2-15"
 },
 {
 "player": "Mason Rudolph",
 "stat": "rushing_yards",
 "line": 20,
-"bid": 0.17,
-"ask": 0.18,
+"bid": 0.16,
+"ask": 0.17,
 "last": 0.17,
-"volume": 4664.23,
+"volume": 9983.58,
 "ticker": "KXNFLRSHYDS-26DEC06HOUPIT-PITMRUDOLPH2-20"
 },
 {
 "player": "Mason Rudolph",
 "stat": "rushing_yards",
 "line": 25,
-"bid": 0.1,
+"bid": 0.09,
 "ask": 0.11,
 "last": 0.11,
 "volume": 17.11,
@@ -9662,8 +4358,8 @@
 "line": 10,
 "bid": 0.62,
 "ask": 0.63,
-"last": 0.0,
-"volume": 0.0,
+"last": 0.63,
+"volume": 2.07,
 "ticker": "KXNFLRECYDS-26DEC06HOUPIT-PITMPITTMAN11-10"
 },
 {
@@ -9673,7 +4369,7 @@
 "bid": 0.51,
 "ask": 0.52,
 "last": 0.52,
-"volume": 491.55,
+"volume": 1605.78,
 "ticker": "KXNFLRECYDS-26DEC06HOUPIT-PITMPITTMAN11-15"
 },
 {
@@ -9682,8 +4378,8 @@
 "line": 20,
 "bid": 0.41,
 "ask": 0.42,
-"last": 0.41,
-"volume": 2898.3,
+"last": 0.42,
+"volume": 3133.95,
 "ticker": "KXNFLRECYDS-26DEC06HOUPIT-PITMPITTMAN11-20"
 },
 {
@@ -9693,7 +4389,7 @@
 "bid": 0.32,
 "ask": 0.33,
 "last": 0.33,
-"volume": 20.15,
+"volume": 415.67,
 "ticker": "KXNFLRECYDS-26DEC06HOUPIT-PITMPITTMAN11-25"
 },
 {
@@ -9701,9 +4397,9 @@
 "stat": "receiving_yards",
 "line": 30,
 "bid": 0.25,
-"ask": 0.26,
-"last": 0.26,
-"volume": 91.41,
+"ask": 0.27,
+"last": 0.27,
+"volume": 1127.97,
 "ticker": "KXNFLRECYDS-26DEC06HOUPIT-PITMPITTMAN11-30"
 },
 {
@@ -9711,39 +4407,39 @@
 "stat": "receiving_yards",
 "line": 40,
 "bid": 0.15,
-"ask": 0.16,
+"ask": 0.17,
 "last": 0.17,
-"volume": 56.94,
+"volume": 1180.54,
 "ticker": "KXNFLRECYDS-26DEC06HOUPIT-PITMPITTMAN11-40"
 },
 {
 "player": "Michael Pittman Jr.",
 "stat": "receiving_yards",
 "line": 50,
-"bid": 0.09,
-"ask": 0.1,
-"last": 0.1,
-"volume": 500.0,
+"bid": 0.1,
+"ask": 0.11,
+"last": 0.11,
+"volume": 1688.14,
 "ticker": "KXNFLRECYDS-26DEC06HOUPIT-PITMPITTMAN11-50"
 },
 {
 "player": "Michael Pittman Jr.",
 "stat": "receiving_yards",
 "line": 60,
-"bid": 0.05,
-"ask": 0.07,
-"last": 0.0,
-"volume": 0.0,
+"bid": 0.03,
+"ask": 0.05,
+"last": 0.07,
+"volume": 83.02,
 "ticker": "KXNFLRECYDS-26DEC06HOUPIT-PITMPITTMAN11-60"
 },
 {
 "player": "Michael Pittman Jr.",
 "stat": "receiving_yards",
 "line": 70,
-"bid": 0.01,
-"ask": 0.05,
-"last": 0.0,
-"volume": 0.0,
+"bid": 0.03,
+"ask": 0.04,
+"last": 0.04,
+"volume": 267.0,
 "ticker": "KXNFLRECYDS-26DEC06HOUPIT-PITMPITTMAN11-70"
 },
 {
@@ -9753,17 +4449,17 @@
 "bid": 0.78,
 "ask": 0.79,
 "last": 0.79,
-"volume": 61.49,
+"volume": 393.85,
 "ticker": "KXNFLRECYDS-26DEC06HOUPIT-HOUNCOLLINS12-30"
 },
 {
 "player": "Nico Collins",
 "stat": "receiving_yards",
 "line": 40,
-"bid": 0.67,
+"bid": 0.68,
 "ask": 0.69,
 "last": 0.69,
-"volume": 629.8,
+"volume": 1197.52,
 "ticker": "KXNFLRECYDS-26DEC06HOUPIT-HOUNCOLLINS12-40"
 },
 {
@@ -9773,17 +4469,17 @@
 "bid": 0.58,
 "ask": 0.59,
 "last": 0.59,
-"volume": 2484.48,
+"volume": 11077.67,
 "ticker": "KXNFLRECYDS-26DEC06HOUPIT-HOUNCOLLINS12-50"
 },
 {
 "player": "Nico Collins",
 "stat": "receiving_yards",
 "line": 60,
-"bid": 0.48,
-"ask": 0.49,
-"last": 0.49,
-"volume": 9089.51,
+"bid": 0.47,
+"ask": 0.48,
+"last": 0.48,
+"volume": 33517.27,
 "ticker": "KXNFLRECYDS-26DEC06HOUPIT-HOUNCOLLINS12-60"
 },
 {
@@ -9791,9 +4487,9 @@
 "stat": "receiving_yards",
 "line": 70,
 "bid": 0.36,
-"ask": 0.37,
-"last": 0.37,
-"volume": 1067.32,
+"ask": 0.38,
+"last": 0.38,
+"volume": 6319.81,
 "ticker": "KXNFLRECYDS-26DEC06HOUPIT-HOUNCOLLINS12-70"
 },
 {
@@ -9803,27 +4499,27 @@
 "bid": 0.29,
 "ask": 0.3,
 "last": 0.3,
-"volume": 1175.57,
+"volume": 3138.83,
 "ticker": "KXNFLRECYDS-26DEC06HOUPIT-HOUNCOLLINS12-80"
 },
 {
 "player": "Nico Collins",
 "stat": "receiving_yards",
 "line": 90,
-"bid": 0.19,
-"ask": 0.21,
-"last": 0.21,
-"volume": 1083.67,
+"bid": 0.22,
+"ask": 0.23,
+"last": 0.23,
+"volume": 2886.18,
 "ticker": "KXNFLRECYDS-26DEC06HOUPIT-HOUNCOLLINS12-90"
 },
 {
 "player": "Nico Collins",
 "stat": "receiving_yards",
 "line": 100,
-"bid": 0.15,
-"ask": 0.16,
-"last": 0.16,
-"volume": 1230.17,
+"bid": 0.16,
+"ask": 0.17,
+"last": 0.17,
+"volume": 5617.49,
 "ticker": "KXNFLRECYDS-26DEC06HOUPIT-HOUNCOLLINS12-100"
 },
 {
@@ -9831,29 +4527,29 @@
 "stat": "receiving_yards",
 "line": 110,
 "bid": 0.1,
-"ask": 0.11,
-"last": 0.11,
-"volume": 219.08,
+"ask": 0.12,
+"last": 0.12,
+"volume": 1613.08,
 "ticker": "KXNFLRECYDS-26DEC06HOUPIT-HOUNCOLLINS12-110"
 },
 {
 "player": "Nico Collins",
 "stat": "receiving_yards",
 "line": 120,
-"bid": 0.05,
-"ask": 0.07,
+"bid": 0.07,
+"ask": 0.08,
 "last": 0.08,
-"volume": 507.0,
+"volume": 1452.9,
 "ticker": "KXNFLRECYDS-26DEC06HOUPIT-HOUNCOLLINS12-120"
 },
 {
 "player": "Nico Collins",
 "stat": "receiving_yards",
 "line": 130,
-"bid": 0.03,
+"bid": 0.02,
 "ask": 0.05,
-"last": 0.07,
-"volume": 139.59,
+"last": 0.06,
+"volume": 452.09,
 "ticker": "KXNFLRECYDS-26DEC06HOUPIT-HOUNCOLLINS12-130"
 },
 {
@@ -9862,8 +4558,8 @@
 "line": 140,
 "bid": 0.0,
 "ask": 0.04,
-"last": 0.0,
-"volume": 0.0,
+"last": 0.05,
+"volume": 50.71,
 "ticker": "KXNFLRECYDS-26DEC06HOUPIT-HOUNCOLLINS12-140"
 },
 {
@@ -9871,9 +4567,9 @@
 "stat": "receiving_yards",
 "line": 150,
 "bid": 0.0,
-"ask": 0.03,
+"ask": 0.04,
 "last": 0.04,
-"volume": 121.24,
+"volume": 640.96,
 "ticker": "KXNFLRECYDS-26DEC06HOUPIT-HOUNCOLLINS12-150"
 },
 {
@@ -9881,19 +4577,19 @@
 "stat": "receptions",
 "line": 2,
 "bid": 0.91,
-"ask": 0.93,
-"last": 0.92,
-"volume": 15.0,
+"ask": 0.92,
+"last": 0.91,
+"volume": 25.44,
 "ticker": "KXNFLREC-26DEC06HOUPIT-HOUNCOLLINS12-2"
 },
 {
 "player": "Nico Collins",
 "stat": "receptions",
 "line": 3,
-"bid": 0.8,
-"ask": 0.81,
+"bid": 0.81,
+"ask": 0.82,
 "last": 0.82,
-"volume": 68.96,
+"volume": 220.12,
 "ticker": "KXNFLREC-26DEC06HOUPIT-HOUNCOLLINS12-3"
 },
 {
@@ -9903,7 +4599,7 @@
 "bid": 0.64,
 "ask": 0.65,
 "last": 0.65,
-"volume": 343.53,
+"volume": 675.83,
 "ticker": "KXNFLREC-26DEC06HOUPIT-HOUNCOLLINS12-4"
 },
 {
@@ -9913,7 +4609,7 @@
 "bid": 0.47,
 "ask": 0.48,
 "last": 0.48,
-"volume": 2353.56,
+"volume": 6294.17,
 "ticker": "KXNFLREC-26DEC06HOUPIT-HOUNCOLLINS12-5"
 },
 {
@@ -9923,7 +4619,7 @@
 "bid": 0.32,
 "ask": 0.33,
 "last": 0.33,
-"volume": 240.63,
+"volume": 1242.06,
 "ticker": "KXNFLREC-26DEC06HOUPIT-HOUNCOLLINS12-6"
 },
 {
@@ -9932,8 +4628,8 @@
 "line": 7,
 "bid": 0.19,
 "ask": 0.2,
-"last": 0.2,
-"volume": 343.39,
+"last": 0.21,
+"volume": 1376.52,
 "ticker": "KXNFLREC-26DEC06HOUPIT-HOUNCOLLINS12-7"
 },
 {
@@ -9942,18 +4638,18 @@
 "line": 8,
 "bid": 0.1,
 "ask": 0.11,
-"last": 0.11,
-"volume": 54.78,
+"last": 0.12,
+"volume": 1071.89,
 "ticker": "KXNFLREC-26DEC06HOUPIT-HOUNCOLLINS12-8"
 },
 {
 "player": "Nico Collins",
 "stat": "receptions",
 "line": 9,
-"bid": 0.05,
-"ask": 0.06,
-"last": 0.0,
-"volume": 0.0,
+"bid": 0.06,
+"ask": 0.07,
+"last": 0.07,
+"volume": 100.82,
 "ticker": "KXNFLREC-26DEC06HOUPIT-HOUNCOLLINS12-9"
 },
 {
@@ -9962,8 +4658,8 @@
 "line": 10,
 "bid": 0.02,
 "ask": 0.04,
-"last": 0.0,
-"volume": 0.0,
+"last": 0.05,
+"volume": 43.31,
 "ticker": "KXNFLREC-26DEC06HOUPIT-HOUNCOLLINS12-10"
 },
 {
@@ -9972,8 +4668,8 @@
 "line": 11,
 "bid": 0.0,
 "ask": 0.03,
-"last": 0.0,
-"volume": 0.0,
+"last": 0.04,
+"volume": 52.87,
 "ticker": "KXNFLREC-26DEC06HOUPIT-HOUNCOLLINS12-11"
 },
 {
@@ -9983,7 +4679,7 @@
 "bid": 0.63,
 "ask": 0.64,
 "last": 0.64,
-"volume": 381.91,
+"volume": 960.76,
 "ticker": "KXNFLRECYDS-26DEC06HOUPIT-PITPFREIERMUTH88-10"
 },
 {
@@ -9993,57 +4689,57 @@
 "bid": 0.52,
 "ask": 0.53,
 "last": 0.53,
-"volume": 3740.0,
+"volume": 5486.0,
 "ticker": "KXNFLRECYDS-26DEC06HOUPIT-PITPFREIERMUTH88-15"
 },
 {
 "player": "Pat Freiermuth",
 "stat": "receiving_yards",
 "line": 20,
-"bid": 0.4,
-"ask": 0.41,
-"last": 0.41,
-"volume": 97.62,
+"bid": 0.41,
+"ask": 0.42,
+"last": 0.42,
+"volume": 2783.12,
 "ticker": "KXNFLRECYDS-26DEC06HOUPIT-PITPFREIERMUTH88-20"
 },
 {
 "player": "Pat Freiermuth",
 "stat": "receiving_yards",
 "line": 25,
-"bid": 0.31,
-"ask": 0.32,
-"last": 0.31,
-"volume": 42.41,
+"bid": 0.32,
+"ask": 0.33,
+"last": 0.33,
+"volume": 2069.14,
 "ticker": "KXNFLRECYDS-26DEC06HOUPIT-PITPFREIERMUTH88-25"
 },
 {
 "player": "Pat Freiermuth",
 "stat": "receiving_yards",
 "line": 30,
-"bid": 0.23,
-"ask": 0.24,
-"last": 0.25,
-"volume": 27.27,
+"bid": 0.24,
+"ask": 0.25,
+"last": 0.26,
+"volume": 3069.46,
 "ticker": "KXNFLRECYDS-26DEC06HOUPIT-PITPFREIERMUTH88-30"
 },
 {
 "player": "Pat Freiermuth",
 "stat": "receiving_yards",
 "line": 40,
-"bid": 0.13,
-"ask": 0.14,
-"last": 0.15,
-"volume": 114.72,
+"bid": 0.14,
+"ask": 0.15,
+"last": 0.14,
+"volume": 276.91,
 "ticker": "KXNFLRECYDS-26DEC06HOUPIT-PITPFREIERMUTH88-40"
 },
 {
 "player": "Pat Freiermuth",
 "stat": "receiving_yards",
 "line": 50,
-"bid": 0.07,
-"ask": 0.08,
-"last": 0.1,
-"volume": 41.58,
+"bid": 0.08,
+"ask": 0.09,
+"last": 0.09,
+"volume": 254.59,
 "ticker": "KXNFLRECYDS-26DEC06HOUPIT-PITPFREIERMUTH88-50"
 },
 {
@@ -10052,16 +4748,16 @@
 "line": 60,
 "bid": 0.03,
 "ask": 0.04,
-"last": 0.0,
-"volume": 0.0,
+"last": 0.06,
+"volume": 36.25,
 "ticker": "KXNFLRECYDS-26DEC06HOUPIT-PITPFREIERMUTH88-60"
 },
 {
 "player": "Pat Freiermuth",
 "stat": "receiving_yards",
 "line": 70,
-"bid": 0.02,
-"ask": 0.03,
+"bid": 0.0,
+"ask": 0.04,
 "last": 0.0,
 "volume": 0.0,
 "ticker": "KXNFLRECYDS-26DEC06HOUPIT-PITPFREIERMUTH88-70"
@@ -10070,30 +4766,30 @@
 "player": "Rico Dowdle",
 "stat": "carries",
 "line": 7,
-"bid": 0.79,
-"ask": 0.8,
-"last": 0.8,
-"volume": 375.88,
+"bid": 0.77,
+"ask": 0.78,
+"last": 0.79,
+"volume": 434.04,
 "ticker": "KXNFLRSHATT-26DEC06HOUPIT-PITRDOWDLE13-7"
 },
 {
 "player": "Rico Dowdle",
 "stat": "carries",
 "line": 10,
-"bid": 0.51,
-"ask": 0.52,
-"last": 0.52,
-"volume": 5477.56,
+"bid": 0.47,
+"ask": 0.48,
+"last": 0.48,
+"volume": 16909.16,
 "ticker": "KXNFLRSHATT-26DEC06HOUPIT-PITRDOWDLE13-10"
 },
 {
 "player": "Rico Dowdle",
 "stat": "carries",
 "line": 13,
-"bid": 0.24,
-"ask": 0.25,
-"last": 0.24,
-"volume": 292.01,
+"bid": 0.22,
+"ask": 0.23,
+"last": 0.23,
+"volume": 382.25,
 "ticker": "KXNFLRSHATT-26DEC06HOUPIT-PITRDOWDLE13-13"
 },
 {
@@ -10102,8 +4798,8 @@
 "line": 10,
 "bid": 0.44,
 "ask": 0.45,
-"last": 0.45,
-"volume": 26.4,
+"last": 0.44,
+"volume": 1540.12,
 "ticker": "KXNFLRECYDS-26DEC06HOUPIT-PITRDOWDLE13-10"
 },
 {
@@ -10112,8 +4808,8 @@
 "line": 15,
 "bid": 0.31,
 "ask": 0.32,
-"last": 0.34,
-"volume": 71.37,
+"last": 0.32,
+"volume": 1372.64,
 "ticker": "KXNFLRECYDS-26DEC06HOUPIT-PITRDOWDLE13-15"
 },
 {
@@ -10122,8 +4818,8 @@
 "line": 20,
 "bid": 0.22,
 "ask": 0.23,
-"last": 0.0,
-"volume": 0.0,
+"last": 0.22,
+"volume": 2019.27,
 "ticker": "KXNFLRECYDS-26DEC06HOUPIT-PITRDOWDLE13-20"
 },
 {
@@ -10131,16 +4827,16 @@
 "stat": "receiving_yards",
 "line": 25,
 "bid": 0.15,
-"ask": 0.16,
+"ask": 0.17,
 "last": 0.17,
-"volume": 1735.51,
+"volume": 1959.51,
 "ticker": "KXNFLRECYDS-26DEC06HOUPIT-PITRDOWDLE13-25"
 },
 {
 "player": "Rico Dowdle",
 "stat": "receiving_yards",
 "line": 30,
-"bid": 0.11,
+"bid": 0.1,
 "ask": 0.12,
 "last": 0.12,
 "volume": 900.37,
@@ -10150,10 +4846,10 @@
 "player": "Rico Dowdle",
 "stat": "receiving_yards",
 "line": 40,
-"bid": 0.05,
+"bid": 0.03,
 "ask": 0.06,
-"last": 0.0,
-"volume": 0.0,
+"last": 0.07,
+"volume": 70.6,
 "ticker": "KXNFLRECYDS-26DEC06HOUPIT-PITRDOWDLE13-40"
 },
 {
@@ -10163,7 +4859,7 @@
 "bid": 0.52,
 "ask": 0.53,
 "last": 0.53,
-"volume": 3851.05,
+"volume": 5409.66,
 "ticker": "KXNFLREC-26DEC06HOUPIT-PITRDOWDLE13-2"
 },
 {
@@ -10173,7 +4869,7 @@
 "bid": 0.28,
 "ask": 0.29,
 "last": 0.29,
-"volume": 6.55,
+"volume": 83.84,
 "ticker": "KXNFLREC-26DEC06HOUPIT-PITRDOWDLE13-3"
 },
 {
@@ -10182,8 +4878,8 @@
 "line": 4,
 "bid": 0.12,
 "ask": 0.13,
-"last": 0.1,
-"volume": 647.32,
+"last": 0.13,
+"volume": 719.82,
 "ticker": "KXNFLREC-26DEC06HOUPIT-PITRDOWDLE13-4"
 },
 {
@@ -10191,7 +4887,7 @@
 "stat": "receptions",
 "line": 5,
 "bid": 0.05,
-"ask": 0.06,
+"ask": 0.07,
 "last": 0.0,
 "volume": 0.0,
 "ticker": "KXNFLREC-26DEC06HOUPIT-PITRDOWDLE13-5"
@@ -10201,7 +4897,7 @@
 "stat": "receptions",
 "line": 6,
 "bid": 0.01,
-"ask": 0.02,
+"ask": 0.03,
 "last": 0.0,
 "volume": 0.0,
 "ticker": "KXNFLREC-26DEC06HOUPIT-PITRDOWDLE13-6"
@@ -10210,10 +4906,10 @@
 "player": "Rico Dowdle",
 "stat": "rushing_yards",
 "line": 15,
-"bid": 0.84,
-"ask": 0.85,
-"last": 0.85,
-"volume": 130.52,
+"bid": 0.85,
+"ask": 0.86,
+"last": 0.86,
+"volume": 904.89,
 "ticker": "KXNFLRSHYDS-26DEC06HOUPIT-PITRDOWDLE13-15"
 },
 {
@@ -10222,8 +4918,8 @@
 "line": 20,
 "bid": 0.77,
 "ask": 0.78,
-"last": 0.8,
-"volume": 7.32,
+"last": 0.78,
+"volume": 13.62,
 "ticker": "KXNFLRSHYDS-26DEC06HOUPIT-PITRDOWDLE13-20"
 },
 {
@@ -10231,19 +4927,19 @@
 "stat": "rushing_yards",
 "line": 25,
 "bid": 0.69,
-"ask": 0.7,
-"last": 0.7,
-"volume": 83.94,
+"ask": 0.71,
+"last": 0.71,
+"volume": 2901.26,
 "ticker": "KXNFLRSHYDS-26DEC06HOUPIT-PITRDOWDLE13-25"
 },
 {
 "player": "Rico Dowdle",
 "stat": "rushing_yards",
 "line": 30,
-"bid": 0.6,
-"ask": 0.61,
-"last": 0.61,
-"volume": 3429.63,
+"bid": 0.61,
+"ask": 0.62,
+"last": 0.62,
+"volume": 4030.75,
 "ticker": "KXNFLRSHYDS-26DEC06HOUPIT-PITRDOWDLE13-30"
 },
 {
@@ -10252,8 +4948,8 @@
 "line": 40,
 "bid": 0.44,
 "ask": 0.45,
-"last": 0.44,
-"volume": 7455.12,
+"last": 0.45,
+"volume": 15419.37,
 "ticker": "KXNFLRSHYDS-26DEC06HOUPIT-PITRDOWDLE13-40"
 },
 {
@@ -10263,7 +4959,7 @@
 "bid": 0.3,
 "ask": 0.31,
 "last": 0.31,
-"volume": 1326.34,
+"volume": 3503.17,
 "ticker": "KXNFLRSHYDS-26DEC06HOUPIT-PITRDOWDLE13-50"
 },
 {
@@ -10271,9 +4967,9 @@
 "stat": "rushing_yards",
 "line": 60,
 "bid": 0.19,
-"ask": 0.2,
+"ask": 0.21,
 "last": 0.21,
-"volume": 335.96,
+"volume": 1446.8,
 "ticker": "KXNFLRSHYDS-26DEC06HOUPIT-PITRDOWDLE13-60"
 },
 {
@@ -10282,8 +4978,8 @@
 "line": 70,
 "bid": 0.13,
 "ask": 0.14,
-"last": 0.13,
-"volume": 623.46,
+"last": 0.14,
+"volume": 1142.14,
 "ticker": "KXNFLRSHYDS-26DEC06HOUPIT-PITRDOWDLE13-70"
 },
 {
@@ -10293,7 +4989,7 @@
 "bid": 0.08,
 "ask": 0.09,
 "last": 0.09,
-"volume": 95.44,
+"volume": 1238.94,
 "ticker": "KXNFLRSHYDS-26DEC06HOUPIT-PITRDOWDLE13-80"
 },
 {
@@ -10302,8 +4998,8 @@
 "line": 90,
 "bid": 0.05,
 "ask": 0.06,
-"last": 0.05,
-"volume": 326.0,
+"last": 0.06,
+"volume": 578.39,
 "ticker": "KXNFLRSHYDS-26DEC06HOUPIT-PITRDOWDLE13-90"
 },
 {
@@ -10312,8 +5008,8 @@
 "line": 10,
 "bid": 0.36,
 "ask": 0.37,
-"last": 0.36,
-"volume": 4119.26,
+"last": 0.37,
+"volume": 8020.71,
 "ticker": "KXNFLRECYDS-26DEC06HOUPIT-PITRWILSON14-10"
 },
 {
@@ -10323,57 +5019,57 @@
 "bid": 0.26,
 "ask": 0.27,
 "last": 0.27,
-"volume": 296.98,
+"volume": 1307.52,
 "ticker": "KXNFLRECYDS-26DEC06HOUPIT-PITRWILSON14-15"
 },
 {
 "player": "Roman Wilson",
 "stat": "receiving_yards",
 "line": 20,
-"bid": 0.19,
-"ask": 0.2,
-"last": 0.19,
-"volume": 1101.68,
+"bid": 0.2,
+"ask": 0.21,
+"last": 0.21,
+"volume": 4796.23,
 "ticker": "KXNFLRECYDS-26DEC06HOUPIT-PITRWILSON14-20"
 },
 {
 "player": "Roman Wilson",
 "stat": "receiving_yards",
 "line": 25,
-"bid": 0.15,
-"ask": 0.16,
-"last": 0.16,
-"volume": 1283.03,
+"bid": 0.14,
+"ask": 0.15,
+"last": 0.15,
+"volume": 6368.17,
 "ticker": "KXNFLRECYDS-26DEC06HOUPIT-PITRWILSON14-25"
 },
 {
 "player": "Roman Wilson",
 "stat": "receiving_yards",
 "line": 30,
-"bid": 0.09,
+"bid": 0.11,
 "ask": 0.12,
 "last": 0.12,
-"volume": 792.92,
+"volume": 8975.98,
 "ticker": "KXNFLRECYDS-26DEC06HOUPIT-PITRWILSON14-30"
 },
 {
 "player": "Roman Wilson",
 "stat": "receiving_yards",
 "line": 40,
-"bid": 0.05,
+"bid": 0.07,
 "ask": 0.08,
-"last": 0.09,
-"volume": 290.7,
+"last": 0.08,
+"volume": 3727.12,
 "ticker": "KXNFLRECYDS-26DEC06HOUPIT-PITRWILSON14-40"
 },
 {
 "player": "Roman Wilson",
 "stat": "receiving_yards",
 "line": 50,
-"bid": 0.03,
-"ask": 0.05,
+"bid": 0.05,
+"ask": 0.06,
 "last": 0.07,
-"volume": 147.86,
+"volume": 5332.82,
 "ticker": "KXNFLRECYDS-26DEC06HOUPIT-PITRWILSON14-50"
 },
 {
@@ -10383,35 +5079,35 @@
 "bid": 0.52,
 "ask": 0.53,
 "last": 0.53,
-"volume": 1571.48,
+"volume": 3346.64,
 "ticker": "KXNFLREC-26DEC06HOUPIT-PITRWILSON14-1"
 },
 {
 "player": "Roman Wilson",
 "stat": "receptions",
 "line": 2,
-"bid": 0.23,
-"ask": 0.24,
+"bid": 0.22,
+"ask": 0.23,
 "last": 0.23,
-"volume": 62.25,
+"volume": 66.2,
 "ticker": "KXNFLREC-26DEC06HOUPIT-PITRWILSON14-2"
 },
 {
 "player": "Roman Wilson",
 "stat": "receptions",
 "line": 3,
-"bid": 0.08,
+"bid": 0.09,
 "ask": 0.1,
 "last": 0.1,
-"volume": 199.67,
+"volume": 671.84,
 "ticker": "KXNFLREC-26DEC06HOUPIT-PITRWILSON14-3"
 },
 {
 "player": "Roman Wilson",
 "stat": "receptions",
 "line": 4,
-"bid": 0.0,
-"ask": 0.04,
+"bid": 0.02,
+"ask": 0.03,
 "last": 0.0,
 "volume": 0.0,
 "ticker": "KXNFLREC-26DEC06HOUPIT-PITRWILSON14-4"
@@ -10420,20 +5116,20 @@
 "player": "Tank Dell",
 "stat": "receiving_yards",
 "line": 10,
-"bid": 0.78,
+"bid": 0.79,
 "ask": 0.81,
 "last": 0.82,
-"volume": 490.83,
+"volume": 5220.98,
 "ticker": "KXNFLRECYDS-26DEC06HOUPIT-HOUTDELL1-10"
 },
 {
 "player": "Tank Dell",
 "stat": "receiving_yards",
 "line": 15,
-"bid": 0.71,
-"ask": 0.73,
-"last": 0.71,
-"volume": 343.37,
+"bid": 0.7,
+"ask": 0.71,
+"last": 0.72,
+"volume": 621.69,
 "ticker": "KXNFLRECYDS-26DEC06HOUPIT-HOUTDELL1-15"
 },
 {
@@ -10443,47 +5139,47 @@
 "bid": 0.64,
 "ask": 0.65,
 "last": 0.65,
-"volume": 16.47,
+"volume": 2826.49,
 "ticker": "KXNFLRECYDS-26DEC06HOUPIT-HOUTDELL1-20"
 },
 {
 "player": "Tank Dell",
 "stat": "receiving_yards",
 "line": 25,
-"bid": 0.56,
-"ask": 0.57,
-"last": 0.57,
-"volume": 145.67,
+"bid": 0.55,
+"ask": 0.56,
+"last": 0.56,
+"volume": 208.3,
 "ticker": "KXNFLRECYDS-26DEC06HOUPIT-HOUTDELL1-25"
 },
 {
 "player": "Tank Dell",
 "stat": "receiving_yards",
 "line": 30,
-"bid": 0.46,
+"bid": 0.45,
 "ask": 0.47,
-"last": 0.47,
-"volume": 21832.92,
+"last": 0.45,
+"volume": 50514.6,
 "ticker": "KXNFLRECYDS-26DEC06HOUPIT-HOUTDELL1-30"
 },
 {
 "player": "Tank Dell",
 "stat": "receiving_yards",
 "line": 40,
-"bid": 0.35,
-"ask": 0.36,
-"last": 0.36,
-"volume": 1468.96,
+"bid": 0.36,
+"ask": 0.37,
+"last": 0.37,
+"volume": 4302.72,
 "ticker": "KXNFLRECYDS-26DEC06HOUPIT-HOUTDELL1-40"
 },
 {
 "player": "Tank Dell",
 "stat": "receiving_yards",
 "line": 50,
-"bid": 0.23,
-"ask": 0.26,
-"last": 0.26,
-"volume": 1053.68,
+"bid": 0.26,
+"ask": 0.27,
+"last": 0.27,
+"volume": 4158.18,
 "ticker": "KXNFLRECYDS-26DEC06HOUPIT-HOUTDELL1-50"
 },
 {
@@ -10491,59 +5187,59 @@
 "stat": "receiving_yards",
 "line": 60,
 "bid": 0.15,
-"ask": 0.18,
-"last": 0.18,
-"volume": 574.48,
+"ask": 0.19,
+"last": 0.19,
+"volume": 2250.18,
 "ticker": "KXNFLRECYDS-26DEC06HOUPIT-HOUTDELL1-60"
 },
 {
 "player": "Tank Dell",
 "stat": "receiving_yards",
 "line": 70,
-"bid": 0.1,
+"bid": 0.11,
 "ask": 0.12,
-"last": 0.19,
-"volume": 25.06,
+"last": 0.12,
+"volume": 773.22,
 "ticker": "KXNFLRECYDS-26DEC06HOUPIT-HOUTDELL1-70"
 },
 {
 "player": "Tank Dell",
 "stat": "receiving_yards",
 "line": 80,
-"bid": 0.07,
-"ask": 0.08,
-"last": 0.08,
-"volume": 403.18,
+"bid": 0.06,
+"ask": 0.09,
+"last": 0.09,
+"volume": 1362.24,
 "ticker": "KXNFLRECYDS-26DEC06HOUPIT-HOUTDELL1-80"
 },
 {
 "player": "Tank Dell",
 "stat": "receiving_yards",
 "line": 90,
-"bid": 0.03,
-"ask": 0.05,
-"last": 0.05,
-"volume": 36.0,
+"bid": 0.05,
+"ask": 0.06,
+"last": 0.06,
+"volume": 2791.62,
 "ticker": "KXNFLRECYDS-26DEC06HOUPIT-HOUTDELL1-90"
 },
 {
 "player": "Tank Dell",
 "stat": "receptions",
 "line": 2,
-"bid": 0.71,
-"ask": 0.72,
-"last": 0.71,
-"volume": 809.93,
+"bid": 0.69,
+"ask": 0.7,
+"last": 0.69,
+"volume": 1752.52,
 "ticker": "KXNFLREC-26DEC06HOUPIT-HOUTDELL1-2"
 },
 {
 "player": "Tank Dell",
 "stat": "receptions",
 "line": 3,
-"bid": 0.47,
-"ask": 0.48,
-"last": 0.48,
-"volume": 3061.44,
+"bid": 0.44,
+"ask": 0.45,
+"last": 0.45,
+"volume": 11063.18,
 "ticker": "KXNFLREC-26DEC06HOUPIT-HOUTDELL1-3"
 },
 {
@@ -10551,9 +5247,9 @@
 "stat": "receptions",
 "line": 4,
 "bid": 0.26,
-"ask": 0.28,
+"ask": 0.27,
 "last": 0.28,
-"volume": 2749.09,
+"volume": 3891.23,
 "ticker": "KXNFLREC-26DEC06HOUPIT-HOUTDELL1-4"
 },
 {
@@ -10561,17 +5257,17 @@
 "stat": "receptions",
 "line": 5,
 "bid": 0.13,
-"ask": 0.15,
+"ask": 0.14,
 "last": 0.15,
-"volume": 864.96,
+"volume": 1864.96,
 "ticker": "KXNFLREC-26DEC06HOUPIT-HOUTDELL1-5"
 },
 {
 "player": "Tank Dell",
 "stat": "receptions",
 "line": 6,
-"bid": 0.05,
-"ask": 0.07,
+"bid": 0.06,
+"ask": 0.08,
 "last": 0.07,
 "volume": 819.15,
 "ticker": "KXNFLREC-26DEC06HOUPIT-HOUTDELL1-6"
@@ -10580,8 +5276,8 @@
 "player": "Tank Dell",
 "stat": "receptions",
 "line": 7,
-"bid": 0.0,
-"ask": 0.04,
+"bid": 0.02,
+"ask": 0.03,
 "last": 0.0,
 "volume": 0.0,
 "ticker": "KXNFLREC-26DEC06HOUPIT-HOUTDELL1-7"
@@ -10590,8 +5286,8 @@
 "player": "Woody Marks",
 "stat": "carries",
 "line": 5,
-"bid": 0.81,
-"ask": 0.84,
+"bid": 0.82,
+"ask": 0.83,
 "last": 0.79,
 "volume": 3.0,
 "ticker": "KXNFLRSHATT-26DEC06HOUPIT-HOUWMARKS4-5"
@@ -10600,20 +5296,20 @@
 "player": "Woody Marks",
 "stat": "carries",
 "line": 8,
-"bid": 0.52,
-"ask": 0.53,
-"last": 0.53,
-"volume": 854.72,
+"bid": 0.51,
+"ask": 0.52,
+"last": 0.52,
+"volume": 6458.96,
 "ticker": "KXNFLRSHATT-26DEC06HOUPIT-HOUWMARKS4-8"
 },
 {
 "player": "Woody Marks",
 "stat": "carries",
 "line": 11,
-"bid": 0.22,
-"ask": 0.23,
-"last": 0.23,
-"volume": 453.1,
+"bid": 0.24,
+"ask": 0.26,
+"last": 0.26,
+"volume": 1007.87,
 "ticker": "KXNFLRSHATT-26DEC06HOUPIT-HOUWMARKS4-11"
 },
 {
@@ -10623,7 +5319,7 @@
 "bid": 0.52,
 "ask": 0.53,
 "last": 0.53,
-"volume": 695.96,
+"volume": 4249.49,
 "ticker": "KXNFLRECYDS-26DEC06HOUPIT-HOUWMARKS4-10"
 },
 {
@@ -10633,7 +5329,7 @@
 "bid": 0.38,
 "ask": 0.39,
 "last": 0.39,
-"volume": 2060.57,
+"volume": 2694.84,
 "ticker": "KXNFLRECYDS-26DEC06HOUPIT-HOUWMARKS4-15"
 },
 {
@@ -10643,7 +5339,7 @@
 "bid": 0.28,
 "ask": 0.29,
 "last": 0.29,
-"volume": 186.44,
+"volume": 405.38,
 "ticker": "KXNFLRECYDS-26DEC06HOUPIT-HOUWMARKS4-20"
 },
 {
@@ -10652,8 +5348,8 @@
 "line": 25,
 "bid": 0.2,
 "ask": 0.21,
-"last": 0.2,
-"volume": 137.89,
+"last": 0.21,
+"volume": 383.18,
 "ticker": "KXNFLRECYDS-26DEC06HOUPIT-HOUWMARKS4-25"
 },
 {
@@ -10663,34 +5359,34 @@
 "bid": 0.14,
 "ask": 0.15,
 "last": 0.15,
-"volume": 124.21,
+"volume": 302.64,
 "ticker": "KXNFLRECYDS-26DEC06HOUPIT-HOUWMARKS4-30"
 },
 {
 "player": "Woody Marks",
 "stat": "receiving_yards",
 "line": 40,
-"bid": 0.06,
+"bid": 0.05,
 "ask": 0.07,
-"last": 0.1,
-"volume": 9.4,
+"last": 0.08,
+"volume": 76.11,
 "ticker": "KXNFLRECYDS-26DEC06HOUPIT-HOUWMARKS4-40"
 },
 {
 "player": "Woody Marks",
 "stat": "receiving_yards",
 "line": 50,
-"bid": 0.02,
-"ask": 0.03,
+"bid": 0.0,
+"ask": 0.04,
 "last": 0.03,
-"volume": 5.0,
+"volume": 446.98,
 "ticker": "KXNFLRECYDS-26DEC06HOUPIT-HOUWMARKS4-50"
 },
 {
 "player": "Woody Marks",
 "stat": "receiving_yards",
 "line": 60,
-"bid": 0.01,
+"bid": 0.0,
 "ask": 0.03,
 "last": 0.0,
 "volume": 0.0,
@@ -10700,10 +5396,10 @@
 "player": "Woody Marks",
 "stat": "receptions",
 "line": 2,
-"bid": 0.59,
-"ask": 0.6,
-"last": 0.6,
-"volume": 1833.22,
+"bid": 0.57,
+"ask": 0.58,
+"last": 0.58,
+"volume": 3283.75,
 "ticker": "KXNFLREC-26DEC06HOUPIT-HOUWMARKS4-2"
 },
 {
@@ -10713,27 +5409,27 @@
 "bid": 0.34,
 "ask": 0.35,
 "last": 0.35,
-"volume": 1233.78,
+"volume": 1779.6,
 "ticker": "KXNFLREC-26DEC06HOUPIT-HOUWMARKS4-3"
 },
 {
 "player": "Woody Marks",
 "stat": "receptions",
 "line": 4,
-"bid": 0.16,
-"ask": 0.18,
-"last": 0.18,
-"volume": 538.69,
+"bid": 0.18,
+"ask": 0.19,
+"last": 0.19,
+"volume": 1513.02,
 "ticker": "KXNFLREC-26DEC06HOUPIT-HOUWMARKS4-4"
 },
 {
 "player": "Woody Marks",
 "stat": "receptions",
 "line": 5,
-"bid": 0.06,
+"bid": 0.07,
 "ask": 0.09,
-"last": 0.1,
-"volume": 530.88,
+"last": 0.08,
+"volume": 1234.45,
 "ticker": "KXNFLREC-26DEC06HOUPIT-HOUWMARKS4-5"
 },
 {
@@ -10750,10 +5446,10 @@
 "player": "Woody Marks",
 "stat": "rushing_yards",
 "line": 10,
-"bid": 0.83,
+"bid": 0.82,
 "ask": 0.84,
 "last": 0.84,
-"volume": 500.19,
+"volume": 573.26,
 "ticker": "KXNFLRSHYDS-26DEC06HOUPIT-HOUWMARKS4-10"
 },
 {
@@ -10761,9 +5457,9 @@
 "stat": "rushing_yards",
 "line": 15,
 "bid": 0.71,
-"ask": 0.73,
-"last": 0.0,
-"volume": 0.0,
+"ask": 0.74,
+"last": 0.74,
+"volume": 122.49,
 "ticker": "KXNFLRSHYDS-26DEC06HOUPIT-HOUWMARKS4-15"
 },
 {
@@ -10771,19 +5467,19 @@
 "stat": "rushing_yards",
 "line": 20,
 "bid": 0.6,
-"ask": 0.63,
-"last": 0.61,
-"volume": 29.85,
+"ask": 0.62,
+"last": 0.62,
+"volume": 222.37,
 "ticker": "KXNFLRSHYDS-26DEC06HOUPIT-HOUWMARKS4-20"
 },
 {
 "player": "Woody Marks",
 "stat": "rushing_yards",
 "line": 25,
-"bid": 0.49,
-"ask": 0.52,
-"last": 0.52,
-"volume": 970.31,
+"bid": 0.5,
+"ask": 0.51,
+"last": 0.51,
+"volume": 2089.76,
 "ticker": "KXNFLRSHYDS-26DEC06HOUPIT-HOUWMARKS4-25"
 },
 {
@@ -10793,7 +5489,7 @@
 "bid": 0.4,
 "ask": 0.41,
 "last": 0.41,
-"volume": 265.62,
+"volume": 678.45,
 "ticker": "KXNFLRSHYDS-26DEC06HOUPIT-HOUWMARKS4-30"
 },
 {
@@ -10801,9 +5497,9 @@
 "stat": "rushing_yards",
 "line": 40,
 "bid": 0.25,
-"ask": 0.26,
-"last": 0.26,
-"volume": 295.62,
+"ask": 0.27,
+"last": 0.27,
+"volume": 513.13,
 "ticker": "KXNFLRSHYDS-26DEC06HOUPIT-HOUWMARKS4-40"
 },
 {
@@ -10813,17 +5509,17 @@
 "bid": 0.15,
 "ask": 0.16,
 "last": 0.16,
-"volume": 165.87,
+"volume": 500.69,
 "ticker": "KXNFLRSHYDS-26DEC06HOUPIT-HOUWMARKS4-50"
 },
 {
 "player": "Woody Marks",
 "stat": "rushing_yards",
 "line": 60,
-"bid": 0.08,
+"bid": 0.09,
 "ask": 0.1,
-"last": 0.0,
-"volume": 0.0,
+"last": 0.1,
+"volume": 47.03,
 "ticker": "KXNFLRSHYDS-26DEC06HOUPIT-HOUWMARKS4-60"
 },
 {
@@ -10833,7 +5529,7 @@
 "bid": 0.74,
 "ask": 0.75,
 "last": 0.75,
-"volume": 25.61,
+"volume": 368.3,
 "ticker": "KXNFLRECYDS-26DEC06HOUPIT-HOUXHUTCHINSON19-10"
 },
 {
@@ -10843,7 +5539,7 @@
 "bid": 0.65,
 "ask": 0.66,
 "last": 0.66,
-"volume": 60.75,
+"volume": 88.21,
 "ticker": "KXNFLRECYDS-26DEC06HOUPIT-HOUXHUTCHINSON19-15"
 },
 {
@@ -10853,27 +5549,27 @@
 "bid": 0.56,
 "ask": 0.57,
 "last": 0.57,
-"volume": 458.94,
+"volume": 484.47,
 "ticker": "KXNFLRECYDS-26DEC06HOUPIT-HOUXHUTCHINSON19-20"
 },
 {
 "player": "Xavier Hutchinson",
 "stat": "receiving_yards",
 "line": 25,
-"bid": 0.46,
-"ask": 0.47,
-"last": 0.47,
-"volume": 5282.27,
+"bid": 0.48,
+"ask": 0.49,
+"last": 0.48,
+"volume": 31689.72,
 "ticker": "KXNFLRECYDS-26DEC06HOUPIT-HOUXHUTCHINSON19-25"
 },
 {
 "player": "Xavier Hutchinson",
 "stat": "receiving_yards",
 "line": 30,
-"bid": 0.38,
-"ask": 0.39,
-"last": 0.39,
-"volume": 619.36,
+"bid": 0.39,
+"ask": 0.4,
+"last": 0.4,
+"volume": 1680.83,
 "ticker": "KXNFLRECYDS-26DEC06HOUPIT-HOUXHUTCHINSON19-30"
 },
 {
@@ -10882,8 +5578,8 @@
 "line": 40,
 "bid": 0.25,
 "ask": 0.26,
-"last": 0.25,
-"volume": 1460.24,
+"last": 0.26,
+"volume": 2532.02,
 "ticker": "KXNFLRECYDS-26DEC06HOUPIT-HOUXHUTCHINSON19-40"
 },
 {
@@ -10892,8 +5588,8 @@
 "line": 50,
 "bid": 0.15,
 "ask": 0.16,
-"last": 0.17,
-"volume": 385.05,
+"last": 0.16,
+"volume": 478.01,
 "ticker": "KXNFLRECYDS-26DEC06HOUPIT-HOUXHUTCHINSON19-50"
 },
 {
@@ -10902,8 +5598,8 @@
 "line": 60,
 "bid": 0.1,
 "ask": 0.11,
-"last": 0.12,
-"volume": 63.0,
+"last": 0.11,
+"volume": 420.02,
 "ticker": "KXNFLRECYDS-26DEC06HOUPIT-HOUXHUTCHINSON19-60"
 },
 {
@@ -10912,8 +5608,8 @@
 "line": 70,
 "bid": 0.05,
 "ask": 0.07,
-"last": 0.07,
-"volume": 37.0,
+"last": 0.08,
+"volume": 596.1,
 "ticker": "KXNFLRECYDS-26DEC06HOUPIT-HOUXHUTCHINSON19-70"
 },
 {
@@ -10922,8 +5618,8 @@
 "line": 80,
 "bid": 0.03,
 "ask": 0.05,
-"last": 0.06,
-"volume": 195.37,
+"last": 0.05,
+"volume": 570.42,
 "ticker": "KXNFLRECYDS-26DEC06HOUPIT-HOUXHUTCHINSON19-80"
 },
 {
@@ -10932,8 +5628,8 @@
 "line": 2,
 "bid": 0.7,
 "ask": 0.71,
-"last": 0.73,
-"volume": 100.07,
+"last": 0.71,
+"volume": 113.94,
 "ticker": "KXNFLREC-26DEC06HOUPIT-HOUXHUTCHINSON19-2"
 },
 {
@@ -10942,36 +5638,36 @@
 "line": 3,
 "bid": 0.48,
 "ask": 0.49,
-"last": 0.48,
-"volume": 14041.11,
+"last": 0.49,
+"volume": 15445.83,
 "ticker": "KXNFLREC-26DEC06HOUPIT-HOUXHUTCHINSON19-3"
 },
 {
 "player": "Xavier Hutchinson",
 "stat": "receptions",
 "line": 4,
-"bid": 0.26,
-"ask": 0.27,
-"last": 0.27,
-"volume": 997.29,
+"bid": 0.27,
+"ask": 0.28,
+"last": 0.28,
+"volume": 2202.11,
 "ticker": "KXNFLREC-26DEC06HOUPIT-HOUXHUTCHINSON19-4"
 },
 {
 "player": "Xavier Hutchinson",
 "stat": "receptions",
 "line": 5,
-"bid": 0.13,
-"ask": 0.14,
-"last": 0.14,
-"volume": 21.81,
+"bid": 0.14,
+"ask": 0.15,
+"last": 0.15,
+"volume": 1149.59,
 "ticker": "KXNFLREC-26DEC06HOUPIT-HOUXHUTCHINSON19-5"
 },
 {
 "player": "Xavier Hutchinson",
 "stat": "receptions",
 "line": 6,
-"bid": 0.05,
-"ask": 0.06,
+"bid": 0.06,
+"ask": 0.07,
 "last": 0.0,
 "volume": 0.0,
 "ticker": "KXNFLREC-26DEC06HOUPIT-HOUXHUTCHINSON19-6"
@@ -10985,68 +5681,6 @@
 "last": 0.07,
 "volume": 205.59,
 "ticker": "KXNFLREC-26DEC06HOUPIT-HOUXHUTCHINSON19-7"
-}
-],
-"2026_13_PHI_ARI": [
-{
-"player": "DeVonta Smith",
-"stat": "receiving_yards",
-"line": 120,
-"bid": 0.0,
-"ask": 0.01,
-"last": 0.01,
-"volume": 1477.91,
-"ticker": "KXNFLRECYDS-26DEC06PHIARI-PHIDSMITH6-120"
-},
-{
-"player": "DeVonta Smith",
-"stat": "receiving_yards",
-"line": 130,
-"bid": 0.0,
-"ask": 0.01,
-"last": 0.01,
-"volume": 391.63,
-"ticker": "KXNFLRECYDS-26DEC06PHIARI-PHIDSMITH6-130"
-},
-{
-"player": "DeVonta Smith",
-"stat": "receiving_yards",
-"line": 140,
-"bid": 0.0,
-"ask": 0.01,
-"last": 0.01,
-"volume": 953.68,
-"ticker": "KXNFLRECYDS-26DEC06PHIARI-PHIDSMITH6-140"
-},
-{
-"player": "DeVonta Smith",
-"stat": "receiving_yards",
-"line": 150,
-"bid": 0.0,
-"ask": 0.01,
-"last": 0.01,
-"volume": 1857.05,
-"ticker": "KXNFLRECYDS-26DEC06PHIARI-PHIDSMITH6-150"
-},
-{
-"player": "DeVonta Smith",
-"stat": "receiving_yards",
-"line": 160,
-"bid": 0.0,
-"ask": 0.01,
-"last": 0.01,
-"volume": 1058.95,
-"ticker": "KXNFLRECYDS-26DEC06PHIARI-PHIDSMITH6-160"
-},
-{
-"player": "DeVonta Smith",
-"stat": "receiving_yards",
-"line": 165,
-"bid": 0.0,
-"ask": 0.01,
-"last": 0.01,
-"volume": 0.01,
-"ticker": "KXNFLRECYDS-26DEC06PHIARI-PHIDSMITH6-165"
 }
 ]
 }
