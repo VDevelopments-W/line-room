@@ -1,4 +1,33 @@
 {
+"2026_14_KC_CIN|Emmett Johnson|rushing_yards|20|over": {
+"best": {
+"edge": 0.0528,
+"fair": 0.275,
+"odds": 350,
+"t": "2026-12-09T18:26:14Z"
+},
+"first": {
+"edge": 0.0528,
+"fair": 0.275,
+"odds": 350,
+"t": "2026-12-09T18:26:14Z"
+},
+"gid": "2026_14_KC_CIN",
+"hrs_before": 95.6,
+"last": {
+"edge": 0.0528,
+"fair": 0.275,
+"odds": 350,
+"t": "2026-12-09T18:26:14Z"
+},
+"line": 20,
+"open": true,
+"player": "Emmett Johnson",
+"side": "over",
+"source": "live",
+"start": "2026-12-13T18:00:00Z",
+"stat": "rushing_yards"
+},
 "2026_14_KC_CIN|Kenneth Walker III|receiving_yards|20|under": {
 "best": {
 "edge": 0.0573,
@@ -21,7 +50,7 @@
 "t": "2026-12-09T10:42:25Z"
 },
 "line": 20,
-"open": true,
+"open": false,
 "player": "Kenneth Walker III",
 "side": "under",
 "source": "live",
@@ -44,10 +73,10 @@
 "gid": "2026_14_KC_CIN",
 "hrs_before": 111.7,
 "last": {
-"edge": 0.0368,
-"fair": 0.44,
-"odds": 148,
-"t": "2026-12-09T10:42:25Z"
+"edge": 0.0218,
+"fair": 0.43,
+"odds": 145,
+"t": "2026-12-09T18:26:14Z"
 },
 "line": 275,
 "open": true,
@@ -73,13 +102,13 @@
 "gid": "2026_14_KC_CIN",
 "hrs_before": 111.7,
 "last": {
-"edge": 0.041,
-"fair": 0.315,
+"edge": 0.016,
+"fair": 0.29,
 "odds": 265,
-"t": "2026-12-09T02:19:11Z"
+"t": "2026-12-09T18:26:14Z"
 },
 "line": 300,
-"open": false,
+"open": true,
 "player": "Patrick Mahomes",
 "side": "over",
 "source": "live",
