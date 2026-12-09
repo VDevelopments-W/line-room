@@ -1,4 +1,33 @@
 {
+"2026_14_KC_CIN|Kenneth Walker III|receiving_yards|20|under": {
+"best": {
+"edge": 0.0573,
+"fair": 0.59,
+"odds": -114,
+"t": "2026-12-09T10:42:25Z"
+},
+"first": {
+"edge": 0.0573,
+"fair": 0.59,
+"odds": -114,
+"t": "2026-12-09T10:42:25Z"
+},
+"gid": "2026_14_KC_CIN",
+"hrs_before": 103.3,
+"last": {
+"edge": 0.0573,
+"fair": 0.59,
+"odds": -114,
+"t": "2026-12-09T10:42:25Z"
+},
+"line": 20,
+"open": true,
+"player": "Kenneth Walker III",
+"side": "under",
+"source": "live",
+"start": "2026-12-13T18:00:00Z",
+"stat": "receiving_yards"
+},
 "2026_14_KC_CIN|Patrick Mahomes|passing_yards|275|over": {
 "best": {
 "edge": 0.0468,
@@ -15,10 +44,10 @@
 "gid": "2026_14_KC_CIN",
 "hrs_before": 111.7,
 "last": {
-"edge": 0.0468,
-"fair": 0.45,
+"edge": 0.0368,
+"fair": 0.44,
 "odds": 148,
-"t": "2026-12-09T02:19:11Z"
+"t": "2026-12-09T10:42:25Z"
 },
 "line": 275,
 "open": true,
@@ -50,7 +79,7 @@
 "t": "2026-12-09T02:19:11Z"
 },
 "line": 300,
-"open": true,
+"open": false,
 "player": "Patrick Mahomes",
 "side": "over",
 "source": "live",
