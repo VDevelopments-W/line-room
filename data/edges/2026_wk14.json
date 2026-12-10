@@ -1,10 +1,10 @@
 {
 "2026_14_KC_CIN|Emmett Johnson|rushing_yards|20|over": {
 "best": {
-"edge": 0.0528,
-"fair": 0.275,
+"edge": 0.0578,
+"fair": 0.28,
 "odds": 350,
-"t": "2026-12-09T18:26:14Z"
+"t": "2026-12-10T00:26:05Z"
 },
 "first": {
 "edge": 0.0528,
@@ -15,10 +15,10 @@
 "gid": "2026_14_KC_CIN",
 "hrs_before": 95.6,
 "last": {
-"edge": 0.0528,
-"fair": 0.275,
+"edge": 0.0578,
+"fair": 0.28,
 "odds": 350,
-"t": "2026-12-09T18:26:14Z"
+"t": "2026-12-10T00:26:05Z"
 },
 "line": 20,
 "open": true,
@@ -73,10 +73,10 @@
 "gid": "2026_14_KC_CIN",
 "hrs_before": 111.7,
 "last": {
-"edge": 0.0218,
-"fair": 0.43,
+"edge": 0.0118,
+"fair": 0.42,
 "odds": 145,
-"t": "2026-12-09T18:26:14Z"
+"t": "2026-12-10T00:26:05Z"
 },
 "line": 275,
 "open": true,
@@ -102,10 +102,10 @@
 "gid": "2026_14_KC_CIN",
 "hrs_before": 111.7,
 "last": {
-"edge": 0.016,
-"fair": 0.29,
+"edge": 0.006,
+"fair": 0.28,
 "odds": 265,
-"t": "2026-12-09T18:26:14Z"
+"t": "2026-12-10T00:26:05Z"
 },
 "line": 300,
 "open": true,
@@ -114,5 +114,63 @@
 "source": "live",
 "start": "2026-12-13T18:00:00Z",
 "stat": "passing_yards"
+},
+"2026_14_KC_CIN|Patrick Mahomes|rushing_yards|10|over": {
+"best": {
+"edge": 0.0323,
+"fair": 0.565,
+"odds": -114,
+"t": "2026-12-10T00:26:05Z"
+},
+"first": {
+"edge": 0.0323,
+"fair": 0.565,
+"odds": -114,
+"t": "2026-12-10T00:26:05Z"
+},
+"gid": "2026_14_KC_CIN",
+"hrs_before": 89.6,
+"last": {
+"edge": 0.0323,
+"fair": 0.565,
+"odds": -114,
+"t": "2026-12-10T00:26:05Z"
+},
+"line": 10,
+"open": true,
+"player": "Patrick Mahomes",
+"side": "over",
+"source": "live",
+"start": "2026-12-13T18:00:00Z",
+"stat": "rushing_yards"
+},
+"2026_14_NO_CAR|Bryce Young|passing_tds|2|under": {
+"best": {
+"edge": 0.0333,
+"fair": 0.45,
+"odds": 140,
+"t": "2026-12-10T00:26:05Z"
+},
+"first": {
+"edge": 0.0333,
+"fair": 0.45,
+"odds": 140,
+"t": "2026-12-10T00:26:05Z"
+},
+"gid": "2026_14_NO_CAR",
+"hrs_before": 89.6,
+"last": {
+"edge": 0.0333,
+"fair": 0.45,
+"odds": 140,
+"t": "2026-12-10T00:26:05Z"
+},
+"line": 2,
+"open": true,
+"player": "Bryce Young",
+"side": "under",
+"source": "live",
+"start": "2026-12-13T18:00:00Z",
+"stat": "passing_tds"
 }
 }
