@@ -1,4 +1,33 @@
 {
+"2026_14_HOU_WAS|Nico Collins|receptions|6|under": {
+"best": {
+"edge": 0.03,
+"fair": 0.63,
+"odds": -150,
+"t": "2026-12-10T18:25:55Z"
+},
+"first": {
+"edge": 0.03,
+"fair": 0.63,
+"odds": -150,
+"t": "2026-12-10T18:25:55Z"
+},
+"gid": "2026_14_HOU_WAS",
+"hrs_before": 71.6,
+"last": {
+"edge": 0.03,
+"fair": 0.63,
+"odds": -150,
+"t": "2026-12-10T18:25:55Z"
+},
+"line": 6,
+"open": true,
+"player": "Nico Collins",
+"side": "under",
+"source": "live",
+"start": "2026-12-13T18:00:00Z",
+"stat": "receptions"
+},
 "2026_14_KC_CIN|Emmett Johnson|rushing_yards|20|over": {
 "best": {
 "edge": 0.0778,
@@ -15,13 +44,13 @@
 "gid": "2026_14_KC_CIN",
 "hrs_before": 95.6,
 "last": {
-"edge": 0.0778,
-"fair": 0.3,
-"odds": 350,
-"t": "2026-12-10T02:44:15Z"
+"edge": 0.0318,
+"fair": 0.285,
+"odds": 295,
+"t": "2026-12-10T18:25:55Z"
 },
 "line": 20,
-"open": false,
+"open": true,
 "player": "Emmett Johnson",
 "side": "over",
 "source": "live",
@@ -73,10 +102,10 @@
 "gid": "2026_14_KC_CIN",
 "hrs_before": 111.7,
 "last": {
-"edge": 0.0068,
-"fair": 0.415,
+"edge": 0.0018,
+"fair": 0.41,
 "odds": 145,
-"t": "2026-12-10T11:54:19Z"
+"t": "2026-12-10T18:25:55Z"
 },
 "line": 275,
 "open": true,
@@ -102,13 +131,13 @@
 "gid": "2026_14_KC_CIN",
 "hrs_before": 111.7,
 "last": {
-"edge": 0.011,
-"fair": 0.285,
+"edge": -0.004,
+"fair": 0.27,
 "odds": 265,
-"t": "2026-12-10T11:54:19Z"
+"t": "2026-12-10T18:25:55Z"
 },
 "line": 300,
-"open": true,
+"open": false,
 "player": "Patrick Mahomes",
 "side": "over",
 "source": "live",
@@ -131,10 +160,10 @@
 "gid": "2026_14_KC_CIN",
 "hrs_before": 89.6,
 "last": {
-"edge": 0.0014,
-"fair": 0.555,
-"odds": -124,
-"t": "2026-12-10T11:54:19Z"
+"edge": 0.0094,
+"fair": 0.565,
+"odds": -125,
+"t": "2026-12-10T18:25:55Z"
 },
 "line": 10,
 "open": true,
@@ -166,7 +195,7 @@
 "t": "2026-12-10T11:54:19Z"
 },
 "line": 3,
-"open": true,
+"open": false,
 "player": "Romeo Doubs",
 "side": "under",
 "source": "live",
@@ -189,13 +218,13 @@
 "gid": "2026_14_NO_CAR",
 "hrs_before": 89.6,
 "last": {
-"edge": 0.0358,
-"fair": 0.465,
-"odds": 133,
-"t": "2026-12-10T02:44:15Z"
+"edge": 0.0102,
+"fair": 0.445,
+"odds": 130,
+"t": "2026-12-10T18:25:55Z"
 },
 "line": 2,
-"open": false,
+"open": true,
 "player": "Bryce Young",
 "side": "under",
 "source": "live",
