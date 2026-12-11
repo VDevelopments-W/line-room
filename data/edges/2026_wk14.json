@@ -1,10 +1,68 @@
 {
+"2026_14_DEN_NYJ|Geno Smith|passing_tds|1|over": {
+"best": {
+"edge": 0.0307,
+"fair": 0.745,
+"odds": -250,
+"t": "2026-12-11T00:25:58Z"
+},
+"first": {
+"edge": 0.0307,
+"fair": 0.745,
+"odds": -250,
+"t": "2026-12-11T00:25:58Z"
+},
+"gid": "2026_14_DEN_NYJ",
+"hrs_before": 65.6,
+"last": {
+"edge": 0.0307,
+"fair": 0.745,
+"odds": -250,
+"t": "2026-12-11T00:25:58Z"
+},
+"line": 1,
+"open": true,
+"player": "Geno Smith",
+"side": "over",
+"source": "live",
+"start": "2026-12-13T18:00:00Z",
+"stat": "passing_tds"
+},
+"2026_14_HOU_WAS|Dalton Schultz|receptions|3|under": {
+"best": {
+"edge": 0.0325,
+"fair": 0.58,
+"odds": -121,
+"t": "2026-12-11T00:25:58Z"
+},
+"first": {
+"edge": 0.0325,
+"fair": 0.58,
+"odds": -121,
+"t": "2026-12-11T00:25:58Z"
+},
+"gid": "2026_14_HOU_WAS",
+"hrs_before": 65.6,
+"last": {
+"edge": 0.0325,
+"fair": 0.58,
+"odds": -121,
+"t": "2026-12-11T00:25:58Z"
+},
+"line": 3,
+"open": true,
+"player": "Dalton Schultz",
+"side": "under",
+"source": "live",
+"start": "2026-12-13T18:00:00Z",
+"stat": "receptions"
+},
 "2026_14_HOU_WAS|Nico Collins|receptions|6|under": {
 "best": {
-"edge": 0.03,
-"fair": 0.63,
-"odds": -150,
-"t": "2026-12-10T18:25:55Z"
+"edge": 0.0384,
+"fair": 0.62,
+"odds": -139,
+"t": "2026-12-11T00:25:58Z"
 },
 "first": {
 "edge": 0.03,
@@ -15,10 +73,10 @@
 "gid": "2026_14_HOU_WAS",
 "hrs_before": 71.6,
 "last": {
-"edge": 0.03,
-"fair": 0.63,
-"odds": -150,
-"t": "2026-12-10T18:25:55Z"
+"edge": 0.0384,
+"fair": 0.62,
+"odds": -139,
+"t": "2026-12-11T00:25:58Z"
 },
 "line": 6,
 "open": true,
@@ -27,6 +85,35 @@
 "source": "live",
 "start": "2026-12-13T18:00:00Z",
 "stat": "receptions"
+},
+"2026_14_IND_PHI|Saquon Barkley|carries|15|under": {
+"best": {
+"edge": 0.0308,
+"fair": 0.57,
+"odds": -117,
+"t": "2026-12-11T00:25:58Z"
+},
+"first": {
+"edge": 0.0308,
+"fair": 0.57,
+"odds": -117,
+"t": "2026-12-11T00:25:58Z"
+},
+"gid": "2026_14_IND_PHI",
+"hrs_before": 65.6,
+"last": {
+"edge": 0.0308,
+"fair": 0.57,
+"odds": -117,
+"t": "2026-12-11T00:25:58Z"
+},
+"line": 15,
+"open": true,
+"player": "Saquon Barkley",
+"side": "under",
+"source": "live",
+"start": "2026-12-13T18:00:00Z",
+"stat": "carries"
 },
 "2026_14_KC_CIN|Emmett Johnson|rushing_yards|20|over": {
 "best": {
@@ -44,10 +131,10 @@
 "gid": "2026_14_KC_CIN",
 "hrs_before": 95.6,
 "last": {
-"edge": 0.0318,
-"fair": 0.285,
+"edge": 0.0368,
+"fair": 0.29,
 "odds": 295,
-"t": "2026-12-10T18:25:55Z"
+"t": "2026-12-11T00:25:58Z"
 },
 "line": 20,
 "open": true,
@@ -102,10 +189,10 @@
 "gid": "2026_14_KC_CIN",
 "hrs_before": 111.7,
 "last": {
-"edge": 0.0018,
-"fair": 0.41,
+"edge": 0.0168,
+"fair": 0.425,
 "odds": 145,
-"t": "2026-12-10T18:25:55Z"
+"t": "2026-12-11T00:25:58Z"
 },
 "line": 275,
 "open": true,
@@ -131,13 +218,13 @@
 "gid": "2026_14_KC_CIN",
 "hrs_before": 111.7,
 "last": {
-"edge": -0.004,
-"fair": 0.27,
+"edge": 0.006,
+"fair": 0.28,
 "odds": 265,
-"t": "2026-12-10T18:25:55Z"
+"t": "2026-12-11T00:25:58Z"
 },
 "line": 300,
-"open": false,
+"open": true,
 "player": "Patrick Mahomes",
 "side": "over",
 "source": "live",
@@ -163,7 +250,7 @@
 "edge": 0.0094,
 "fair": 0.565,
 "odds": -125,
-"t": "2026-12-10T18:25:55Z"
+"t": "2026-12-11T00:25:58Z"
 },
 "line": 10,
 "open": true,
@@ -172,6 +259,35 @@
 "source": "live",
 "start": "2026-12-13T18:00:00Z",
 "stat": "rushing_yards"
+},
+"2026_14_LA_SF|Christian McCaffrey|carries|16|under": {
+"best": {
+"edge": 0.045,
+"fair": 0.54,
+"odds": 102,
+"t": "2026-12-11T00:25:58Z"
+},
+"first": {
+"edge": 0.045,
+"fair": 0.54,
+"odds": 102,
+"t": "2026-12-11T00:25:58Z"
+},
+"gid": "2026_14_LA_SF",
+"hrs_before": 69.0,
+"last": {
+"edge": 0.045,
+"fair": 0.54,
+"odds": 102,
+"t": "2026-12-11T00:25:58Z"
+},
+"line": 16,
+"open": true,
+"player": "Christian McCaffrey",
+"side": "under",
+"source": "live",
+"start": "2026-12-13T21:25:00Z",
+"stat": "carries"
 },
 "2026_14_MIN_NE|Romeo Doubs|receptions|3|under": {
 "best": {
@@ -218,10 +334,10 @@
 "gid": "2026_14_NO_CAR",
 "hrs_before": 89.6,
 "last": {
-"edge": 0.0102,
-"fair": 0.445,
-"odds": 130,
-"t": "2026-12-10T18:25:55Z"
+"edge": 0.0164,
+"fair": 0.455,
+"odds": 128,
+"t": "2026-12-11T00:25:58Z"
 },
 "line": 2,
 "open": true,
@@ -230,5 +346,34 @@
 "source": "live",
 "start": "2026-12-13T18:00:00Z",
 "stat": "passing_tds"
+},
+"2026_14_PIT_JAX|Mason Rudolph|passing_yards|175|over": {
+"best": {
+"edge": 0.0352,
+"fair": 0.545,
+"odds": -104,
+"t": "2026-12-11T00:25:58Z"
+},
+"first": {
+"edge": 0.0352,
+"fair": 0.545,
+"odds": -104,
+"t": "2026-12-11T00:25:58Z"
+},
+"gid": "2026_14_PIT_JAX",
+"hrs_before": 96.8,
+"last": {
+"edge": 0.0352,
+"fair": 0.545,
+"odds": -104,
+"t": "2026-12-11T00:25:58Z"
+},
+"line": 175,
+"open": true,
+"player": "Mason Rudolph",
+"side": "over",
+"source": "live",
+"start": "2026-12-15T01:15:00Z",
+"stat": "passing_yards"
 }
 }
