@@ -15,10 +15,10 @@
 "gid": "2026_14_CHI_MIA",
 "hrs_before": 41.6,
 "last": {
-"edge": -0.0032,
-"fair": 0.25,
-"odds": 295,
-"t": "2026-12-12T18:26:07Z"
+"edge": -0.0023,
+"fair": 0.225,
+"odds": 340,
+"t": "2026-12-12T23:23:50Z"
 },
 "line": 12,
 "open": false,
@@ -44,13 +44,13 @@
 "gid": "2026_14_DEN_NYJ",
 "hrs_before": 34.4,
 "last": {
-"edge": 0.015,
-"fair": 0.415,
-"odds": 150,
-"t": "2026-12-12T18:26:07Z"
+"edge": -0.0182,
+"fair": 0.385,
+"odds": 148,
+"t": "2026-12-12T23:23:50Z"
 },
 "line": 10,
-"open": true,
+"open": false,
 "player": "Braelon Allen",
 "side": "over",
 "source": "live",
@@ -79,7 +79,7 @@
 "t": "2026-12-12T18:26:07Z"
 },
 "line": 1,
-"open": true,
+"open": false,
 "player": "Geno Smith",
 "side": "over",
 "source": "live",
@@ -102,13 +102,13 @@
 "gid": "2026_14_HOU_WAS",
 "hrs_before": 65.6,
 "last": {
-"edge": 0.0024,
+"edge": -0.025,
 "fair": 0.575,
-"odds": -134,
-"t": "2026-12-12T18:26:07Z"
+"odds": -150,
+"t": "2026-12-12T23:23:50Z"
 },
 "line": 3,
-"open": true,
+"open": false,
 "player": "Dalton Schultz",
 "side": "under",
 "source": "live",
@@ -137,7 +137,7 @@
 "t": "2026-12-12T18:26:07Z"
 },
 "line": 6,
-"open": true,
+"open": false,
 "player": "Nico Collins",
 "side": "under",
 "source": "live",
@@ -166,7 +166,7 @@
 "t": "2026-12-12T18:26:07Z"
 },
 "line": 2,
-"open": true,
+"open": false,
 "player": "Eli Stowers",
 "side": "under",
 "source": "live",
@@ -195,12 +195,41 @@
 "t": "2026-12-12T18:26:07Z"
 },
 "line": 15,
-"open": true,
+"open": false,
 "player": "Saquon Barkley",
 "side": "under",
 "source": "live",
 "start": "2026-12-13T18:00:00Z",
 "stat": "carries"
+},
+"2026_14_IND_PHI|Saquon Barkley|receiving_yards|10|over": {
+"best": {
+"edge": 0.0302,
+"fair": 0.375,
+"odds": 190,
+"t": "2026-12-12T23:23:50Z"
+},
+"first": {
+"edge": 0.0302,
+"fair": 0.375,
+"odds": 190,
+"t": "2026-12-12T23:23:50Z"
+},
+"gid": "2026_14_IND_PHI",
+"hrs_before": 18.6,
+"last": {
+"edge": 0.0302,
+"fair": 0.375,
+"odds": 190,
+"t": "2026-12-12T23:23:50Z"
+},
+"line": 10,
+"open": true,
+"player": "Saquon Barkley",
+"side": "over",
+"source": "live",
+"start": "2026-12-13T18:00:00Z",
+"stat": "receiving_yards"
 },
 "2026_14_KC_CIN|Emmett Johnson|rushing_yards|20|over": {
 "best": {
@@ -218,10 +247,10 @@
 "gid": "2026_14_KC_CIN",
 "hrs_before": 95.6,
 "last": {
-"edge": 0.0172,
+"edge": 0.0247,
 "fair": 0.295,
-"odds": 260,
-"t": "2026-12-12T18:26:07Z"
+"odds": 270,
+"t": "2026-12-12T23:23:50Z"
 },
 "line": 20,
 "open": true,
@@ -247,13 +276,13 @@
 "gid": "2026_14_KC_CIN",
 "hrs_before": 51.2,
 "last": {
-"edge": -0.0031,
-"fair": 0.575,
-"odds": -137,
-"t": "2026-12-12T18:26:07Z"
+"edge": 0.0124,
+"fair": 0.585,
+"odds": -134,
+"t": "2026-12-12T23:23:50Z"
 },
 "line": 8,
-"open": false,
+"open": true,
 "player": "Ja'Marr Chase",
 "side": "under",
 "source": "live",
@@ -334,13 +363,13 @@
 "gid": "2026_14_KC_CIN",
 "hrs_before": 111.7,
 "last": {
-"edge": 0.0335,
-"fair": 0.445,
-"odds": 143,
-"t": "2026-12-12T18:26:07Z"
+"edge": -0.0134,
+"fair": 0.435,
+"odds": 123,
+"t": "2026-12-12T23:23:50Z"
 },
 "line": 275,
-"open": true,
+"open": false,
 "player": "Patrick Mahomes",
 "side": "over",
 "source": "live",
@@ -363,13 +392,13 @@
 "gid": "2026_14_KC_CIN",
 "hrs_before": 111.7,
 "last": {
-"edge": 0.0372,
-"fair": 0.315,
-"odds": 260,
-"t": "2026-12-12T18:26:07Z"
+"edge": -0.0075,
+"fair": 0.305,
+"odds": 220,
+"t": "2026-12-12T23:23:50Z"
 },
 "line": 300,
-"open": true,
+"open": false,
 "player": "Patrick Mahomes",
 "side": "over",
 "source": "live",
@@ -392,10 +421,10 @@
 "gid": "2026_14_KC_CIN",
 "hrs_before": 89.6,
 "last": {
-"edge": 0.026,
+"edge": 0.0355,
 "fair": 0.595,
-"odds": -132,
-"t": "2026-12-12T18:26:07Z"
+"odds": -127,
+"t": "2026-12-12T23:23:50Z"
 },
 "line": 10,
 "open": true,
@@ -427,12 +456,41 @@
 "t": "2026-12-12T18:26:07Z"
 },
 "line": 16,
-"open": true,
+"open": false,
 "player": "Christian McCaffrey",
 "side": "under",
 "source": "live",
 "start": "2026-12-13T21:25:00Z",
 "stat": "carries"
+},
+"2026_14_LA_SF|Kaelon Black|rushing_yards|30|over": {
+"best": {
+"edge": 0.0361,
+"fair": 0.28,
+"odds": 310,
+"t": "2026-12-12T23:23:50Z"
+},
+"first": {
+"edge": 0.0361,
+"fair": 0.28,
+"odds": 310,
+"t": "2026-12-12T23:23:50Z"
+},
+"gid": "2026_14_LA_SF",
+"hrs_before": 22.0,
+"last": {
+"edge": 0.0361,
+"fair": 0.28,
+"odds": 310,
+"t": "2026-12-12T23:23:50Z"
+},
+"line": 30,
+"open": true,
+"player": "Kaelon Black",
+"side": "over",
+"source": "live",
+"start": "2026-12-13T21:25:00Z",
+"stat": "rushing_yards"
 },
 "2026_14_MIN_NE|Romeo Doubs|receptions|3|under": {
 "best": {
@@ -479,10 +537,10 @@
 "gid": "2026_14_NO_CAR",
 "hrs_before": 89.6,
 "last": {
-"edge": -0.0134,
-"fair": 0.435,
+"edge": -0.0034,
+"fair": 0.445,
 "odds": 123,
-"t": "2026-12-12T18:26:07Z"
+"t": "2026-12-12T23:23:50Z"
 },
 "line": 2,
 "open": false,
@@ -508,10 +566,10 @@
 "gid": "2026_14_PIT_JAX",
 "hrs_before": 96.8,
 "last": {
-"edge": 0.0167,
+"edge": 0.0235,
 "fair": 0.545,
-"odds": -112,
-"t": "2026-12-12T18:26:07Z"
+"odds": -109,
+"t": "2026-12-12T23:23:50Z"
 },
 "line": 175,
 "open": true,
