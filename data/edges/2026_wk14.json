@@ -15,10 +15,10 @@
 "gid": "2026_14_CHI_MIA",
 "hrs_before": 41.6,
 "last": {
-"edge": -0.025,
-"fair": 0.225,
-"odds": 300,
-"t": "2026-12-12T07:34:20Z"
+"edge": -0.0032,
+"fair": 0.25,
+"odds": 295,
+"t": "2026-12-12T18:26:07Z"
 },
 "line": 12,
 "open": false,
@@ -44,10 +44,10 @@
 "gid": "2026_14_DEN_NYJ",
 "hrs_before": 34.4,
 "last": {
-"edge": 0.0328,
-"fair": 0.425,
-"odds": 155,
-"t": "2026-12-12T07:34:20Z"
+"edge": 0.015,
+"fair": 0.415,
+"odds": 150,
+"t": "2026-12-12T18:26:07Z"
 },
 "line": 10,
 "open": true,
@@ -73,10 +73,10 @@
 "gid": "2026_14_DEN_NYJ",
 "hrs_before": 65.6,
 "last": {
-"edge": 0.0299,
-"fair": 0.74,
-"odds": -245,
-"t": "2026-12-12T07:34:20Z"
+"edge": 0.0207,
+"fair": 0.735,
+"odds": -250,
+"t": "2026-12-12T18:26:07Z"
 },
 "line": 1,
 "open": true,
@@ -102,13 +102,13 @@
 "gid": "2026_14_HOU_WAS",
 "hrs_before": 65.6,
 "last": {
-"edge": -0.0066,
+"edge": 0.0024,
 "fair": 0.575,
-"odds": -139,
-"t": "2026-12-12T07:34:20Z"
+"odds": -134,
+"t": "2026-12-12T18:26:07Z"
 },
 "line": 3,
-"open": false,
+"open": true,
 "player": "Dalton Schultz",
 "side": "under",
 "source": "live",
@@ -131,10 +131,10 @@
 "gid": "2026_14_HOU_WAS",
 "hrs_before": 71.6,
 "last": {
-"edge": 0.0514,
-"fair": 0.605,
-"odds": -124,
-"t": "2026-12-12T07:34:20Z"
+"edge": 0.0041,
+"fair": 0.615,
+"odds": -157,
+"t": "2026-12-12T18:26:07Z"
 },
 "line": 6,
 "open": true,
@@ -163,7 +163,7 @@
 "edge": 0.0266,
 "fair": 0.475,
 "odds": 123,
-"t": "2026-12-12T07:34:20Z"
+"t": "2026-12-12T18:26:07Z"
 },
 "line": 2,
 "open": true,
@@ -189,10 +189,10 @@
 "gid": "2026_14_IND_PHI",
 "hrs_before": 65.6,
 "last": {
-"edge": 0.0158,
-"fair": 0.555,
-"odds": -117,
-"t": "2026-12-12T07:34:20Z"
+"edge": 0.0295,
+"fair": 0.56,
+"odds": -113,
+"t": "2026-12-12T18:26:07Z"
 },
 "line": 15,
 "open": true,
@@ -218,10 +218,10 @@
 "gid": "2026_14_KC_CIN",
 "hrs_before": 95.6,
 "last": {
-"edge": 0.0468,
-"fair": 0.31,
-"odds": 280,
-"t": "2026-12-12T07:34:20Z"
+"edge": 0.0172,
+"fair": 0.295,
+"odds": 260,
+"t": "2026-12-12T18:26:07Z"
 },
 "line": 20,
 "open": true,
@@ -247,13 +247,13 @@
 "gid": "2026_14_KC_CIN",
 "hrs_before": 51.2,
 "last": {
-"edge": 0.0069,
-"fair": 0.585,
+"edge": -0.0031,
+"fair": 0.575,
 "odds": -137,
-"t": "2026-12-12T07:34:20Z"
+"t": "2026-12-12T18:26:07Z"
 },
 "line": 8,
-"open": true,
+"open": false,
 "player": "Ja'Marr Chase",
 "side": "under",
 "source": "live",
@@ -282,7 +282,7 @@
 "t": "2026-12-12T07:34:20Z"
 },
 "line": 20,
-"open": true,
+"open": false,
 "player": "Kenneth Walker III",
 "side": "under",
 "source": "live",
@@ -334,10 +334,10 @@
 "gid": "2026_14_KC_CIN",
 "hrs_before": 111.7,
 "last": {
-"edge": 0.0283,
+"edge": 0.0335,
 "fair": 0.445,
-"odds": 140,
-"t": "2026-12-12T07:34:20Z"
+"odds": 143,
+"t": "2026-12-12T18:26:07Z"
 },
 "line": 275,
 "open": true,
@@ -363,10 +363,10 @@
 "gid": "2026_14_KC_CIN",
 "hrs_before": 111.7,
 "last": {
-"edge": 0.0243,
-"fair": 0.31,
-"odds": 250,
-"t": "2026-12-12T07:34:20Z"
+"edge": 0.0372,
+"fair": 0.315,
+"odds": 260,
+"t": "2026-12-12T18:26:07Z"
 },
 "line": 300,
 "open": true,
@@ -392,10 +392,10 @@
 "gid": "2026_14_KC_CIN",
 "hrs_before": 89.6,
 "last": {
-"edge": 0.0394,
+"edge": 0.026,
 "fair": 0.595,
-"odds": -125,
-"t": "2026-12-12T07:34:20Z"
+"odds": -132,
+"t": "2026-12-12T18:26:07Z"
 },
 "line": 10,
 "open": true,
@@ -421,13 +421,13 @@
 "gid": "2026_14_LA_SF",
 "hrs_before": 69.0,
 "last": {
-"edge": -0.0036,
-"fair": 0.55,
-"odds": -124,
-"t": "2026-12-12T07:34:20Z"
+"edge": 0.0024,
+"fair": 0.575,
+"odds": -134,
+"t": "2026-12-12T18:26:07Z"
 },
 "line": 16,
-"open": false,
+"open": true,
 "player": "Christian McCaffrey",
 "side": "under",
 "source": "live",
@@ -482,7 +482,7 @@
 "edge": -0.0134,
 "fair": 0.435,
 "odds": 123,
-"t": "2026-12-12T07:34:20Z"
+"t": "2026-12-12T18:26:07Z"
 },
 "line": 2,
 "open": false,
@@ -511,7 +511,7 @@
 "edge": 0.0167,
 "fair": 0.545,
 "odds": -112,
-"t": "2026-12-12T07:34:20Z"
+"t": "2026-12-12T18:26:07Z"
 },
 "line": 175,
 "open": true,
