@@ -15,18 +15,47 @@
 "gid": "2026_14_CHI_MIA",
 "hrs_before": 41.6,
 "last": {
-"edge": 0.03,
-"fair": 0.28,
+"edge": -0.025,
+"fair": 0.225,
 "odds": 300,
-"t": "2026-12-12T00:26:15Z"
+"t": "2026-12-12T07:34:20Z"
 },
 "line": 12,
-"open": true,
+"open": false,
 "player": "Jaylen Wright",
 "side": "over",
 "source": "live",
 "start": "2026-12-13T18:00:00Z",
 "stat": "carries"
+},
+"2026_14_DEN_NYJ|Braelon Allen|receiving_yards|10|over": {
+"best": {
+"edge": 0.0328,
+"fair": 0.425,
+"odds": 155,
+"t": "2026-12-12T07:34:20Z"
+},
+"first": {
+"edge": 0.0328,
+"fair": 0.425,
+"odds": 155,
+"t": "2026-12-12T07:34:20Z"
+},
+"gid": "2026_14_DEN_NYJ",
+"hrs_before": 34.4,
+"last": {
+"edge": 0.0328,
+"fair": 0.425,
+"odds": 155,
+"t": "2026-12-12T07:34:20Z"
+},
+"line": 10,
+"open": true,
+"player": "Braelon Allen",
+"side": "over",
+"source": "live",
+"start": "2026-12-13T18:00:00Z",
+"stat": "receiving_yards"
 },
 "2026_14_DEN_NYJ|Geno Smith|passing_tds|1|over": {
 "best": {
@@ -44,10 +73,10 @@
 "gid": "2026_14_DEN_NYJ",
 "hrs_before": 65.6,
 "last": {
-"edge": 0.0249,
-"fair": 0.735,
+"edge": 0.0299,
+"fair": 0.74,
 "odds": -245,
-"t": "2026-12-12T00:26:15Z"
+"t": "2026-12-12T07:34:20Z"
 },
 "line": 1,
 "open": true,
@@ -73,10 +102,10 @@
 "gid": "2026_14_HOU_WAS",
 "hrs_before": 65.6,
 "last": {
-"edge": -0.0013,
+"edge": -0.0066,
 "fair": 0.575,
-"odds": -136,
-"t": "2026-12-12T00:26:15Z"
+"odds": -139,
+"t": "2026-12-12T07:34:20Z"
 },
 "line": 3,
 "open": false,
@@ -88,10 +117,10 @@
 },
 "2026_14_HOU_WAS|Nico Collins|receptions|6|under": {
 "best": {
-"edge": 0.0434,
-"fair": 0.625,
-"odds": -139,
-"t": "2026-12-11T04:56:47Z"
+"edge": 0.0514,
+"fair": 0.605,
+"odds": -124,
+"t": "2026-12-12T07:34:20Z"
 },
 "first": {
 "edge": 0.03,
@@ -102,10 +131,10 @@
 "gid": "2026_14_HOU_WAS",
 "hrs_before": 71.6,
 "last": {
-"edge": 0.0387,
-"fair": 0.615,
-"odds": -136,
-"t": "2026-12-12T00:26:15Z"
+"edge": 0.0514,
+"fair": 0.605,
+"odds": -124,
+"t": "2026-12-12T07:34:20Z"
 },
 "line": 6,
 "open": true,
@@ -131,10 +160,10 @@
 "gid": "2026_14_IND_PHI",
 "hrs_before": 41.6,
 "last": {
-"edge": 0.034,
-"fair": 0.465,
-"odds": 132,
-"t": "2026-12-12T00:26:15Z"
+"edge": 0.0266,
+"fair": 0.475,
+"odds": 123,
+"t": "2026-12-12T07:34:20Z"
 },
 "line": 2,
 "open": true,
@@ -160,13 +189,13 @@
 "gid": "2026_14_IND_PHI",
 "hrs_before": 65.6,
 "last": {
-"edge": -0.0006,
+"edge": 0.0158,
 "fair": 0.555,
-"odds": -125,
-"t": "2026-12-12T00:26:15Z"
+"odds": -117,
+"t": "2026-12-12T07:34:20Z"
 },
 "line": 15,
-"open": false,
+"open": true,
 "player": "Saquon Barkley",
 "side": "under",
 "source": "live",
@@ -189,10 +218,10 @@
 "gid": "2026_14_KC_CIN",
 "hrs_before": 95.6,
 "last": {
-"edge": 0.0318,
-"fair": 0.295,
+"edge": 0.0468,
+"fair": 0.31,
 "odds": 280,
-"t": "2026-12-12T00:26:15Z"
+"t": "2026-12-12T07:34:20Z"
 },
 "line": 20,
 "open": true,
@@ -221,7 +250,7 @@
 "edge": 0.0069,
 "fair": 0.585,
 "odds": -137,
-"t": "2026-12-12T00:26:15Z"
+"t": "2026-12-12T07:34:20Z"
 },
 "line": 8,
 "open": true,
@@ -233,10 +262,10 @@
 },
 "2026_14_KC_CIN|Kenneth Walker III|carries|20|under": {
 "best": {
-"edge": 0.0375,
-"fair": 0.585,
+"edge": 0.0425,
+"fair": 0.59,
 "odds": -121,
-"t": "2026-12-12T00:26:15Z"
+"t": "2026-12-12T07:34:20Z"
 },
 "first": {
 "edge": 0.0375,
@@ -247,10 +276,10 @@
 "gid": "2026_14_KC_CIN",
 "hrs_before": 41.6,
 "last": {
-"edge": 0.0375,
-"fair": 0.585,
+"edge": 0.0425,
+"fair": 0.59,
 "odds": -121,
-"t": "2026-12-12T00:26:15Z"
+"t": "2026-12-12T07:34:20Z"
 },
 "line": 20,
 "open": true,
@@ -305,10 +334,10 @@
 "gid": "2026_14_KC_CIN",
 "hrs_before": 111.7,
 "last": {
-"edge": 0.0083,
-"fair": 0.425,
+"edge": 0.0283,
+"fair": 0.445,
 "odds": 140,
-"t": "2026-12-12T00:26:15Z"
+"t": "2026-12-12T07:34:20Z"
 },
 "line": 275,
 "open": true,
@@ -334,10 +363,10 @@
 "gid": "2026_14_KC_CIN",
 "hrs_before": 111.7,
 "last": {
-"edge": 0.0093,
-"fair": 0.295,
+"edge": 0.0243,
+"fair": 0.31,
 "odds": 250,
-"t": "2026-12-12T00:26:15Z"
+"t": "2026-12-12T07:34:20Z"
 },
 "line": 300,
 "open": true,
@@ -349,10 +378,10 @@
 },
 "2026_14_KC_CIN|Patrick Mahomes|rushing_yards|10|over": {
 "best": {
-"edge": 0.0323,
-"fair": 0.565,
-"odds": -114,
-"t": "2026-12-10T00:26:05Z"
+"edge": 0.0394,
+"fair": 0.595,
+"odds": -125,
+"t": "2026-12-12T07:34:20Z"
 },
 "first": {
 "edge": 0.0323,
@@ -363,10 +392,10 @@
 "gid": "2026_14_KC_CIN",
 "hrs_before": 89.6,
 "last": {
-"edge": 0.0294,
-"fair": 0.585,
+"edge": 0.0394,
+"fair": 0.595,
 "odds": -125,
-"t": "2026-12-12T00:26:15Z"
+"t": "2026-12-12T07:34:20Z"
 },
 "line": 10,
 "open": true,
@@ -395,7 +424,7 @@
 "edge": -0.0036,
 "fair": 0.55,
 "odds": -124,
-"t": "2026-12-12T00:26:15Z"
+"t": "2026-12-12T07:34:20Z"
 },
 "line": 16,
 "open": false,
@@ -453,7 +482,7 @@
 "edge": -0.0134,
 "fair": 0.435,
 "odds": 123,
-"t": "2026-12-12T00:26:15Z"
+"t": "2026-12-12T07:34:20Z"
 },
 "line": 2,
 "open": false,
@@ -479,10 +508,10 @@
 "gid": "2026_14_PIT_JAX",
 "hrs_before": 96.8,
 "last": {
-"edge": 0.0067,
-"fair": 0.535,
+"edge": 0.0167,
+"fair": 0.545,
 "odds": -112,
-"t": "2026-12-12T00:26:15Z"
+"t": "2026-12-12T07:34:20Z"
 },
 "line": 175,
 "open": true,
