@@ -1,4 +1,33 @@
 {
+"2026_14_CHI_MIA|Jaylen Wright|carries|12|over": {
+"best": {
+"edge": 0.03,
+"fair": 0.28,
+"odds": 300,
+"t": "2026-12-12T00:26:15Z"
+},
+"first": {
+"edge": 0.03,
+"fair": 0.28,
+"odds": 300,
+"t": "2026-12-12T00:26:15Z"
+},
+"gid": "2026_14_CHI_MIA",
+"hrs_before": 41.6,
+"last": {
+"edge": 0.03,
+"fair": 0.28,
+"odds": 300,
+"t": "2026-12-12T00:26:15Z"
+},
+"line": 12,
+"open": true,
+"player": "Jaylen Wright",
+"side": "over",
+"source": "live",
+"start": "2026-12-13T18:00:00Z",
+"stat": "carries"
+},
 "2026_14_DEN_NYJ|Geno Smith|passing_tds|1|over": {
 "best": {
 "edge": 0.0307,
@@ -15,10 +44,10 @@
 "gid": "2026_14_DEN_NYJ",
 "hrs_before": 65.6,
 "last": {
-"edge": 0.0257,
-"fair": 0.74,
-"odds": -250,
-"t": "2026-12-11T18:26:14Z"
+"edge": 0.0249,
+"fair": 0.735,
+"odds": -245,
+"t": "2026-12-12T00:26:15Z"
 },
 "line": 1,
 "open": true,
@@ -44,13 +73,13 @@
 "gid": "2026_14_HOU_WAS",
 "hrs_before": 65.6,
 "last": {
-"edge": 0.0024,
+"edge": -0.0013,
 "fair": 0.575,
-"odds": -134,
-"t": "2026-12-11T18:26:14Z"
+"odds": -136,
+"t": "2026-12-12T00:26:15Z"
 },
 "line": 3,
-"open": true,
+"open": false,
 "player": "Dalton Schultz",
 "side": "under",
 "source": "live",
@@ -73,14 +102,43 @@
 "gid": "2026_14_HOU_WAS",
 "hrs_before": 71.6,
 "last": {
-"edge": 0.0299,
+"edge": 0.0387,
 "fair": 0.615,
-"odds": -141,
-"t": "2026-12-11T18:26:14Z"
+"odds": -136,
+"t": "2026-12-12T00:26:15Z"
 },
 "line": 6,
 "open": true,
 "player": "Nico Collins",
+"side": "under",
+"source": "live",
+"start": "2026-12-13T18:00:00Z",
+"stat": "receptions"
+},
+"2026_14_IND_PHI|Eli Stowers|receptions|2|under": {
+"best": {
+"edge": 0.034,
+"fair": 0.465,
+"odds": 132,
+"t": "2026-12-12T00:26:15Z"
+},
+"first": {
+"edge": 0.034,
+"fair": 0.465,
+"odds": 132,
+"t": "2026-12-12T00:26:15Z"
+},
+"gid": "2026_14_IND_PHI",
+"hrs_before": 41.6,
+"last": {
+"edge": 0.034,
+"fair": 0.465,
+"odds": 132,
+"t": "2026-12-12T00:26:15Z"
+},
+"line": 2,
+"open": true,
+"player": "Eli Stowers",
 "side": "under",
 "source": "live",
 "start": "2026-12-13T18:00:00Z",
@@ -102,10 +160,10 @@
 "gid": "2026_14_IND_PHI",
 "hrs_before": 65.6,
 "last": {
-"edge": -0.0152,
-"fair": 0.55,
-"odds": -130,
-"t": "2026-12-11T18:26:14Z"
+"edge": -0.0006,
+"fair": 0.555,
+"odds": -125,
+"t": "2026-12-12T00:26:15Z"
 },
 "line": 15,
 "open": false,
@@ -131,10 +189,10 @@
 "gid": "2026_14_KC_CIN",
 "hrs_before": 95.6,
 "last": {
-"edge": 0.0453,
-"fair": 0.305,
-"odds": 285,
-"t": "2026-12-11T18:26:14Z"
+"edge": 0.0318,
+"fair": 0.295,
+"odds": 280,
+"t": "2026-12-12T00:26:15Z"
 },
 "line": 20,
 "open": true,
@@ -160,10 +218,10 @@
 "gid": "2026_14_KC_CIN",
 "hrs_before": 51.2,
 "last": {
-"edge": 0.0169,
-"fair": 0.595,
+"edge": 0.0069,
+"fair": 0.585,
 "odds": -137,
-"t": "2026-12-11T18:26:14Z"
+"t": "2026-12-12T00:26:15Z"
 },
 "line": 8,
 "open": true,
@@ -172,6 +230,35 @@
 "source": "live",
 "start": "2026-12-13T18:00:00Z",
 "stat": "receptions"
+},
+"2026_14_KC_CIN|Kenneth Walker III|carries|20|under": {
+"best": {
+"edge": 0.0375,
+"fair": 0.585,
+"odds": -121,
+"t": "2026-12-12T00:26:15Z"
+},
+"first": {
+"edge": 0.0375,
+"fair": 0.585,
+"odds": -121,
+"t": "2026-12-12T00:26:15Z"
+},
+"gid": "2026_14_KC_CIN",
+"hrs_before": 41.6,
+"last": {
+"edge": 0.0375,
+"fair": 0.585,
+"odds": -121,
+"t": "2026-12-12T00:26:15Z"
+},
+"line": 20,
+"open": true,
+"player": "Kenneth Walker III",
+"side": "under",
+"source": "live",
+"start": "2026-12-13T18:00:00Z",
+"stat": "carries"
 },
 "2026_14_KC_CIN|Kenneth Walker III|receiving_yards|20|under": {
 "best": {
@@ -218,10 +305,10 @@
 "gid": "2026_14_KC_CIN",
 "hrs_before": 111.7,
 "last": {
-"edge": 0.0318,
-"fair": 0.44,
-"odds": 145,
-"t": "2026-12-11T18:26:14Z"
+"edge": 0.0083,
+"fair": 0.425,
+"odds": 140,
+"t": "2026-12-12T00:26:15Z"
 },
 "line": 275,
 "open": true,
@@ -247,10 +334,10 @@
 "gid": "2026_14_KC_CIN",
 "hrs_before": 111.7,
 "last": {
-"edge": 0.016,
-"fair": 0.29,
-"odds": 265,
-"t": "2026-12-11T18:26:14Z"
+"edge": 0.0093,
+"fair": 0.295,
+"odds": 250,
+"t": "2026-12-12T00:26:15Z"
 },
 "line": 300,
 "open": true,
@@ -276,10 +363,10 @@
 "gid": "2026_14_KC_CIN",
 "hrs_before": 89.6,
 "last": {
-"edge": 0.0114,
-"fair": 0.565,
-"odds": -124,
-"t": "2026-12-11T18:26:14Z"
+"edge": 0.0294,
+"fair": 0.585,
+"odds": -125,
+"t": "2026-12-12T00:26:15Z"
 },
 "line": 10,
 "open": true,
@@ -308,7 +395,7 @@
 "edge": -0.0036,
 "fair": 0.55,
 "odds": -124,
-"t": "2026-12-11T18:26:14Z"
+"t": "2026-12-12T00:26:15Z"
 },
 "line": 16,
 "open": false,
@@ -366,7 +453,7 @@
 "edge": -0.0134,
 "fair": 0.435,
 "odds": 123,
-"t": "2026-12-11T18:26:14Z"
+"t": "2026-12-12T00:26:15Z"
 },
 "line": 2,
 "open": false,
@@ -392,13 +479,13 @@
 "gid": "2026_14_PIT_JAX",
 "hrs_before": 96.8,
 "last": {
-"edge": -0.0145,
+"edge": 0.0067,
 "fair": 0.535,
-"odds": -122,
-"t": "2026-12-11T18:26:14Z"
+"odds": -112,
+"t": "2026-12-12T00:26:15Z"
 },
 "line": 175,
-"open": false,
+"open": true,
 "player": "Mason Rudolph",
 "side": "over",
 "source": "live",
