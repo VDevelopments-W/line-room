@@ -15,13 +15,13 @@
 "gid": "2026_14_ATL_CLE",
 "hrs_before": 7.8,
 "last": {
-"edge": -0.0131,
-"fair": 0.47,
-"odds": 107,
-"t": "2026-12-13T16:26:16Z"
+"edge": 0.0066,
+"fair": 0.455,
+"odds": 123,
+"t": "2026-12-13T17:25:57Z"
 },
 "line": 4,
-"open": false,
+"open": true,
 "player": "Harold Fannin Jr.",
 "side": "under",
 "source": "live",
@@ -44,10 +44,10 @@
 "gid": "2026_14_CHI_MIA",
 "hrs_before": 17.6,
 "last": {
-"edge": 0.0279,
-"fair": 0.385,
+"edge": 0.0329,
+"fair": 0.39,
 "odds": 180,
-"t": "2026-12-13T16:26:16Z"
+"t": "2026-12-13T17:25:57Z"
 },
 "line": 250,
 "open": true,
@@ -73,10 +73,10 @@
 "gid": "2026_14_CHI_MIA",
 "hrs_before": 1.6,
 "last": {
-"edge": 0.0377,
-"fair": 0.265,
+"edge": 0.0327,
+"fair": 0.26,
 "odds": 340,
-"t": "2026-12-13T16:26:16Z"
+"t": "2026-12-13T17:25:57Z"
 },
 "line": 275,
 "open": true,
@@ -102,10 +102,10 @@
 "gid": "2026_14_CHI_MIA",
 "hrs_before": 41.6,
 "last": {
-"edge": -0.015,
-"fair": 0.235,
+"edge": -0.005,
+"fair": 0.245,
 "odds": 300,
-"t": "2026-12-13T16:26:16Z"
+"t": "2026-12-13T17:25:57Z"
 },
 "line": 12,
 "open": false,
@@ -131,10 +131,10 @@
 "gid": "2026_14_CHI_MIA",
 "hrs_before": 1.6,
 "last": {
-"edge": 0.0497,
-"fair": 0.32,
+"edge": 0.0147,
+"fair": 0.285,
 "odds": 270,
-"t": "2026-12-13T16:26:16Z"
+"t": "2026-12-13T17:25:57Z"
 },
 "line": 100,
 "open": true,
@@ -160,10 +160,10 @@
 "gid": "2026_14_CHI_MIA",
 "hrs_before": 1.6,
 "last": {
-"edge": 0.0477,
-"fair": 0.24,
+"edge": 0.0177,
+"fair": 0.21,
 "odds": 420,
-"t": "2026-12-13T16:26:16Z"
+"t": "2026-12-13T17:25:57Z"
 },
 "line": 110,
 "open": true,
@@ -189,13 +189,13 @@
 "gid": "2026_14_CHI_MIA",
 "hrs_before": 1.6,
 "last": {
-"edge": 0.0372,
-"fair": 0.525,
+"edge": -0.0228,
+"fair": 0.465,
 "odds": 105,
-"t": "2026-12-13T16:26:16Z"
+"t": "2026-12-13T17:25:57Z"
 },
 "line": 80,
-"open": true,
+"open": false,
 "player": "Kyle Monangai",
 "side": "over",
 "source": "live",
@@ -218,13 +218,13 @@
 "gid": "2026_14_CHI_MIA",
 "hrs_before": 1.6,
 "last": {
-"edge": 0.0346,
-"fair": 0.405,
+"edge": -0.0104,
+"fair": 0.36,
 "odds": 170,
-"t": "2026-12-13T16:26:16Z"
+"t": "2026-12-13T17:25:57Z"
 },
 "line": 90,
-"open": true,
+"open": false,
 "player": "Kyle Monangai",
 "side": "over",
 "source": "live",
@@ -247,10 +247,10 @@
 "gid": "2026_14_DEN_NYJ",
 "hrs_before": 34.4,
 "last": {
-"edge": 0.0018,
-"fair": 0.405,
+"edge": 0.0118,
+"fair": 0.415,
 "odds": 148,
-"t": "2026-12-13T16:26:16Z"
+"t": "2026-12-13T17:25:57Z"
 },
 "line": 10,
 "open": true,
@@ -289,6 +289,35 @@
 "start": "2026-12-13T18:00:00Z",
 "stat": "passing_tds"
 },
+"2026_14_DEN_NYJ|Jonah Coleman|receptions|3|under": {
+"best": {
+"edge": 0.0334,
+"fair": 0.615,
+"odds": -139,
+"t": "2026-12-13T17:25:57Z"
+},
+"first": {
+"edge": 0.0334,
+"fair": 0.615,
+"odds": -139,
+"t": "2026-12-13T17:25:57Z"
+},
+"gid": "2026_14_DEN_NYJ",
+"hrs_before": 0.6,
+"last": {
+"edge": 0.0334,
+"fair": 0.615,
+"odds": -139,
+"t": "2026-12-13T17:25:57Z"
+},
+"line": 3,
+"open": true,
+"player": "Jonah Coleman",
+"side": "under",
+"source": "live",
+"start": "2026-12-13T18:00:00Z",
+"stat": "receptions"
+},
 "2026_14_HOU_WAS|Dalton Schultz|receptions|3|under": {
 "best": {
 "edge": 0.0325,
@@ -305,10 +334,10 @@
 "gid": "2026_14_HOU_WAS",
 "hrs_before": 65.6,
 "last": {
-"edge": -0.0282,
+"edge": -0.0359,
 "fair": 0.575,
-"odds": -152,
-"t": "2026-12-13T16:26:16Z"
+"odds": -157,
+"t": "2026-12-13T17:25:57Z"
 },
 "line": 3,
 "open": false,
@@ -392,10 +421,10 @@
 "gid": "2026_14_IND_PHI",
 "hrs_before": 65.6,
 "last": {
-"edge": 0.0105,
-"fair": 0.57,
+"edge": 0.0005,
+"fair": 0.56,
 "odds": -127,
-"t": "2026-12-13T16:26:16Z"
+"t": "2026-12-13T17:25:57Z"
 },
 "line": 15,
 "open": true,
@@ -424,7 +453,7 @@
 "edge": 0.0141,
 "fair": 0.365,
 "odds": 185,
-"t": "2026-12-13T16:26:16Z"
+"t": "2026-12-13T17:25:57Z"
 },
 "line": 10,
 "open": true,
@@ -433,6 +462,35 @@
 "source": "live",
 "start": "2026-12-13T18:00:00Z",
 "stat": "receiving_yards"
+},
+"2026_14_KC_CIN|Chase Brown|receptions|4|over": {
+"best": {
+"edge": 0.045,
+"fair": 0.545,
+"odds": 100,
+"t": "2026-12-13T17:25:57Z"
+},
+"first": {
+"edge": 0.045,
+"fair": 0.545,
+"odds": 100,
+"t": "2026-12-13T17:25:57Z"
+},
+"gid": "2026_14_KC_CIN",
+"hrs_before": 0.6,
+"last": {
+"edge": 0.045,
+"fair": 0.545,
+"odds": 100,
+"t": "2026-12-13T17:25:57Z"
+},
+"line": 4,
+"open": true,
+"player": "Chase Brown",
+"side": "over",
+"source": "live",
+"start": "2026-12-13T18:00:00Z",
+"stat": "receptions"
 },
 "2026_14_KC_CIN|Emmett Johnson|rushing_yards|20|over": {
 "best": {
@@ -450,10 +508,10 @@
 "gid": "2026_14_KC_CIN",
 "hrs_before": 95.6,
 "last": {
-"edge": 0.0309,
+"edge": 0.0265,
 "fair": 0.325,
-"odds": 240,
-"t": "2026-12-13T16:26:16Z"
+"odds": 235,
+"t": "2026-12-13T17:25:57Z"
 },
 "line": 20,
 "open": true,
@@ -482,7 +540,7 @@
 "edge": 0.016,
 "fair": 0.585,
 "odds": -132,
-"t": "2026-12-13T16:26:16Z"
+"t": "2026-12-13T17:25:57Z"
 },
 "line": 8,
 "open": true,
@@ -569,7 +627,7 @@
 "edge": -0.0005,
 "fair": 0.425,
 "odds": 135,
-"t": "2026-12-13T16:26:16Z"
+"t": "2026-12-13T17:25:57Z"
 },
 "line": 275,
 "open": false,
@@ -598,7 +656,7 @@
 "edge": 0.0251,
 "fair": 0.315,
 "odds": 245,
-"t": "2026-12-13T16:26:16Z"
+"t": "2026-12-13T17:25:57Z"
 },
 "line": 300,
 "open": true,
@@ -624,13 +682,13 @@
 "gid": "2026_14_KC_CIN",
 "hrs_before": 89.6,
 "last": {
-"edge": 0.016,
-"fair": 0.585,
-"odds": -132,
-"t": "2026-12-13T16:26:16Z"
+"edge": -0.0002,
+"fair": 0.565,
+"odds": -130,
+"t": "2026-12-13T17:25:57Z"
 },
 "line": 10,
-"open": true,
+"open": false,
 "player": "Patrick Mahomes",
 "side": "over",
 "source": "live",
@@ -685,7 +743,7 @@
 "edge": 0.0251,
 "fair": 0.315,
 "odds": 245,
-"t": "2026-12-13T16:26:16Z"
+"t": "2026-12-13T17:25:57Z"
 },
 "line": 30,
 "open": true,
@@ -740,10 +798,10 @@
 "gid": "2026_14_NO_CAR",
 "hrs_before": 89.6,
 "last": {
-"edge": -0.0258,
+"edge": -0.0237,
 "fair": 0.435,
-"odds": 117,
-"t": "2026-12-13T16:26:16Z"
+"odds": 118,
+"t": "2026-12-13T17:25:57Z"
 },
 "line": 2,
 "open": false,
@@ -752,6 +810,35 @@
 "source": "live",
 "start": "2026-12-13T18:00:00Z",
 "stat": "passing_tds"
+},
+"2026_14_NO_CAR|Tetairoa McMillan|receptions|6|under": {
+"best": {
+"edge": 0.036,
+"fair": 0.605,
+"odds": -132,
+"t": "2026-12-13T17:25:57Z"
+},
+"first": {
+"edge": 0.036,
+"fair": 0.605,
+"odds": -132,
+"t": "2026-12-13T17:25:57Z"
+},
+"gid": "2026_14_NO_CAR",
+"hrs_before": 0.6,
+"last": {
+"edge": 0.036,
+"fair": 0.605,
+"odds": -132,
+"t": "2026-12-13T17:25:57Z"
+},
+"line": 6,
+"open": true,
+"player": "Tetairoa McMillan",
+"side": "under",
+"source": "live",
+"start": "2026-12-13T18:00:00Z",
+"stat": "receptions"
 },
 "2026_14_PIT_JAX|Mason Rudolph|passing_yards|175|over": {
 "best": {
@@ -772,7 +859,7 @@
 "edge": 0.0135,
 "fair": 0.535,
 "odds": -109,
-"t": "2026-12-13T16:26:16Z"
+"t": "2026-12-13T17:25:57Z"
 },
 "line": 175,
 "open": true,
