@@ -15,13 +15,13 @@
 "gid": "2026_14_ATL_CLE",
 "hrs_before": 7.8,
 "last": {
-"edge": 0.0083,
-"fair": 0.48,
-"odds": 112,
-"t": "2026-12-13T15:26:06Z"
+"edge": -0.0131,
+"fair": 0.47,
+"odds": 107,
+"t": "2026-12-13T16:26:16Z"
 },
 "line": 4,
-"open": true,
+"open": false,
 "player": "Harold Fannin Jr.",
 "side": "under",
 "source": "live",
@@ -47,9 +47,38 @@
 "edge": 0.0279,
 "fair": 0.385,
 "odds": 180,
-"t": "2026-12-13T15:26:06Z"
+"t": "2026-12-13T16:26:16Z"
 },
 "line": 250,
+"open": true,
+"player": "Caleb Williams",
+"side": "over",
+"source": "live",
+"start": "2026-12-13T18:00:00Z",
+"stat": "passing_yards"
+},
+"2026_14_CHI_MIA|Caleb Williams|passing_yards|275|over": {
+"best": {
+"edge": 0.0377,
+"fair": 0.265,
+"odds": 340,
+"t": "2026-12-13T16:26:16Z"
+},
+"first": {
+"edge": 0.0377,
+"fair": 0.265,
+"odds": 340,
+"t": "2026-12-13T16:26:16Z"
+},
+"gid": "2026_14_CHI_MIA",
+"hrs_before": 1.6,
+"last": {
+"edge": 0.0377,
+"fair": 0.265,
+"odds": 340,
+"t": "2026-12-13T16:26:16Z"
+},
+"line": 275,
 "open": true,
 "player": "Caleb Williams",
 "side": "over",
@@ -73,10 +102,10 @@
 "gid": "2026_14_CHI_MIA",
 "hrs_before": 41.6,
 "last": {
-"edge": -0.02,
-"fair": 0.23,
+"edge": -0.015,
+"fair": 0.235,
 "odds": 300,
-"t": "2026-12-13T15:26:06Z"
+"t": "2026-12-13T16:26:16Z"
 },
 "line": 12,
 "open": false,
@@ -85,6 +114,122 @@
 "source": "live",
 "start": "2026-12-13T18:00:00Z",
 "stat": "carries"
+},
+"2026_14_CHI_MIA|Kyle Monangai|rushing_yards|100|over": {
+"best": {
+"edge": 0.0497,
+"fair": 0.32,
+"odds": 270,
+"t": "2026-12-13T16:26:16Z"
+},
+"first": {
+"edge": 0.0497,
+"fair": 0.32,
+"odds": 270,
+"t": "2026-12-13T16:26:16Z"
+},
+"gid": "2026_14_CHI_MIA",
+"hrs_before": 1.6,
+"last": {
+"edge": 0.0497,
+"fair": 0.32,
+"odds": 270,
+"t": "2026-12-13T16:26:16Z"
+},
+"line": 100,
+"open": true,
+"player": "Kyle Monangai",
+"side": "over",
+"source": "live",
+"start": "2026-12-13T18:00:00Z",
+"stat": "rushing_yards"
+},
+"2026_14_CHI_MIA|Kyle Monangai|rushing_yards|110|over": {
+"best": {
+"edge": 0.0477,
+"fair": 0.24,
+"odds": 420,
+"t": "2026-12-13T16:26:16Z"
+},
+"first": {
+"edge": 0.0477,
+"fair": 0.24,
+"odds": 420,
+"t": "2026-12-13T16:26:16Z"
+},
+"gid": "2026_14_CHI_MIA",
+"hrs_before": 1.6,
+"last": {
+"edge": 0.0477,
+"fair": 0.24,
+"odds": 420,
+"t": "2026-12-13T16:26:16Z"
+},
+"line": 110,
+"open": true,
+"player": "Kyle Monangai",
+"side": "over",
+"source": "live",
+"start": "2026-12-13T18:00:00Z",
+"stat": "rushing_yards"
+},
+"2026_14_CHI_MIA|Kyle Monangai|rushing_yards|80|over": {
+"best": {
+"edge": 0.0372,
+"fair": 0.525,
+"odds": 105,
+"t": "2026-12-13T16:26:16Z"
+},
+"first": {
+"edge": 0.0372,
+"fair": 0.525,
+"odds": 105,
+"t": "2026-12-13T16:26:16Z"
+},
+"gid": "2026_14_CHI_MIA",
+"hrs_before": 1.6,
+"last": {
+"edge": 0.0372,
+"fair": 0.525,
+"odds": 105,
+"t": "2026-12-13T16:26:16Z"
+},
+"line": 80,
+"open": true,
+"player": "Kyle Monangai",
+"side": "over",
+"source": "live",
+"start": "2026-12-13T18:00:00Z",
+"stat": "rushing_yards"
+},
+"2026_14_CHI_MIA|Kyle Monangai|rushing_yards|90|over": {
+"best": {
+"edge": 0.0346,
+"fair": 0.405,
+"odds": 170,
+"t": "2026-12-13T16:26:16Z"
+},
+"first": {
+"edge": 0.0346,
+"fair": 0.405,
+"odds": 170,
+"t": "2026-12-13T16:26:16Z"
+},
+"gid": "2026_14_CHI_MIA",
+"hrs_before": 1.6,
+"last": {
+"edge": 0.0346,
+"fair": 0.405,
+"odds": 170,
+"t": "2026-12-13T16:26:16Z"
+},
+"line": 90,
+"open": true,
+"player": "Kyle Monangai",
+"side": "over",
+"source": "live",
+"start": "2026-12-13T18:00:00Z",
+"stat": "rushing_yards"
 },
 "2026_14_DEN_NYJ|Braelon Allen|receiving_yards|10|over": {
 "best": {
@@ -105,7 +250,7 @@
 "edge": 0.0018,
 "fair": 0.405,
 "odds": 148,
-"t": "2026-12-13T15:26:06Z"
+"t": "2026-12-13T16:26:16Z"
 },
 "line": 10,
 "open": true,
@@ -163,7 +308,7 @@
 "edge": -0.0282,
 "fair": 0.575,
 "odds": -152,
-"t": "2026-12-13T15:26:06Z"
+"t": "2026-12-13T16:26:16Z"
 },
 "line": 3,
 "open": false,
@@ -247,13 +392,13 @@
 "gid": "2026_14_IND_PHI",
 "hrs_before": 65.6,
 "last": {
-"edge": -0.0026,
+"edge": 0.0105,
 "fair": 0.57,
-"odds": -134,
-"t": "2026-12-13T15:26:06Z"
+"odds": -127,
+"t": "2026-12-13T16:26:16Z"
 },
 "line": 15,
-"open": false,
+"open": true,
 "player": "Saquon Barkley",
 "side": "under",
 "source": "live",
@@ -276,10 +421,10 @@
 "gid": "2026_14_IND_PHI",
 "hrs_before": 18.6,
 "last": {
-"edge": 0.0079,
+"edge": 0.0141,
 "fair": 0.365,
-"odds": 180,
-"t": "2026-12-13T15:26:06Z"
+"odds": 185,
+"t": "2026-12-13T16:26:16Z"
 },
 "line": 10,
 "open": true,
@@ -305,10 +450,10 @@
 "gid": "2026_14_KC_CIN",
 "hrs_before": 95.6,
 "last": {
-"edge": 0.0209,
-"fair": 0.315,
+"edge": 0.0309,
+"fair": 0.325,
 "odds": 240,
-"t": "2026-12-13T15:26:06Z"
+"t": "2026-12-13T16:26:16Z"
 },
 "line": 20,
 "open": true,
@@ -337,7 +482,7 @@
 "edge": 0.016,
 "fair": 0.585,
 "odds": -132,
-"t": "2026-12-13T15:26:06Z"
+"t": "2026-12-13T16:26:16Z"
 },
 "line": 8,
 "open": true,
@@ -424,7 +569,7 @@
 "edge": -0.0005,
 "fair": 0.425,
 "odds": 135,
-"t": "2026-12-13T15:26:06Z"
+"t": "2026-12-13T16:26:16Z"
 },
 "line": 275,
 "open": false,
@@ -453,7 +598,7 @@
 "edge": 0.0251,
 "fair": 0.315,
 "odds": 245,
-"t": "2026-12-13T15:26:06Z"
+"t": "2026-12-13T16:26:16Z"
 },
 "line": 300,
 "open": true,
@@ -482,7 +627,7 @@
 "edge": 0.016,
 "fair": 0.585,
 "odds": -132,
-"t": "2026-12-13T15:26:06Z"
+"t": "2026-12-13T16:26:16Z"
 },
 "line": 10,
 "open": true,
@@ -537,10 +682,10 @@
 "gid": "2026_14_LA_SF",
 "hrs_before": 22.0,
 "last": {
-"edge": 0.0201,
-"fair": 0.31,
+"edge": 0.0251,
+"fair": 0.315,
 "odds": 245,
-"t": "2026-12-13T15:26:06Z"
+"t": "2026-12-13T16:26:16Z"
 },
 "line": 30,
 "open": true,
@@ -595,10 +740,10 @@
 "gid": "2026_14_NO_CAR",
 "hrs_before": 89.6,
 "last": {
-"edge": -0.0034,
-"fair": 0.445,
-"odds": 123,
-"t": "2026-12-13T15:26:06Z"
+"edge": -0.0258,
+"fair": 0.435,
+"odds": 117,
+"t": "2026-12-13T16:26:16Z"
 },
 "line": 2,
 "open": false,
@@ -627,7 +772,7 @@
 "edge": 0.0135,
 "fair": 0.535,
 "odds": -109,
-"t": "2026-12-13T15:26:06Z"
+"t": "2026-12-13T16:26:16Z"
 },
 "line": 175,
 "open": true,
