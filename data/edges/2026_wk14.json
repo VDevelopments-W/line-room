@@ -711,13 +711,13 @@
 "gid": "2026_14_LA_SF",
 "hrs_before": 3.0,
 "last": {
-"edge": -0.0099,
-"fair": 0.525,
+"edge": 0.0001,
+"fair": 0.535,
 "odds": -115,
-"t": "2026-12-13T19:26:02Z"
+"t": "2026-12-13T20:26:05Z"
 },
 "line": 80,
-"open": false,
+"open": true,
 "player": "Blake Corum",
 "side": "under",
 "source": "live",
@@ -753,6 +753,35 @@
 "start": "2026-12-13T21:25:00Z",
 "stat": "carries"
 },
+"2026_14_LA_SF|Christian McCaffrey|rushing_yards|80|over": {
+"best": {
+"edge": 0.035,
+"fair": 0.235,
+"odds": 400,
+"t": "2026-12-13T20:26:05Z"
+},
+"first": {
+"edge": 0.035,
+"fair": 0.235,
+"odds": 400,
+"t": "2026-12-13T20:26:05Z"
+},
+"gid": "2026_14_LA_SF",
+"hrs_before": 1.0,
+"last": {
+"edge": 0.035,
+"fair": 0.235,
+"odds": 400,
+"t": "2026-12-13T20:26:05Z"
+},
+"line": 80,
+"open": true,
+"player": "Christian McCaffrey",
+"side": "over",
+"source": "live",
+"start": "2026-12-13T21:25:00Z",
+"stat": "rushing_yards"
+},
 "2026_14_LA_SF|Kaelon Black|rushing_yards|30|over": {
 "best": {
 "edge": 0.0461,
@@ -769,10 +798,10 @@
 "gid": "2026_14_LA_SF",
 "hrs_before": 22.0,
 "last": {
-"edge": 0.0251,
-"fair": 0.315,
+"edge": 0.0151,
+"fair": 0.305,
 "odds": 245,
-"t": "2026-12-13T19:26:02Z"
+"t": "2026-12-13T20:26:05Z"
 },
 "line": 30,
 "open": true,
@@ -888,7 +917,7 @@
 "edge": 0.0135,
 "fair": 0.535,
 "odds": -109,
-"t": "2026-12-13T19:26:02Z"
+"t": "2026-12-13T20:26:05Z"
 },
 "line": 175,
 "open": true,
