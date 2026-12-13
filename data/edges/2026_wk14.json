@@ -695,6 +695,35 @@
 "start": "2026-12-13T18:00:00Z",
 "stat": "rushing_yards"
 },
+"2026_14_LA_SF|Blake Corum|rushing_yards|80|under": {
+"best": {
+"edge": 0.0501,
+"fair": 0.585,
+"odds": -115,
+"t": "2026-12-13T18:26:07Z"
+},
+"first": {
+"edge": 0.0501,
+"fair": 0.585,
+"odds": -115,
+"t": "2026-12-13T18:26:07Z"
+},
+"gid": "2026_14_LA_SF",
+"hrs_before": 3.0,
+"last": {
+"edge": 0.0501,
+"fair": 0.585,
+"odds": -115,
+"t": "2026-12-13T18:26:07Z"
+},
+"line": 80,
+"open": true,
+"player": "Blake Corum",
+"side": "under",
+"source": "live",
+"start": "2026-12-13T21:25:00Z",
+"stat": "rushing_yards"
+},
 "2026_14_LA_SF|Christian McCaffrey|carries|16|under": {
 "best": {
 "edge": 0.045,
@@ -743,7 +772,7 @@
 "edge": 0.0251,
 "fair": 0.315,
 "odds": 245,
-"t": "2026-12-13T17:25:57Z"
+"t": "2026-12-13T18:26:07Z"
 },
 "line": 30,
 "open": true,
@@ -859,7 +888,7 @@
 "edge": 0.0135,
 "fair": 0.535,
 "odds": -109,
-"t": "2026-12-13T17:25:57Z"
+"t": "2026-12-13T18:26:07Z"
 },
 "line": 175,
 "open": true,
