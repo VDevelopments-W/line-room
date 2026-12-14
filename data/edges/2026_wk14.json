@@ -914,10 +914,10 @@
 "gid": "2026_14_PIT_JAX",
 "hrs_before": 96.8,
 "last": {
-"edge": 0.0281,
-"fair": 0.545,
-"odds": -107,
-"t": "2026-12-14T11:23:07Z"
+"edge": 0.0001,
+"fair": 0.535,
+"odds": -115,
+"t": "2026-12-14T18:25:54Z"
 },
 "line": 175,
 "open": true,
@@ -943,14 +943,43 @@
 "gid": "2026_14_PIT_JAX",
 "hrs_before": 13.9,
 "last": {
-"edge": 0.0341,
+"edge": 0.0146,
 "fair": 0.385,
-"odds": 185,
-"t": "2026-12-14T11:23:07Z"
+"odds": 170,
+"t": "2026-12-14T18:25:54Z"
 },
 "line": 200,
 "open": true,
 "player": "Mason Rudolph",
+"side": "over",
+"source": "live",
+"start": "2026-12-15T01:15:00Z",
+"stat": "passing_yards"
+},
+"2026_14_PIT_JAX|Trevor Lawrence|passing_yards|275|over": {
+"best": {
+"edge": 0.035,
+"fair": 0.235,
+"odds": 400,
+"t": "2026-12-14T18:25:54Z"
+},
+"first": {
+"edge": 0.035,
+"fair": 0.235,
+"odds": 400,
+"t": "2026-12-14T18:25:54Z"
+},
+"gid": "2026_14_PIT_JAX",
+"hrs_before": 6.8,
+"last": {
+"edge": 0.035,
+"fair": 0.235,
+"odds": 400,
+"t": "2026-12-14T18:25:54Z"
+},
+"line": 275,
+"open": true,
+"player": "Trevor Lawrence",
 "side": "over",
 "source": "live",
 "start": "2026-12-15T01:15:00Z",
