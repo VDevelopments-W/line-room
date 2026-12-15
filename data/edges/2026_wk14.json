@@ -898,6 +898,35 @@
 "start": "2026-12-13T18:00:00Z",
 "stat": "receptions"
 },
+"2026_14_PIT_JAX|Brian Thomas Jr.|receptions|2|under": {
+"best": {
+"edge": 0.0355,
+"fair": 0.585,
+"odds": -122,
+"t": "2026-12-15T00:26:08Z"
+},
+"first": {
+"edge": 0.0355,
+"fair": 0.585,
+"odds": -122,
+"t": "2026-12-15T00:26:08Z"
+},
+"gid": "2026_14_PIT_JAX",
+"hrs_before": 0.8,
+"last": {
+"edge": 0.0355,
+"fair": 0.585,
+"odds": -122,
+"t": "2026-12-15T00:26:08Z"
+},
+"line": 2,
+"open": true,
+"player": "Brian Thomas Jr.",
+"side": "under",
+"source": "live",
+"start": "2026-12-15T01:15:00Z",
+"stat": "receptions"
+},
 "2026_14_PIT_JAX|Mason Rudolph|passing_yards|175|over": {
 "best": {
 "edge": 0.0352,
@@ -914,10 +943,10 @@
 "gid": "2026_14_PIT_JAX",
 "hrs_before": 96.8,
 "last": {
-"edge": 0.0001,
+"edge": 0.0023,
 "fair": 0.535,
-"odds": -115,
-"t": "2026-12-14T18:25:54Z"
+"odds": -114,
+"t": "2026-12-15T00:26:08Z"
 },
 "line": 175,
 "open": true,
@@ -946,11 +975,40 @@
 "edge": 0.0146,
 "fair": 0.385,
 "odds": 170,
-"t": "2026-12-14T18:25:54Z"
+"t": "2026-12-15T00:26:08Z"
 },
 "line": 200,
 "open": true,
 "player": "Mason Rudolph",
+"side": "over",
+"source": "live",
+"start": "2026-12-15T01:15:00Z",
+"stat": "passing_yards"
+},
+"2026_14_PIT_JAX|Trevor Lawrence|passing_yards|250|over": {
+"best": {
+"edge": 0.032,
+"fair": 0.335,
+"odds": 230,
+"t": "2026-12-15T00:26:08Z"
+},
+"first": {
+"edge": 0.032,
+"fair": 0.335,
+"odds": 230,
+"t": "2026-12-15T00:26:08Z"
+},
+"gid": "2026_14_PIT_JAX",
+"hrs_before": 0.8,
+"last": {
+"edge": 0.032,
+"fair": 0.335,
+"odds": 230,
+"t": "2026-12-15T00:26:08Z"
+},
+"line": 250,
+"open": true,
+"player": "Trevor Lawrence",
 "side": "over",
 "source": "live",
 "start": "2026-12-15T01:15:00Z",
@@ -972,10 +1030,10 @@
 "gid": "2026_14_PIT_JAX",
 "hrs_before": 6.8,
 "last": {
-"edge": 0.035,
-"fair": 0.235,
-"odds": 400,
-"t": "2026-12-14T18:25:54Z"
+"edge": 0.0298,
+"fair": 0.215,
+"odds": 440,
+"t": "2026-12-15T00:26:08Z"
 },
 "line": 275,
 "open": true,
