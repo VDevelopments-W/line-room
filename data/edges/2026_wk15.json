@@ -1,1 +1,118 @@
-{}
+{
+"2026_15_CIN_CAR|Andrei Iosivas|receiving_yards|10|under": {
+"best": {
+"edge": 0.0946,
+"fair": 0.465,
+"odds": 170,
+"t": "2026-12-16T18:26:07Z"
+},
+"first": {
+"edge": 0.0946,
+"fair": 0.465,
+"odds": 170,
+"t": "2026-12-16T18:26:07Z"
+},
+"gid": "2026_15_CIN_CAR",
+"hrs_before": 95.6,
+"last": {
+"edge": 0.0946,
+"fair": 0.465,
+"odds": 170,
+"t": "2026-12-16T18:26:07Z"
+},
+"line": 10,
+"open": true,
+"player": "Andrei Iosivas",
+"side": "under",
+"source": "live",
+"start": "2026-12-20T18:00:00Z",
+"stat": "receiving_yards"
+},
+"2026_15_CIN_CAR|Bryce Young|passing_tds|2|under": {
+"best": {
+"edge": 0.0378,
+"fair": 0.43,
+"odds": 155,
+"t": "2026-12-16T18:26:07Z"
+},
+"first": {
+"edge": 0.0378,
+"fair": 0.43,
+"odds": 155,
+"t": "2026-12-16T18:26:07Z"
+},
+"gid": "2026_15_CIN_CAR",
+"hrs_before": 95.6,
+"last": {
+"edge": 0.0378,
+"fair": 0.43,
+"odds": 155,
+"t": "2026-12-16T18:26:07Z"
+},
+"line": 2,
+"open": true,
+"player": "Bryce Young",
+"side": "under",
+"source": "live",
+"start": "2026-12-20T18:00:00Z",
+"stat": "passing_tds"
+},
+"2026_15_SEA_PHI|Emanuel Wilson|rushing_yards|40|over": {
+"best": {
+"edge": 0.0446,
+"fair": 0.415,
+"odds": 170,
+"t": "2026-12-16T18:26:07Z"
+},
+"first": {
+"edge": 0.0446,
+"fair": 0.415,
+"odds": 170,
+"t": "2026-12-16T18:26:07Z"
+},
+"gid": "2026_15_SEA_PHI",
+"hrs_before": 75.6,
+"last": {
+"edge": 0.0446,
+"fair": 0.415,
+"odds": 170,
+"t": "2026-12-16T18:26:07Z"
+},
+"line": 40,
+"open": true,
+"player": "Emanuel Wilson",
+"side": "over",
+"source": "live",
+"start": "2026-12-19T22:00:00Z",
+"stat": "rushing_yards"
+},
+"2026_15_SF_LAC|Kaelon Black|rushing_yards|50|over": {
+"best": {
+"edge": 0.0327,
+"fair": 0.225,
+"odds": 420,
+"t": "2026-12-16T18:26:07Z"
+},
+"first": {
+"edge": 0.0327,
+"fair": 0.225,
+"odds": 420,
+"t": "2026-12-16T18:26:07Z"
+},
+"gid": "2026_15_SF_LAC",
+"hrs_before": 30.8,
+"last": {
+"edge": 0.0327,
+"fair": 0.225,
+"odds": 420,
+"t": "2026-12-16T18:26:07Z"
+},
+"line": 50,
+"open": true,
+"player": "Kaelon Black",
+"side": "over",
+"source": "live",
+"start": "2026-12-18T01:15:00Z",
+"stat": "rushing_yards"
+}
+}
