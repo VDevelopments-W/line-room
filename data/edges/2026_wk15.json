@@ -21,7 +21,7 @@
 "t": "2026-12-16T18:26:07Z"
 },
 "line": 10,
-"open": true,
+"open": false,
 "player": "Andrei Iosivas",
 "side": "under",
 "source": "live",
@@ -47,7 +47,7 @@
 "edge": 0.0378,
 "fair": 0.43,
 "odds": 155,
-"t": "2026-12-16T18:26:07Z"
+"t": "2026-12-16T20:55:47Z"
 },
 "line": 2,
 "open": true,
@@ -56,6 +56,35 @@
 "source": "live",
 "start": "2026-12-20T18:00:00Z",
 "stat": "passing_tds"
+},
+"2026_15_SEA_PHI|Emanuel Wilson|rushing_yards|30|over": {
+"best": {
+"edge": 0.0355,
+"fair": 0.585,
+"odds": -122,
+"t": "2026-12-16T20:55:47Z"
+},
+"first": {
+"edge": 0.0355,
+"fair": 0.585,
+"odds": -122,
+"t": "2026-12-16T20:55:47Z"
+},
+"gid": "2026_15_SEA_PHI",
+"hrs_before": 73.1,
+"last": {
+"edge": 0.0355,
+"fair": 0.585,
+"odds": -122,
+"t": "2026-12-16T20:55:47Z"
+},
+"line": 30,
+"open": true,
+"player": "Emanuel Wilson",
+"side": "over",
+"source": "live",
+"start": "2026-12-19T22:00:00Z",
+"stat": "rushing_yards"
 },
 "2026_15_SEA_PHI|Emanuel Wilson|rushing_yards|40|over": {
 "best": {
@@ -73,12 +102,41 @@
 "gid": "2026_15_SEA_PHI",
 "hrs_before": 75.6,
 "last": {
-"edge": 0.0446,
+"edge": 0.0376,
 "fair": 0.415,
-"odds": 170,
-"t": "2026-12-16T18:26:07Z"
+"odds": 165,
+"t": "2026-12-16T20:55:47Z"
 },
 "line": 40,
+"open": true,
+"player": "Emanuel Wilson",
+"side": "over",
+"source": "live",
+"start": "2026-12-19T22:00:00Z",
+"stat": "rushing_yards"
+},
+"2026_15_SEA_PHI|Emanuel Wilson|rushing_yards|50|over": {
+"best": {
+"edge": 0.0418,
+"fair": 0.295,
+"odds": 295,
+"t": "2026-12-16T20:55:47Z"
+},
+"first": {
+"edge": 0.0418,
+"fair": 0.295,
+"odds": 295,
+"t": "2026-12-16T20:55:47Z"
+},
+"gid": "2026_15_SEA_PHI",
+"hrs_before": 73.1,
+"last": {
+"edge": 0.0418,
+"fair": 0.295,
+"odds": 295,
+"t": "2026-12-16T20:55:47Z"
+},
+"line": 50,
 "open": true,
 "player": "Emanuel Wilson",
 "side": "over",
@@ -102,10 +160,10 @@
 "gid": "2026_15_SF_LAC",
 "hrs_before": 30.8,
 "last": {
-"edge": 0.0327,
-"fair": 0.225,
+"edge": 0.0227,
+"fair": 0.215,
 "odds": 420,
-"t": "2026-12-16T18:26:07Z"
+"t": "2026-12-16T20:55:47Z"
 },
 "line": 50,
 "open": true,
