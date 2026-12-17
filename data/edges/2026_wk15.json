@@ -30,10 +30,10 @@
 },
 "2026_15_CIN_CAR|Bryce Young|passing_tds|2|under": {
 "best": {
-"edge": 0.0378,
+"edge": 0.0454,
 "fair": 0.43,
-"odds": 155,
-"t": "2026-12-16T18:26:07Z"
+"odds": 160,
+"t": "2026-12-17T00:26:10Z"
 },
 "first": {
 "edge": 0.0378,
@@ -44,10 +44,10 @@
 "gid": "2026_15_CIN_CAR",
 "hrs_before": 95.6,
 "last": {
-"edge": 0.0378,
+"edge": 0.0454,
 "fair": 0.43,
-"odds": 155,
-"t": "2026-12-16T20:55:47Z"
+"odds": 160,
+"t": "2026-12-17T00:26:10Z"
 },
 "line": 2,
 "open": true,
@@ -73,13 +73,13 @@
 "gid": "2026_15_SEA_PHI",
 "hrs_before": 73.1,
 "last": {
-"edge": 0.0355,
-"fair": 0.585,
-"odds": -122,
-"t": "2026-12-16T20:55:47Z"
+"edge": -0.0476,
+"fair": 0.575,
+"odds": -165,
+"t": "2026-12-17T00:26:10Z"
 },
 "line": 30,
-"open": true,
+"open": false,
 "player": "Emanuel Wilson",
 "side": "over",
 "source": "live",
@@ -102,13 +102,13 @@
 "gid": "2026_15_SEA_PHI",
 "hrs_before": 75.6,
 "last": {
-"edge": 0.0376,
+"edge": -0.0395,
 "fair": 0.415,
-"odds": 165,
-"t": "2026-12-16T20:55:47Z"
+"odds": 120,
+"t": "2026-12-17T00:26:10Z"
 },
 "line": 40,
-"open": true,
+"open": false,
 "player": "Emanuel Wilson",
 "side": "over",
 "source": "live",
@@ -131,13 +131,13 @@
 "gid": "2026_15_SEA_PHI",
 "hrs_before": 73.1,
 "last": {
-"edge": 0.0418,
-"fair": 0.295,
-"odds": 295,
-"t": "2026-12-16T20:55:47Z"
+"edge": -0.0325,
+"fair": 0.285,
+"odds": 215,
+"t": "2026-12-17T00:26:10Z"
 },
 "line": 50,
-"open": true,
+"open": false,
 "player": "Emanuel Wilson",
 "side": "over",
 "source": "live",
@@ -160,10 +160,10 @@
 "gid": "2026_15_SF_LAC",
 "hrs_before": 30.8,
 "last": {
-"edge": 0.0227,
-"fair": 0.215,
+"edge": 0.0177,
+"fair": 0.21,
 "odds": 420,
-"t": "2026-12-16T20:55:47Z"
+"t": "2026-12-17T00:26:10Z"
 },
 "line": 50,
 "open": true,
