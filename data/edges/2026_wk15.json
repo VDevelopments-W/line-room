@@ -73,10 +73,10 @@
 "gid": "2026_15_CIN_CAR",
 "hrs_before": 86.2,
 "last": {
-"edge": 0.0327,
-"fair": 0.725,
+"edge": 0.0277,
+"fair": 0.72,
 "odds": -225,
-"t": "2026-12-17T03:47:36Z"
+"t": "2026-12-17T10:40:39Z"
 },
 "line": 3,
 "open": true,
@@ -85,6 +85,35 @@
 "source": "live",
 "start": "2026-12-20T18:00:00Z",
 "stat": "passing_tds"
+},
+"2026_15_DAL_LA|Tutu Atwell|receiving_yards|20|under": {
+"best": {
+"edge": 0.0399,
+"fair": 0.505,
+"odds": 115,
+"t": "2026-12-17T10:40:39Z"
+},
+"first": {
+"edge": 0.0399,
+"fair": 0.505,
+"odds": 115,
+"t": "2026-12-17T10:40:39Z"
+},
+"gid": "2026_15_DAL_LA",
+"hrs_before": 82.7,
+"last": {
+"edge": 0.0399,
+"fair": 0.505,
+"odds": 115,
+"t": "2026-12-17T10:40:39Z"
+},
+"line": 20,
+"open": true,
+"player": "Tutu Atwell",
+"side": "under",
+"source": "live",
+"start": "2026-12-20T21:25:00Z",
+"stat": "receiving_yards"
 },
 "2026_15_NE_KC|Emmett Johnson|receiving_yards|20|over": {
 "best": {
@@ -105,7 +134,7 @@
 "edge": 0.0423,
 "fair": 0.35,
 "odds": 225,
-"t": "2026-12-17T03:47:36Z"
+"t": "2026-12-17T10:40:39Z"
 },
 "line": 20,
 "open": true,
@@ -131,10 +160,10 @@
 "gid": "2026_15_SEA_PHI",
 "hrs_before": 73.1,
 "last": {
-"edge": -0.0576,
-"fair": 0.565,
+"edge": -0.0526,
+"fair": 0.57,
 "odds": -165,
-"t": "2026-12-17T03:47:36Z"
+"t": "2026-12-17T10:40:39Z"
 },
 "line": 30,
 "open": false,
@@ -163,7 +192,7 @@
 "edge": -0.0395,
 "fair": 0.415,
 "odds": 120,
-"t": "2026-12-17T03:47:36Z"
+"t": "2026-12-17T10:40:39Z"
 },
 "line": 40,
 "open": false,
@@ -189,10 +218,10 @@
 "gid": "2026_15_SEA_PHI",
 "hrs_before": 73.1,
 "last": {
-"edge": -0.0325,
-"fair": 0.285,
+"edge": -0.0225,
+"fair": 0.295,
 "odds": 215,
-"t": "2026-12-17T03:47:36Z"
+"t": "2026-12-17T10:40:39Z"
 },
 "line": 50,
 "open": false,
@@ -200,6 +229,35 @@
 "side": "over",
 "source": "live",
 "start": "2026-12-19T22:00:00Z",
+"stat": "rushing_yards"
+},
+"2026_15_SF_LAC|Kaelon Black|rushing_yards|40|over": {
+"best": {
+"edge": 0.0317,
+"fair": 0.365,
+"odds": 200,
+"t": "2026-12-17T10:40:39Z"
+},
+"first": {
+"edge": 0.0317,
+"fair": 0.365,
+"odds": 200,
+"t": "2026-12-17T10:40:39Z"
+},
+"gid": "2026_15_SF_LAC",
+"hrs_before": 14.6,
+"last": {
+"edge": 0.0317,
+"fair": 0.365,
+"odds": 200,
+"t": "2026-12-17T10:40:39Z"
+},
+"line": 40,
+"open": true,
+"player": "Kaelon Black",
+"side": "over",
+"source": "live",
+"start": "2026-12-18T01:15:00Z",
 "stat": "rushing_yards"
 },
 "2026_15_SF_LAC|Kaelon Black|rushing_yards|50|over": {
@@ -218,10 +276,10 @@
 "gid": "2026_15_SF_LAC",
 "hrs_before": 30.8,
 "last": {
-"edge": 0.0227,
-"fair": 0.215,
+"edge": 0.0327,
+"fair": 0.225,
 "odds": 420,
-"t": "2026-12-17T03:47:36Z"
+"t": "2026-12-17T10:40:39Z"
 },
 "line": 50,
 "open": true,
@@ -233,10 +291,10 @@
 },
 "2026_15_SF_LAC|Keenan Allen|receptions|4|over": {
 "best": {
-"edge": 0.0318,
-"fair": 0.435,
+"edge": 0.0418,
+"fair": 0.445,
 "odds": 148,
-"t": "2026-12-17T03:47:36Z"
+"t": "2026-12-17T10:40:39Z"
 },
 "first": {
 "edge": 0.0318,
@@ -247,14 +305,101 @@
 "gid": "2026_15_SF_LAC",
 "hrs_before": 21.5,
 "last": {
-"edge": 0.0318,
-"fair": 0.435,
+"edge": 0.0418,
+"fair": 0.445,
 "odds": 148,
-"t": "2026-12-17T03:47:36Z"
+"t": "2026-12-17T10:40:39Z"
 },
 "line": 4,
 "open": true,
 "player": "Keenan Allen",
+"side": "over",
+"source": "live",
+"start": "2026-12-18T01:15:00Z",
+"stat": "receptions"
+},
+"2026_15_SF_LAC|Keenan Allen|receptions|5|over": {
+"best": {
+"edge": 0.0347,
+"fair": 0.27,
+"odds": 325,
+"t": "2026-12-17T10:40:39Z"
+},
+"first": {
+"edge": 0.0347,
+"fair": 0.27,
+"odds": 325,
+"t": "2026-12-17T10:40:39Z"
+},
+"gid": "2026_15_SF_LAC",
+"hrs_before": 14.6,
+"last": {
+"edge": 0.0347,
+"fair": 0.27,
+"odds": 325,
+"t": "2026-12-17T10:40:39Z"
+},
+"line": 5,
+"open": true,
+"player": "Keenan Allen",
+"side": "over",
+"source": "live",
+"start": "2026-12-18T01:15:00Z",
+"stat": "receptions"
+},
+"2026_15_SF_LAC|Quentin Johnston|receptions|4|over": {
+"best": {
+"edge": 0.0378,
+"fair": 0.385,
+"odds": 188,
+"t": "2026-12-17T10:40:39Z"
+},
+"first": {
+"edge": 0.0378,
+"fair": 0.385,
+"odds": 188,
+"t": "2026-12-17T10:40:39Z"
+},
+"gid": "2026_15_SF_LAC",
+"hrs_before": 14.6,
+"last": {
+"edge": 0.0378,
+"fair": 0.385,
+"odds": 188,
+"t": "2026-12-17T10:40:39Z"
+},
+"line": 4,
+"open": true,
+"player": "Quentin Johnston",
+"side": "over",
+"source": "live",
+"start": "2026-12-18T01:15:00Z",
+"stat": "receptions"
+},
+"2026_15_SF_LAC|Quentin Johnston|receptions|5|over": {
+"best": {
+"edge": 0.0363,
+"fair": 0.225,
+"odds": 430,
+"t": "2026-12-17T10:40:39Z"
+},
+"first": {
+"edge": 0.0363,
+"fair": 0.225,
+"odds": 430,
+"t": "2026-12-17T10:40:39Z"
+},
+"gid": "2026_15_SF_LAC",
+"hrs_before": 14.6,
+"last": {
+"edge": 0.0363,
+"fair": 0.225,
+"odds": 430,
+"t": "2026-12-17T10:40:39Z"
+},
+"line": 5,
+"open": true,
+"player": "Quentin Johnston",
 "side": "over",
 "source": "live",
 "start": "2026-12-18T01:15:00Z",
