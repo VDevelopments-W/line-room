@@ -44,13 +44,13 @@
 "gid": "2026_15_CIN_CAR",
 "hrs_before": 95.6,
 "last": {
-"edge": 0.0454,
-"fair": 0.43,
-"odds": 160,
-"t": "2026-12-17T00:26:10Z"
+"edge": 0.0278,
+"fair": 0.42,
+"odds": 155,
+"t": "2026-12-17T16:59:40Z"
 },
 "line": 2,
-"open": false,
+"open": true,
 "player": "Bryce Young",
 "side": "under",
 "source": "live",
@@ -79,12 +79,99 @@
 "t": "2026-12-17T10:40:39Z"
 },
 "line": 3,
-"open": true,
+"open": false,
 "player": "Bryce Young",
 "side": "under",
 "source": "live",
 "start": "2026-12-20T18:00:00Z",
 "stat": "passing_tds"
+},
+"2026_15_CIN_CAR|Jonathon Brooks|receiving_yards|20|over": {
+"best": {
+"edge": 0.0319,
+"fair": 0.18,
+"odds": 575,
+"t": "2026-12-17T16:59:40Z"
+},
+"first": {
+"edge": 0.0319,
+"fair": 0.18,
+"odds": 575,
+"t": "2026-12-17T16:59:40Z"
+},
+"gid": "2026_15_CIN_CAR",
+"hrs_before": 73.0,
+"last": {
+"edge": 0.0319,
+"fair": 0.18,
+"odds": 575,
+"t": "2026-12-17T16:59:40Z"
+},
+"line": 20,
+"open": true,
+"player": "Jonathon Brooks",
+"side": "over",
+"source": "live",
+"start": "2026-12-20T18:00:00Z",
+"stat": "receiving_yards"
+},
+"2026_15_DAL_LA|Matthew Stafford|passing_yards|250|over": {
+"best": {
+"edge": 0.0346,
+"fair": 0.405,
+"odds": 170,
+"t": "2026-12-17T16:59:40Z"
+},
+"first": {
+"edge": 0.0346,
+"fair": 0.405,
+"odds": 170,
+"t": "2026-12-17T16:59:40Z"
+},
+"gid": "2026_15_DAL_LA",
+"hrs_before": 76.4,
+"last": {
+"edge": 0.0346,
+"fair": 0.405,
+"odds": 170,
+"t": "2026-12-17T16:59:40Z"
+},
+"line": 250,
+"open": true,
+"player": "Matthew Stafford",
+"side": "over",
+"source": "live",
+"start": "2026-12-20T21:25:00Z",
+"stat": "passing_yards"
+},
+"2026_15_DAL_LA|Matthew Stafford|passing_yards|300|over": {
+"best": {
+"edge": 0.0312,
+"fair": 0.185,
+"odds": 550,
+"t": "2026-12-17T16:59:40Z"
+},
+"first": {
+"edge": 0.0312,
+"fair": 0.185,
+"odds": 550,
+"t": "2026-12-17T16:59:40Z"
+},
+"gid": "2026_15_DAL_LA",
+"hrs_before": 76.4,
+"last": {
+"edge": 0.0312,
+"fair": 0.185,
+"odds": 550,
+"t": "2026-12-17T16:59:40Z"
+},
+"line": 300,
+"open": true,
+"player": "Matthew Stafford",
+"side": "over",
+"source": "live",
+"start": "2026-12-20T21:25:00Z",
+"stat": "passing_yards"
 },
 "2026_15_DAL_LA|Tutu Atwell|receiving_yards|20|under": {
 "best": {
@@ -108,12 +195,41 @@
 "t": "2026-12-17T10:40:39Z"
 },
 "line": 20,
-"open": true,
+"open": false,
 "player": "Tutu Atwell",
 "side": "under",
 "source": "live",
 "start": "2026-12-20T21:25:00Z",
 "stat": "receiving_yards"
+},
+"2026_15_IND_TEN|Tony Pollard|rushing_yards|100|over": {
+"best": {
+"edge": 0.0318,
+"fair": 0.285,
+"odds": 295,
+"t": "2026-12-17T16:59:40Z"
+},
+"first": {
+"edge": 0.0318,
+"fair": 0.285,
+"odds": 295,
+"t": "2026-12-17T16:59:40Z"
+},
+"gid": "2026_15_IND_TEN",
+"hrs_before": 73.0,
+"last": {
+"edge": 0.0318,
+"fair": 0.285,
+"odds": 295,
+"t": "2026-12-17T16:59:40Z"
+},
+"line": 100,
+"open": true,
+"player": "Tony Pollard",
+"side": "over",
+"source": "live",
+"start": "2026-12-20T18:00:00Z",
+"stat": "rushing_yards"
 },
 "2026_15_NE_KC|Emmett Johnson|receiving_yards|20|over": {
 "best": {
@@ -137,7 +253,7 @@
 "t": "2026-12-17T10:40:39Z"
 },
 "line": 20,
-"open": true,
+"open": false,
 "player": "Emmett Johnson",
 "side": "over",
 "source": "live",
@@ -160,10 +276,10 @@
 "gid": "2026_15_SEA_PHI",
 "hrs_before": 73.1,
 "last": {
-"edge": -0.0526,
+"edge": -0.0026,
 "fair": 0.57,
-"odds": -165,
-"t": "2026-12-17T10:40:39Z"
+"odds": -134,
+"t": "2026-12-17T16:59:40Z"
 },
 "line": 30,
 "open": false,
@@ -189,13 +305,13 @@
 "gid": "2026_15_SEA_PHI",
 "hrs_before": 75.6,
 "last": {
-"edge": -0.0395,
+"edge": 0.0118,
 "fair": 0.415,
-"odds": 120,
-"t": "2026-12-17T10:40:39Z"
+"odds": 148,
+"t": "2026-12-17T16:59:40Z"
 },
 "line": 40,
-"open": false,
+"open": true,
 "player": "Emanuel Wilson",
 "side": "over",
 "source": "live",
@@ -218,18 +334,47 @@
 "gid": "2026_15_SEA_PHI",
 "hrs_before": 73.1,
 "last": {
-"edge": -0.0225,
+"edge": 0.021,
 "fair": 0.295,
-"odds": 215,
-"t": "2026-12-17T10:40:39Z"
+"odds": 265,
+"t": "2026-12-17T16:59:40Z"
 },
 "line": 50,
-"open": false,
+"open": true,
 "player": "Emanuel Wilson",
 "side": "over",
 "source": "live",
 "start": "2026-12-19T22:00:00Z",
 "stat": "rushing_yards"
+},
+"2026_15_SEA_PHI|Zach Charbonnet|receiving_yards|30|over": {
+"best": {
+"edge": 0.0371,
+"fair": 0.18,
+"odds": 600,
+"t": "2026-12-17T16:59:40Z"
+},
+"first": {
+"edge": 0.0371,
+"fair": 0.18,
+"odds": 600,
+"t": "2026-12-17T16:59:40Z"
+},
+"gid": "2026_15_SEA_PHI",
+"hrs_before": 53.0,
+"last": {
+"edge": 0.0371,
+"fair": 0.18,
+"odds": 600,
+"t": "2026-12-17T16:59:40Z"
+},
+"line": 30,
+"open": true,
+"player": "Zach Charbonnet",
+"side": "over",
+"source": "live",
+"start": "2026-12-19T22:00:00Z",
+"stat": "receiving_yards"
 },
 "2026_15_SF_LAC|Kaelon Black|rushing_yards|40|over": {
 "best": {
@@ -247,10 +392,10 @@
 "gid": "2026_15_SF_LAC",
 "hrs_before": 14.6,
 "last": {
-"edge": 0.0317,
-"fair": 0.365,
-"odds": 200,
-"t": "2026-12-17T10:40:39Z"
+"edge": 0.0241,
+"fair": 0.375,
+"odds": 185,
+"t": "2026-12-17T16:59:40Z"
 },
 "line": 40,
 "open": true,
@@ -262,10 +407,10 @@
 },
 "2026_15_SF_LAC|Kaelon Black|rushing_yards|50|over": {
 "best": {
-"edge": 0.0327,
-"fair": 0.225,
-"odds": 420,
-"t": "2026-12-16T18:26:07Z"
+"edge": 0.0409,
+"fair": 0.245,
+"odds": 390,
+"t": "2026-12-17T16:59:40Z"
 },
 "first": {
 "edge": 0.0327,
@@ -276,10 +421,10 @@
 "gid": "2026_15_SF_LAC",
 "hrs_before": 30.8,
 "last": {
-"edge": 0.0327,
-"fair": 0.225,
-"odds": 420,
-"t": "2026-12-17T10:40:39Z"
+"edge": 0.0409,
+"fair": 0.245,
+"odds": 390,
+"t": "2026-12-17T16:59:40Z"
 },
 "line": 50,
 "open": true,
@@ -305,13 +450,13 @@
 "gid": "2026_15_SF_LAC",
 "hrs_before": 21.5,
 "last": {
-"edge": 0.0418,
-"fair": 0.445,
-"odds": 148,
-"t": "2026-12-17T10:40:39Z"
+"edge": -0.0037,
+"fair": 0.455,
+"odds": 118,
+"t": "2026-12-17T16:59:40Z"
 },
 "line": 4,
-"open": true,
+"open": false,
 "player": "Keenan Allen",
 "side": "over",
 "source": "live",
@@ -334,10 +479,10 @@
 "gid": "2026_15_SF_LAC",
 "hrs_before": 14.6,
 "last": {
-"edge": 0.0347,
-"fair": 0.27,
-"odds": 325,
-"t": "2026-12-17T10:40:39Z"
+"edge": 0.0072,
+"fair": 0.285,
+"odds": 260,
+"t": "2026-12-17T16:59:40Z"
 },
 "line": 5,
 "open": true,
@@ -363,13 +508,13 @@
 "gid": "2026_15_SF_LAC",
 "hrs_before": 14.6,
 "last": {
-"edge": 0.0378,
-"fair": 0.385,
-"odds": 188,
-"t": "2026-12-17T10:40:39Z"
+"edge": -0.0342,
+"fair": 0.395,
+"odds": 133,
+"t": "2026-12-17T16:59:40Z"
 },
 "line": 4,
-"open": true,
+"open": false,
 "player": "Quentin Johnston",
 "side": "over",
 "source": "live",
@@ -392,13 +537,13 @@
 "gid": "2026_15_SF_LAC",
 "hrs_before": 14.6,
 "last": {
-"edge": 0.0363,
-"fair": 0.225,
-"odds": 430,
-"t": "2026-12-17T10:40:39Z"
+"edge": -0.0214,
+"fair": 0.235,
+"odds": 290,
+"t": "2026-12-17T16:59:40Z"
 },
 "line": 5,
-"open": true,
+"open": false,
 "player": "Quentin Johnston",
 "side": "over",
 "source": "live",
