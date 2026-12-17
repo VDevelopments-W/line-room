@@ -50,12 +50,70 @@
 "t": "2026-12-17T00:26:10Z"
 },
 "line": 2,
+"open": false,
+"player": "Bryce Young",
+"side": "under",
+"source": "live",
+"start": "2026-12-20T18:00:00Z",
+"stat": "passing_tds"
+},
+"2026_15_CIN_CAR|Bryce Young|passing_tds|3|under": {
+"best": {
+"edge": 0.0327,
+"fair": 0.725,
+"odds": -225,
+"t": "2026-12-17T03:47:36Z"
+},
+"first": {
+"edge": 0.0327,
+"fair": 0.725,
+"odds": -225,
+"t": "2026-12-17T03:47:36Z"
+},
+"gid": "2026_15_CIN_CAR",
+"hrs_before": 86.2,
+"last": {
+"edge": 0.0327,
+"fair": 0.725,
+"odds": -225,
+"t": "2026-12-17T03:47:36Z"
+},
+"line": 3,
 "open": true,
 "player": "Bryce Young",
 "side": "under",
 "source": "live",
 "start": "2026-12-20T18:00:00Z",
 "stat": "passing_tds"
+},
+"2026_15_NE_KC|Emmett Johnson|receiving_yards|20|over": {
+"best": {
+"edge": 0.0423,
+"fair": 0.35,
+"odds": 225,
+"t": "2026-12-17T03:47:36Z"
+},
+"first": {
+"edge": 0.0423,
+"fair": 0.35,
+"odds": 225,
+"t": "2026-12-17T03:47:36Z"
+},
+"gid": "2026_15_NE_KC",
+"hrs_before": 117.5,
+"last": {
+"edge": 0.0423,
+"fair": 0.35,
+"odds": 225,
+"t": "2026-12-17T03:47:36Z"
+},
+"line": 20,
+"open": true,
+"player": "Emmett Johnson",
+"side": "over",
+"source": "live",
+"start": "2026-12-22T01:15:00Z",
+"stat": "receiving_yards"
 },
 "2026_15_SEA_PHI|Emanuel Wilson|rushing_yards|30|over": {
 "best": {
@@ -73,10 +131,10 @@
 "gid": "2026_15_SEA_PHI",
 "hrs_before": 73.1,
 "last": {
-"edge": -0.0476,
-"fair": 0.575,
+"edge": -0.0576,
+"fair": 0.565,
 "odds": -165,
-"t": "2026-12-17T00:26:10Z"
+"t": "2026-12-17T03:47:36Z"
 },
 "line": 30,
 "open": false,
@@ -105,7 +163,7 @@
 "edge": -0.0395,
 "fair": 0.415,
 "odds": 120,
-"t": "2026-12-17T00:26:10Z"
+"t": "2026-12-17T03:47:36Z"
 },
 "line": 40,
 "open": false,
@@ -134,7 +192,7 @@
 "edge": -0.0325,
 "fair": 0.285,
 "odds": 215,
-"t": "2026-12-17T00:26:10Z"
+"t": "2026-12-17T03:47:36Z"
 },
 "line": 50,
 "open": false,
@@ -160,10 +218,10 @@
 "gid": "2026_15_SF_LAC",
 "hrs_before": 30.8,
 "last": {
-"edge": 0.0177,
-"fair": 0.21,
+"edge": 0.0227,
+"fair": 0.215,
 "odds": 420,
-"t": "2026-12-17T00:26:10Z"
+"t": "2026-12-17T03:47:36Z"
 },
 "line": 50,
 "open": true,
@@ -172,5 +230,34 @@
 "source": "live",
 "start": "2026-12-18T01:15:00Z",
 "stat": "rushing_yards"
+},
+"2026_15_SF_LAC|Keenan Allen|receptions|4|over": {
+"best": {
+"edge": 0.0318,
+"fair": 0.435,
+"odds": 148,
+"t": "2026-12-17T03:47:36Z"
+},
+"first": {
+"edge": 0.0318,
+"fair": 0.435,
+"odds": 148,
+"t": "2026-12-17T03:47:36Z"
+},
+"gid": "2026_15_SF_LAC",
+"hrs_before": 21.5,
+"last": {
+"edge": 0.0318,
+"fair": 0.435,
+"odds": 148,
+"t": "2026-12-17T03:47:36Z"
+},
+"line": 4,
+"open": true,
+"player": "Keenan Allen",
+"side": "over",
+"source": "live",
+"start": "2026-12-18T01:15:00Z",
+"stat": "receptions"
 }
 }
