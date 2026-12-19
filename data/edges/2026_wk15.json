@@ -21,7 +21,7 @@
 "t": "2026-12-19T00:35:15Z"
 },
 "line": 20,
-"open": true,
+"open": false,
 "player": "Bijan Robinson",
 "side": "under",
 "source": "live",
@@ -73,10 +73,10 @@
 "gid": "2026_15_BAL_PIT",
 "hrs_before": 45.0,
 "last": {
-"edge": 0.0246,
-"fair": 0.51,
+"edge": 0.0196,
+"fair": 0.505,
 "odds": 106,
-"t": "2026-12-19T00:35:15Z"
+"t": "2026-12-19T05:46:10Z"
 },
 "line": 2,
 "open": true,
@@ -108,7 +108,7 @@
 "t": "2026-12-19T00:35:15Z"
 },
 "line": 10,
-"open": true,
+"open": false,
 "player": "Jacoby Brissett",
 "side": "over",
 "source": "live",
@@ -131,10 +131,10 @@
 "gid": "2026_15_BAL_PIT",
 "hrs_before": 71.6,
 "last": {
-"edge": -0.0024,
-"fair": 0.17,
+"edge": -0.0074,
+"fair": 0.165,
 "odds": 480,
-"t": "2026-12-19T00:35:15Z"
+"t": "2026-12-19T05:46:10Z"
 },
 "line": 20,
 "open": false,
@@ -189,10 +189,10 @@
 "gid": "2026_15_BAL_PIT",
 "hrs_before": 41.4,
 "last": {
-"edge": 0.0317,
-"fair": 0.24,
+"edge": 0.0117,
+"fair": 0.22,
 "odds": 380,
-"t": "2026-12-19T00:35:15Z"
+"t": "2026-12-19T05:46:10Z"
 },
 "line": 50,
 "open": true,
@@ -230,6 +230,64 @@
 "source": "live",
 "start": "2026-12-20T18:00:00Z",
 "stat": "rushing_yards"
+},
+"2026_15_CHI_BUF|Kalif Raymond|receptions|4|under": {
+"best": {
+"edge": 0.0334,
+"fair": 0.615,
+"odds": -139,
+"t": "2026-12-19T05:46:10Z"
+},
+"first": {
+"edge": 0.0334,
+"fair": 0.615,
+"odds": -139,
+"t": "2026-12-19T05:46:10Z"
+},
+"gid": "2026_15_CHI_BUF",
+"hrs_before": 19.6,
+"last": {
+"edge": 0.0334,
+"fair": 0.615,
+"odds": -139,
+"t": "2026-12-19T05:46:10Z"
+},
+"line": 4,
+"open": true,
+"player": "Kalif Raymond",
+"side": "under",
+"source": "live",
+"start": "2026-12-20T01:20:00Z",
+"stat": "receptions"
+},
+"2026_15_CHI_BUF|Khalil Shakir|receptions|5|over": {
+"best": {
+"edge": 0.0306,
+"fair": 0.475,
+"odds": 125,
+"t": "2026-12-19T05:46:10Z"
+},
+"first": {
+"edge": 0.0306,
+"fair": 0.475,
+"odds": 125,
+"t": "2026-12-19T05:46:10Z"
+},
+"gid": "2026_15_CHI_BUF",
+"hrs_before": 19.6,
+"last": {
+"edge": 0.0306,
+"fair": 0.475,
+"odds": 125,
+"t": "2026-12-19T05:46:10Z"
+},
+"line": 5,
+"open": true,
+"player": "Khalil Shakir",
+"side": "over",
+"source": "live",
+"start": "2026-12-20T01:20:00Z",
+"stat": "receptions"
 },
 "2026_15_CHI_BUF|Kyle Monangai|carries|11|under": {
 "best": {
@@ -308,7 +366,7 @@
 "edge": 0.01,
 "fair": 0.41,
 "odds": 150,
-"t": "2026-12-19T00:35:15Z"
+"t": "2026-12-19T05:46:10Z"
 },
 "line": 2,
 "open": true,
@@ -392,10 +450,10 @@
 "gid": "2026_15_CIN_CAR",
 "hrs_before": 49.2,
 "last": {
-"edge": 0.0273,
+"edge": 0.032,
 "fair": 0.335,
-"odds": 225,
-"t": "2026-12-19T00:35:15Z"
+"odds": 230,
+"t": "2026-12-19T05:46:10Z"
 },
 "line": 40,
 "open": true,
@@ -407,10 +465,10 @@
 },
 "2026_15_CIN_CAR|Chase Brown|receiving_yards|50|over": {
 "best": {
-"edge": 0.0514,
+"edge": 0.0561,
 "fair": 0.23,
-"odds": 460,
-"t": "2026-12-18T21:01:48Z"
+"odds": 475,
+"t": "2026-12-19T05:46:10Z"
 },
 "first": {
 "edge": 0.0326,
@@ -421,10 +479,10 @@
 "gid": "2026_15_CIN_CAR",
 "hrs_before": 65.8,
 "last": {
-"edge": 0.0414,
-"fair": 0.22,
-"odds": 460,
-"t": "2026-12-19T00:35:15Z"
+"edge": 0.0561,
+"fair": 0.23,
+"odds": 475,
+"t": "2026-12-19T05:46:10Z"
 },
 "line": 50,
 "open": true,
@@ -450,10 +508,10 @@
 "gid": "2026_15_CIN_CAR",
 "hrs_before": 65.8,
 "last": {
-"edge": 0.0247,
-"fair": 0.13,
+"edge": 0.0447,
+"fair": 0.15,
 "odds": 850,
-"t": "2026-12-19T00:35:15Z"
+"t": "2026-12-19T05:46:10Z"
 },
 "line": 60,
 "open": true,
@@ -482,7 +540,7 @@
 "edge": -0.0083,
 "fair": 0.2,
 "odds": 380,
-"t": "2026-12-19T00:35:15Z"
+"t": "2026-12-19T05:46:10Z"
 },
 "line": 40,
 "open": false,
@@ -540,7 +598,7 @@
 "edge": 0.0461,
 "fair": 0.21,
 "odds": 510,
-"t": "2026-12-19T00:35:15Z"
+"t": "2026-12-19T05:46:10Z"
 },
 "line": 20,
 "open": true,
@@ -595,10 +653,10 @@
 "gid": "2026_15_CIN_CAR",
 "hrs_before": 47.6,
 "last": {
-"edge": 0.0183,
-"fair": 0.49,
+"edge": 0.0033,
+"fair": 0.475,
 "odds": 112,
-"t": "2026-12-19T00:35:15Z"
+"t": "2026-12-19T05:46:10Z"
 },
 "line": 20,
 "open": true,
@@ -624,10 +682,10 @@
 "gid": "2026_15_CIN_CAR",
 "hrs_before": 54.8,
 "last": {
-"edge": 0.016,
-"fair": 0.585,
+"edge": 0.021,
+"fair": 0.59,
 "odds": -132,
-"t": "2026-12-19T00:35:15Z"
+"t": "2026-12-19T05:46:10Z"
 },
 "line": 6,
 "open": true,
@@ -653,10 +711,10 @@
 "gid": "2026_15_CLE_NYG",
 "hrs_before": 69.0,
 "last": {
-"edge": 0.0104,
-"fair": 0.395,
+"edge": 0.0054,
+"fair": 0.39,
 "odds": 160,
-"t": "2026-12-19T00:35:15Z"
+"t": "2026-12-19T05:46:10Z"
 },
 "line": 10,
 "open": true,
@@ -685,7 +743,7 @@
 "edge": 0.0114,
 "fair": 0.19,
 "odds": 460,
-"t": "2026-12-19T00:35:15Z"
+"t": "2026-12-19T05:46:10Z"
 },
 "line": 20,
 "open": true,
@@ -711,10 +769,10 @@
 "gid": "2026_15_DAL_LA",
 "hrs_before": 72.4,
 "last": {
-"edge": 0.0175,
-"fair": 0.565,
+"edge": 0.0125,
+"fair": 0.56,
 "odds": -121,
-"t": "2026-12-19T00:35:15Z"
+"t": "2026-12-19T05:46:10Z"
 },
 "line": 30,
 "open": true,
@@ -743,7 +801,7 @@
 "edge": -0.0152,
 "fair": 0.405,
 "odds": 138,
-"t": "2026-12-19T00:35:15Z"
+"t": "2026-12-19T05:46:10Z"
 },
 "line": 250,
 "open": false,
@@ -772,7 +830,7 @@
 "edge": -0.0018,
 "fair": 0.18,
 "odds": 450,
-"t": "2026-12-19T00:35:15Z"
+"t": "2026-12-19T05:46:10Z"
 },
 "line": 300,
 "open": false,
@@ -827,10 +885,10 @@
 "gid": "2026_15_DEN_LV",
 "hrs_before": 51.0,
 "last": {
-"edge": -0.0109,
-"fair": 0.6,
+"edge": -0.0159,
+"fair": 0.595,
 "odds": -157,
-"t": "2026-12-19T00:35:15Z"
+"t": "2026-12-19T05:46:10Z"
 },
 "line": 3,
 "open": false,
@@ -859,7 +917,7 @@
 "edge": 0.05,
 "fair": 0.175,
 "odds": 700,
-"t": "2026-12-19T00:35:15Z"
+"t": "2026-12-19T05:46:10Z"
 },
 "line": 3,
 "open": true,
@@ -885,10 +943,10 @@
 "gid": "2026_15_DET_MIN",
 "hrs_before": 48.9,
 "last": {
-"edge": 0.0347,
+"edge": 0.0103,
 "fair": 0.27,
-"odds": 325,
-"t": "2026-12-19T00:35:15Z"
+"odds": 285,
+"t": "2026-12-19T05:46:10Z"
 },
 "line": 40,
 "open": true,
@@ -972,10 +1030,10 @@
 "gid": "2026_15_IND_TEN",
 "hrs_before": 73.0,
 "last": {
-"edge": -0.0075,
+"edge": -0.0229,
 "fair": 0.305,
-"odds": 220,
-"t": "2026-12-19T00:35:15Z"
+"odds": 205,
+"t": "2026-12-19T05:46:10Z"
 },
 "line": 100,
 "open": false,
@@ -1001,10 +1059,10 @@
 "gid": "2026_15_IND_TEN",
 "hrs_before": 65.6,
 "last": {
-"edge": -0.0081,
+"edge": -0.0063,
 "fair": 0.57,
-"odds": -137,
-"t": "2026-12-19T00:35:15Z"
+"odds": -136,
+"t": "2026-12-19T05:46:10Z"
 },
 "line": 5,
 "open": false,
@@ -1013,6 +1071,35 @@
 "source": "live",
 "start": "2026-12-20T18:00:00Z",
 "stat": "receptions"
+},
+"2026_15_JAX_HOU|Bhayshul Tuten|receiving_yards|20|over": {
+"best": {
+"edge": 0.0333,
+"fair": 0.3,
+"odds": 275,
+"t": "2026-12-19T05:46:10Z"
+},
+"first": {
+"edge": 0.0333,
+"fair": 0.3,
+"odds": 275,
+"t": "2026-12-19T05:46:10Z"
+},
+"gid": "2026_15_JAX_HOU",
+"hrs_before": 36.2,
+"last": {
+"edge": 0.0333,
+"fair": 0.3,
+"odds": 275,
+"t": "2026-12-19T05:46:10Z"
+},
+"line": 20,
+"open": true,
+"player": "Bhayshul Tuten",
+"side": "over",
+"source": "live",
+"start": "2026-12-20T18:00:00Z",
+"stat": "receiving_yards"
 },
 "2026_15_JAX_HOU|Josh Cameron|receptions|2|under": {
 "best": {
@@ -1033,11 +1120,40 @@
 "edge": 0.0137,
 "fair": 0.555,
 "odds": -118,
-"t": "2026-12-19T00:35:15Z"
+"t": "2026-12-19T05:46:10Z"
 },
 "line": 2,
 "open": true,
 "player": "Josh Cameron",
+"side": "under",
+"source": "live",
+"start": "2026-12-20T18:00:00Z",
+"stat": "receptions"
+},
+"2026_15_MIA_GB|Jonnu Smith|receptions|2|under": {
+"best": {
+"edge": 0.0314,
+"fair": 0.47,
+"odds": 128,
+"t": "2026-12-19T05:46:10Z"
+},
+"first": {
+"edge": 0.0314,
+"fair": 0.47,
+"odds": 128,
+"t": "2026-12-19T05:46:10Z"
+},
+"gid": "2026_15_MIA_GB",
+"hrs_before": 36.2,
+"last": {
+"edge": 0.0314,
+"fair": 0.47,
+"odds": 128,
+"t": "2026-12-19T05:46:10Z"
+},
+"line": 2,
+"open": true,
+"player": "Jonnu Smith",
 "side": "under",
 "source": "live",
 "start": "2026-12-20T18:00:00Z",
@@ -1059,13 +1175,13 @@
 "gid": "2026_15_MIA_GB",
 "hrs_before": 41.6,
 "last": {
-"edge": 0.0537,
-"fair": 0.595,
-"odds": -118,
-"t": "2026-12-19T00:35:15Z"
+"edge": -0.0285,
+"fair": 0.56,
+"odds": -143,
+"t": "2026-12-19T05:46:10Z"
 },
 "line": 18,
-"open": true,
+"open": false,
 "player": "Josh Jacobs",
 "side": "over",
 "source": "live",
@@ -1088,10 +1204,10 @@
 "gid": "2026_15_MIA_GB",
 "hrs_before": 69.0,
 "last": {
-"edge": -0.11,
-"fair": 0.69,
-"odds": -400,
-"t": "2026-12-19T00:35:15Z"
+"edge": -0.0333,
+"fair": 0.7,
+"odds": -275,
+"t": "2026-12-19T05:46:10Z"
 },
 "line": 50,
 "open": false,
@@ -1117,10 +1233,10 @@
 "gid": "2026_15_MIA_GB",
 "hrs_before": 69.0,
 "last": {
-"edge": -0.1025,
+"edge": -0.0168,
 "fair": 0.58,
-"odds": -215,
-"t": "2026-12-19T00:35:15Z"
+"odds": -148,
+"t": "2026-12-19T05:46:10Z"
 },
 "line": 60,
 "open": false,
@@ -1146,13 +1262,13 @@
 "gid": "2026_15_MIA_GB",
 "hrs_before": 69.0,
 "last": {
-"edge": -0.0895,
-"fair": 0.46,
-"odds": -122,
-"t": "2026-12-19T00:35:15Z"
+"edge": 0.0042,
+"fair": 0.465,
+"odds": 117,
+"t": "2026-12-19T05:46:10Z"
 },
 "line": 70,
-"open": false,
+"open": true,
 "player": "Josh Jacobs",
 "side": "over",
 "source": "live",
@@ -1175,13 +1291,13 @@
 "gid": "2026_15_MIA_GB",
 "hrs_before": 41.6,
 "last": {
-"edge": 0.0052,
-"fair": 0.515,
-"odds": -104,
-"t": "2026-12-19T00:35:15Z"
+"edge": -0.0375,
+"fair": 0.51,
+"odds": -121,
+"t": "2026-12-19T05:46:10Z"
 },
 "line": 6,
-"open": true,
+"open": false,
 "player": "Matthew Golden",
 "side": "under",
 "source": "live",
@@ -1207,7 +1323,7 @@
 "edge": 0.0475,
 "fair": 0.365,
 "odds": 215,
-"t": "2026-12-19T00:35:15Z"
+"t": "2026-12-19T05:46:10Z"
 },
 "line": 20,
 "open": true,
@@ -1233,10 +1349,10 @@
 "gid": "2026_15_NO_TB",
 "hrs_before": 45.0,
 "last": {
-"edge": 0.028,
+"edge": 0.0107,
 "fair": 0.725,
-"odds": -230,
-"t": "2026-12-19T00:35:15Z"
+"odds": -250,
+"t": "2026-12-19T05:46:10Z"
 },
 "line": 10,
 "open": true,
@@ -1262,10 +1378,10 @@
 "gid": "2026_15_NO_TB",
 "hrs_before": 41.6,
 "last": {
-"edge": 0.0358,
-"fair": 0.465,
-"odds": 133,
-"t": "2026-12-19T00:35:15Z"
+"edge": 0.0156,
+"fair": 0.46,
+"odds": 125,
+"t": "2026-12-19T05:46:10Z"
 },
 "line": 20,
 "open": true,
@@ -1291,10 +1407,10 @@
 "gid": "2026_15_NYJ_ARI",
 "hrs_before": 48.1,
 "last": {
-"edge": 0.03,
-"fair": 0.53,
+"edge": 0.025,
+"fair": 0.525,
 "odds": 100,
-"t": "2026-12-19T00:35:15Z"
+"t": "2026-12-19T05:46:10Z"
 },
 "line": 3,
 "open": true,
@@ -1320,13 +1436,13 @@
 "gid": "2026_15_NYJ_ARI",
 "hrs_before": 52.3,
 "last": {
-"edge": 0.0152,
-"fair": 0.45,
+"edge": -0.0098,
+"fair": 0.425,
 "odds": 130,
-"t": "2026-12-19T00:35:15Z"
+"t": "2026-12-19T05:46:10Z"
 },
 "line": 5,
-"open": true,
+"open": false,
 "player": "Harrison Wallace III",
 "side": "over",
 "source": "live",
@@ -1349,13 +1465,13 @@
 "gid": "2026_15_NYJ_ARI",
 "hrs_before": 52.3,
 "last": {
-"edge": 0.0193,
-"fair": 0.305,
-"odds": 250,
-"t": "2026-12-19T00:35:15Z"
+"edge": -0.0049,
+"fair": 0.285,
+"odds": 245,
+"t": "2026-12-19T05:46:10Z"
 },
 "line": 6,
-"open": true,
+"open": false,
 "player": "Harrison Wallace III",
 "side": "over",
 "source": "live",
@@ -1378,10 +1494,10 @@
 "gid": "2026_15_NYJ_ARI",
 "hrs_before": 52.3,
 "last": {
-"edge": 0.0292,
-"fair": 0.49,
-"odds": 117,
-"t": "2026-12-19T00:35:15Z"
+"edge": 0.022,
+"fair": 0.485,
+"odds": 116,
+"t": "2026-12-19T05:46:10Z"
 },
 "line": 10,
 "open": true,
@@ -1436,10 +1552,10 @@
 "gid": "2026_15_SEA_PHI",
 "hrs_before": 29.2,
 "last": {
-"edge": 0.0258,
+"edge": 0.0383,
 "fair": 0.455,
-"odds": 133,
-"t": "2026-12-19T00:35:15Z"
+"odds": 140,
+"t": "2026-12-19T05:46:10Z"
 },
 "line": 2,
 "open": true,
@@ -1494,10 +1610,10 @@
 "gid": "2026_15_SEA_PHI",
 "hrs_before": 73.1,
 "last": {
-"edge": -0.0105,
-"fair": 0.615,
-"odds": -167,
-"t": "2026-12-19T00:35:15Z"
+"edge": -0.0317,
+"fair": 0.635,
+"odds": -200,
+"t": "2026-12-19T05:46:10Z"
 },
 "line": 30,
 "open": false,
@@ -1523,10 +1639,10 @@
 "gid": "2026_15_SEA_PHI",
 "hrs_before": 75.6,
 "last": {
-"edge": -0.0095,
-"fair": 0.445,
-"odds": 120,
-"t": "2026-12-19T00:35:15Z"
+"edge": -0.0052,
+"fair": 0.485,
+"odds": 104,
+"t": "2026-12-19T05:46:10Z"
 },
 "line": 40,
 "open": false,
@@ -1552,10 +1668,10 @@
 "gid": "2026_15_SEA_PHI",
 "hrs_before": 73.1,
 "last": {
-"edge": 0.0275,
-"fair": 0.345,
-"odds": 215,
-"t": "2026-12-19T00:35:15Z"
+"edge": 0.0041,
+"fair": 0.355,
+"odds": 185,
+"t": "2026-12-19T05:46:10Z"
 },
 "line": 50,
 "open": true,
@@ -1581,10 +1697,10 @@
 "gid": "2026_15_SEA_PHI",
 "hrs_before": 29.2,
 "last": {
-"edge": 0.0376,
-"fair": 0.255,
-"odds": 360,
-"t": "2026-12-19T00:35:15Z"
+"edge": 0.0211,
+"fair": 0.265,
+"odds": 310,
+"t": "2026-12-19T05:46:10Z"
 },
 "line": 60,
 "open": true,
@@ -1610,10 +1726,10 @@
 "gid": "2026_15_SEA_PHI",
 "hrs_before": 29.2,
 "last": {
-"edge": 0.0212,
+"edge": 0.0026,
 "fair": 0.175,
-"odds": 550,
-"t": "2026-12-19T00:35:15Z"
+"odds": 480,
+"t": "2026-12-19T05:46:10Z"
 },
 "line": 70,
 "open": true,
@@ -1645,7 +1761,7 @@
 "t": "2026-12-19T00:35:15Z"
 },
 "line": 8,
-"open": true,
+"open": false,
 "player": "Jaxon Smith-Njigba",
 "side": "under",
 "source": "live",
@@ -1697,10 +1813,10 @@
 "gid": "2026_15_SEA_PHI",
 "hrs_before": 49.0,
 "last": {
-"edge": 0.0264,
+"edge": 0.0166,
 "fair": 0.465,
-"odds": 128,
-"t": "2026-12-19T00:35:15Z"
+"odds": 123,
+"t": "2026-12-19T05:46:10Z"
 },
 "line": 4,
 "open": true,
@@ -1739,6 +1855,35 @@
 "start": "2026-12-19T22:00:00Z",
 "stat": "receiving_yards"
 },
+"2026_15_SEA_PHI|Rashid Shaheed|receptions|3|over": {
+"best": {
+"edge": 0.0547,
+"fair": 0.29,
+"odds": 325,
+"t": "2026-12-19T05:46:10Z"
+},
+"first": {
+"edge": 0.0547,
+"fair": 0.29,
+"odds": 325,
+"t": "2026-12-19T05:46:10Z"
+},
+"gid": "2026_15_SEA_PHI",
+"hrs_before": 16.2,
+"last": {
+"edge": 0.0547,
+"fair": 0.29,
+"odds": 325,
+"t": "2026-12-19T05:46:10Z"
+},
+"line": 3,
+"open": true,
+"player": "Rashid Shaheed",
+"side": "over",
+"source": "live",
+"start": "2026-12-19T22:00:00Z",
+"stat": "receptions"
+},
 "2026_15_SEA_PHI|Zach Charbonnet|receiving_yards|30|over": {
 "best": {
 "edge": 0.0371,
@@ -1755,13 +1900,13 @@
 "gid": "2026_15_SEA_PHI",
 "hrs_before": 53.0,
 "last": {
-"edge": 0.0169,
-"fair": 0.165,
-"odds": 575,
-"t": "2026-12-19T00:35:15Z"
+"edge": -0.005,
+"fair": 0.155,
+"odds": 525,
+"t": "2026-12-19T05:46:10Z"
 },
 "line": 30,
-"open": true,
+"open": false,
 "player": "Zach Charbonnet",
 "side": "over",
 "source": "live",
@@ -1790,7 +1935,7 @@
 "t": "2026-12-19T00:35:15Z"
 },
 "line": 75,
-"open": true,
+"open": false,
 "player": "Zach Charbonnet",
 "side": "under",
 "source": "live",
@@ -1813,10 +1958,10 @@
 "gid": "2026_15_SEA_PHI",
 "hrs_before": 29.2,
 "last": {
-"edge": 0.0328,
+"edge": 0.0277,
 "fair": 0.255,
-"odds": 350,
-"t": "2026-12-19T00:35:15Z"
+"odds": 340,
+"t": "2026-12-19T05:46:10Z"
 },
 "line": 3,
 "open": true,
