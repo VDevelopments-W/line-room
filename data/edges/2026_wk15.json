@@ -1845,7 +1845,7 @@
 "edge": 0.0121,
 "fair": 0.155,
 "odds": 600,
-"t": "2026-12-20T20:25:53Z"
+"t": "2026-12-20T21:25:46Z"
 },
 "line": 3,
 "open": true,
@@ -1874,7 +1874,7 @@
 "edge": -0.0276,
 "fair": 0.545,
 "odds": -134,
-"t": "2026-12-20T20:25:53Z"
+"t": "2026-12-20T21:25:46Z"
 },
 "line": 20,
 "open": false,
@@ -1900,10 +1900,10 @@
 "gid": "2026_15_DET_MIN",
 "hrs_before": 48.9,
 "last": {
-"edge": 0.0083,
-"fair": 0.29,
+"edge": 0.0183,
+"fair": 0.3,
 "odds": 255,
-"t": "2026-12-20T20:25:53Z"
+"t": "2026-12-20T21:25:46Z"
 },
 "line": 40,
 "open": true,
@@ -1929,13 +1929,13 @@
 "gid": "2026_15_DET_MIN",
 "hrs_before": 7.9,
 "last": {
-"edge": 0.0043,
-"fair": 0.29,
+"edge": -0.0007,
+"fair": 0.285,
 "odds": 250,
-"t": "2026-12-20T20:25:53Z"
+"t": "2026-12-20T21:25:46Z"
 },
 "line": 5,
-"open": true,
+"open": false,
 "player": "Jordan Addison",
 "side": "over",
 "source": "live",
@@ -1961,7 +1961,7 @@
 "edge": 0.035,
 "fair": 0.285,
 "odds": 300,
-"t": "2026-12-20T20:25:53Z"
+"t": "2026-12-20T21:25:46Z"
 },
 "line": 120,
 "open": true,
@@ -2715,7 +2715,7 @@
 "edge": -0.0224,
 "fair": 0.355,
 "odds": 165,
-"t": "2026-12-20T19:26:03Z"
+"t": "2026-12-20T21:25:46Z"
 },
 "line": 20,
 "open": false,
@@ -2724,6 +2724,35 @@
 "source": "live",
 "start": "2026-12-22T01:15:00Z",
 "stat": "receiving_yards"
+},
+"2026_15_NE_KC|Emmett Johnson|receptions|2|under": {
+"best": {
+"edge": 0.034,
+"fair": 0.465,
+"odds": 132,
+"t": "2026-12-20T21:25:46Z"
+},
+"first": {
+"edge": 0.034,
+"fair": 0.465,
+"odds": 132,
+"t": "2026-12-20T21:25:46Z"
+},
+"gid": "2026_15_NE_KC",
+"hrs_before": 27.8,
+"last": {
+"edge": 0.034,
+"fair": 0.465,
+"odds": 132,
+"t": "2026-12-20T21:25:46Z"
+},
+"line": 2,
+"open": true,
+"player": "Emmett Johnson",
+"side": "under",
+"source": "live",
+"start": "2026-12-22T01:15:00Z",
+"stat": "receptions"
 },
 "2026_15_NE_KC|Rhamondre Stevenson|carries|14|under": {
 "best": {
@@ -2744,7 +2773,7 @@
 "edge": 0.0148,
 "fair": 0.505,
 "odds": 104,
-"t": "2026-12-20T20:25:53Z"
+"t": "2026-12-20T21:25:46Z"
 },
 "line": 14,
 "open": true,
@@ -2773,10 +2802,10 @@
 "edge": 0.0379,
 "fair": 0.395,
 "odds": 180,
-"t": "2026-12-20T19:26:03Z"
+"t": "2026-12-20T21:25:46Z"
 },
 "line": 60,
-"open": false,
+"open": true,
 "player": "Rhamondre Stevenson",
 "side": "over",
 "source": "live",
@@ -2802,7 +2831,7 @@
 "edge": 0.0204,
 "fair": 0.535,
 "odds": -106,
-"t": "2026-12-20T20:25:53Z"
+"t": "2026-12-20T21:25:46Z"
 },
 "line": 3,
 "open": true,
