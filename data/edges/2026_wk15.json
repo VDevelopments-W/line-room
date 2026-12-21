@@ -2770,10 +2770,10 @@
 "gid": "2026_15_NE_KC",
 "hrs_before": 117.5,
 "last": {
-"edge": -0.0196,
-"fair": 0.365,
-"odds": 160,
-"t": "2026-12-21T10:00:32Z"
+"edge": -0.0024,
+"fair": 0.375,
+"odds": 165,
+"t": "2026-12-21T18:26:11Z"
 },
 "line": 20,
 "open": false,
@@ -2799,18 +2799,76 @@
 "gid": "2026_15_NE_KC",
 "hrs_before": 27.8,
 "last": {
-"edge": -0.0034,
-"fair": 0.445,
-"odds": 123,
-"t": "2026-12-21T10:00:32Z"
+"edge": 0.0005,
+"fair": 0.455,
+"odds": 120,
+"t": "2026-12-21T18:26:11Z"
 },
 "line": 2,
-"open": false,
+"open": true,
 "player": "Emmett Johnson",
 "side": "under",
 "source": "live",
 "start": "2026-12-22T01:15:00Z",
 "stat": "receptions"
+},
+"2026_15_NE_KC|Emmett Johnson|rushing_yards|20|over": {
+"best": {
+"edge": 0.0491,
+"fair": 0.4,
+"odds": 185,
+"t": "2026-12-21T18:26:11Z"
+},
+"first": {
+"edge": 0.0491,
+"fair": 0.4,
+"odds": 185,
+"t": "2026-12-21T18:26:11Z"
+},
+"gid": "2026_15_NE_KC",
+"hrs_before": 6.8,
+"last": {
+"edge": 0.0491,
+"fair": 0.4,
+"odds": 185,
+"t": "2026-12-21T18:26:11Z"
+},
+"line": 20,
+"open": true,
+"player": "Emmett Johnson",
+"side": "over",
+"source": "live",
+"start": "2026-12-22T01:15:00Z",
+"stat": "rushing_yards"
+},
+"2026_15_NE_KC|Emmett Johnson|rushing_yards|30|over": {
+"best": {
+"edge": 0.0582,
+"fair": 0.24,
+"odds": 450,
+"t": "2026-12-21T18:26:11Z"
+},
+"first": {
+"edge": 0.0582,
+"fair": 0.24,
+"odds": 450,
+"t": "2026-12-21T18:26:11Z"
+},
+"gid": "2026_15_NE_KC",
+"hrs_before": 6.8,
+"last": {
+"edge": 0.0582,
+"fair": 0.24,
+"odds": 450,
+"t": "2026-12-21T18:26:11Z"
+},
+"line": 30,
+"open": true,
+"player": "Emmett Johnson",
+"side": "over",
+"source": "live",
+"start": "2026-12-22T01:15:00Z",
+"stat": "rushing_yards"
 },
 "2026_15_NE_KC|Kenneth Walker III|rushing_yards|90|over": {
 "best": {
@@ -2828,10 +2886,10 @@
 "gid": "2026_15_NE_KC",
 "hrs_before": 24.8,
 "last": {
-"edge": 0.0266,
-"fair": 0.475,
-"odds": 123,
-"t": "2026-12-21T10:00:32Z"
+"edge": 0.0133,
+"fair": 0.485,
+"odds": 112,
+"t": "2026-12-21T18:26:11Z"
 },
 "line": 90,
 "open": true,
@@ -2857,10 +2915,10 @@
 "gid": "2026_15_NE_KC",
 "hrs_before": 25.8,
 "last": {
-"edge": 0.0221,
-"fair": 0.665,
-"odds": -180,
-"t": "2026-12-21T10:00:32Z"
+"edge": 0.0146,
+"fair": 0.66,
+"odds": -182,
+"t": "2026-12-21T18:26:11Z"
 },
 "line": 4,
 "open": true,
@@ -2915,13 +2973,13 @@
 "gid": "2026_15_NE_KC",
 "hrs_before": 29.8,
 "last": {
-"edge": -0.005,
-"fair": 0.395,
-"odds": 150,
-"t": "2026-12-21T10:00:32Z"
+"edge": 0.0128,
+"fair": 0.405,
+"odds": 155,
+"t": "2026-12-21T18:26:11Z"
 },
 "line": 60,
-"open": false,
+"open": true,
 "player": "Rhamondre Stevenson",
 "side": "over",
 "source": "live",
@@ -2944,10 +3002,10 @@
 "gid": "2026_15_NE_KC",
 "hrs_before": 30.5,
 "last": {
-"edge": 0.0104,
+"edge": 0.0058,
 "fair": 0.525,
-"odds": -106,
-"t": "2026-12-21T10:00:32Z"
+"odds": -108,
+"t": "2026-12-21T18:26:11Z"
 },
 "line": 3,
 "open": true,
