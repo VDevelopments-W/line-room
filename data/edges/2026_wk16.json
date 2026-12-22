@@ -1,0 +1,263 @@
+{
+"2026_16_BUF_DEN|Khalil Shakir|receiving_yards|60|over": {
+"best": {
+"edge": 0.03,
+"fair": 0.43,
+"odds": 150,
+"t": "2026-12-22T21:15:08Z"
+},
+"first": {
+"edge": 0.03,
+"fair": 0.43,
+"odds": 150,
+"t": "2026-12-22T21:15:08Z"
+},
+"gid": "2026_16_BUF_DEN",
+"hrs_before": 72.2,
+"last": {
+"edge": 0.03,
+"fair": 0.43,
+"odds": 150,
+"t": "2026-12-22T21:15:08Z"
+},
+"line": 60,
+"open": true,
+"player": "Khalil Shakir",
+"side": "over",
+"source": "live",
+"start": "2026-12-25T21:30:00Z",
+"stat": "receiving_yards"
+},
+"2026_16_CIN_IND|Jack Endries|receiving_yards|20|over": {
+"best": {
+"edge": 0.0428,
+"fair": 0.265,
+"odds": 350,
+"t": "2026-12-22T21:15:08Z"
+},
+"first": {
+"edge": 0.0428,
+"fair": 0.265,
+"odds": 350,
+"t": "2026-12-22T21:15:08Z"
+},
+"gid": "2026_16_CIN_IND",
+"hrs_before": 96.2,
+"last": {
+"edge": 0.0428,
+"fair": 0.265,
+"odds": 350,
+"t": "2026-12-22T21:15:08Z"
+},
+"line": 20,
+"open": true,
+"player": "Jack Endries",
+"side": "over",
+"source": "live",
+"start": "2026-12-26T21:30:00Z",
+"stat": "receiving_yards"
+},
+"2026_16_GB_CHI|Kyle Monangai|rushing_yards|60|over": {
+"best": {
+"edge": 0.0343,
+"fair": 0.32,
+"odds": 250,
+"t": "2026-12-22T21:15:08Z"
+},
+"first": {
+"edge": 0.0343,
+"fair": 0.32,
+"odds": 250,
+"t": "2026-12-22T21:15:08Z"
+},
+"gid": "2026_16_GB_CHI",
+"hrs_before": 68.7,
+"last": {
+"edge": 0.0343,
+"fair": 0.32,
+"odds": 250,
+"t": "2026-12-22T21:15:08Z"
+},
+"line": 60,
+"open": true,
+"player": "Kyle Monangai",
+"side": "over",
+"source": "live",
+"start": "2026-12-25T18:00:00Z",
+"stat": "rushing_yards"
+},
+"2026_16_GB_CHI|Savion Williams|receiving_yards|30|over": {
+"best": {
+"edge": 0.0363,
+"fair": 0.495,
+"odds": 118,
+"t": "2026-12-22T21:15:08Z"
+},
+"first": {
+"edge": 0.0363,
+"fair": 0.495,
+"odds": 118,
+"t": "2026-12-22T21:15:08Z"
+},
+"gid": "2026_16_GB_CHI",
+"hrs_before": 68.7,
+"last": {
+"edge": 0.0363,
+"fair": 0.495,
+"odds": 118,
+"t": "2026-12-22T21:15:08Z"
+},
+"line": 30,
+"open": true,
+"player": "Savion Williams",
+"side": "over",
+"source": "live",
+"start": "2026-12-25T18:00:00Z",
+"stat": "receiving_yards"
+},
+"2026_16_GB_CHI|Savion Williams|receiving_yards|50|over": {
+"best": {
+"edge": 0.0348,
+"fair": 0.22,
+"odds": 440,
+"t": "2026-12-22T21:15:08Z"
+},
+"first": {
+"edge": 0.0348,
+"fair": 0.22,
+"odds": 440,
+"t": "2026-12-22T21:15:08Z"
+},
+"gid": "2026_16_GB_CHI",
+"hrs_before": 68.7,
+"last": {
+"edge": 0.0348,
+"fair": 0.22,
+"odds": 440,
+"t": "2026-12-22T21:15:08Z"
+},
+"line": 50,
+"open": true,
+"player": "Savion Williams",
+"side": "over",
+"source": "live",
+"start": "2026-12-25T18:00:00Z",
+"stat": "receiving_yards"
+},
+"2026_16_HOU_PHI|Jawhar Jordan|rushing_yards|50|over": {
+"best": {
+"edge": 0.0351,
+"fair": 0.265,
+"odds": 335,
+"t": "2026-12-22T21:15:08Z"
+},
+"first": {
+"edge": 0.0351,
+"fair": 0.265,
+"odds": 335,
+"t": "2026-12-22T21:15:08Z"
+},
+"gid": "2026_16_HOU_PHI",
+"hrs_before": 52.0,
+"last": {
+"edge": 0.0351,
+"fair": 0.265,
+"odds": 335,
+"t": "2026-12-22T21:15:08Z"
+},
+"line": 50,
+"open": true,
+"player": "Jawhar Jordan",
+"side": "over",
+"source": "live",
+"start": "2026-12-25T01:15:00Z",
+"stat": "rushing_yards"
+},
+"2026_16_HOU_PHI|Marvin Harrison Jr.|receptions|3|under": {
+"best": {
+"edge": 0.0342,
+"fair": 0.495,
+"odds": 117,
+"t": "2026-12-22T21:15:08Z"
+},
+"first": {
+"edge": 0.0342,
+"fair": 0.495,
+"odds": 117,
+"t": "2026-12-22T21:15:08Z"
+},
+"gid": "2026_16_HOU_PHI",
+"hrs_before": 52.0,
+"last": {
+"edge": 0.0342,
+"fair": 0.495,
+"odds": 117,
+"t": "2026-12-22T21:15:08Z"
+},
+"line": 3,
+"open": true,
+"player": "Marvin Harrison Jr.",
+"side": "under",
+"source": "live",
+"start": "2026-12-25T01:15:00Z",
+"stat": "receptions"
+},
+"2026_16_HOU_PHI|Nico Collins|receptions|5|under": {
+"best": {
+"edge": 0.0716,
+"fair": 0.52,
+"odds": 123,
+"t": "2026-12-22T21:15:08Z"
+},
+"first": {
+"edge": 0.0716,
+"fair": 0.52,
+"odds": 123,
+"t": "2026-12-22T21:15:08Z"
+},
+"gid": "2026_16_HOU_PHI",
+"hrs_before": 52.0,
+"last": {
+"edge": 0.0716,
+"fair": 0.52,
+"odds": 123,
+"t": "2026-12-22T21:15:08Z"
+},
+"line": 5,
+"open": true,
+"player": "Nico Collins",
+"side": "under",
+"source": "live",
+"start": "2026-12-25T01:15:00Z",
+"stat": "receptions"
+},
+"2026_16_HOU_PHI|Woody Marks|rushing_yards|50|over": {
+"best": {
+"edge": 0.0333,
+"fair": 0.315,
+"odds": 255,
+"t": "2026-12-22T21:15:08Z"
+},
+"first": {
+"edge": 0.0333,
+"fair": 0.315,
+"odds": 255,
+"t": "2026-12-22T21:15:08Z"
+},
+"gid": "2026_16_HOU_PHI",
+"hrs_before": 52.0,
+"last": {
+"edge": 0.0333,
+"fair": 0.315,
+"odds": 255,
+"t": "2026-12-22T21:15:08Z"
+},
+"line": 50,
+"open": true,
+"player": "Woody Marks",
+"side": "over",
+"source": "live",
+"start": "2026-12-25T01:15:00Z",
+"stat": "rushing_yards"
+}
+}
