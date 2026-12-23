@@ -15,10 +15,10 @@
 "gid": "2026_16_BUF_DEN",
 "hrs_before": 72.2,
 "last": {
-"edge": 0.03,
-"fair": 0.43,
+"edge": 0.025,
+"fair": 0.425,
 "odds": 150,
-"t": "2026-12-22T21:15:08Z"
+"t": "2026-12-23T01:30:49Z"
 },
 "line": 60,
 "open": true,
@@ -26,6 +26,64 @@
 "side": "over",
 "source": "live",
 "start": "2026-12-25T21:30:00Z",
+"stat": "receiving_yards"
+},
+"2026_16_CAR_PIT|Michael Pittman Jr.|receiving_yards|20|over": {
+"best": {
+"edge": 0.0627,
+"fair": 0.29,
+"odds": 340,
+"t": "2026-12-23T01:30:49Z"
+},
+"first": {
+"edge": 0.0627,
+"fair": 0.29,
+"odds": 340,
+"t": "2026-12-23T01:30:49Z"
+},
+"gid": "2026_16_CAR_PIT",
+"hrs_before": 112.5,
+"last": {
+"edge": 0.0627,
+"fair": 0.29,
+"odds": 340,
+"t": "2026-12-23T01:30:49Z"
+},
+"line": 20,
+"open": true,
+"player": "Michael Pittman Jr.",
+"side": "over",
+"source": "live",
+"start": "2026-12-27T18:00:00Z",
+"stat": "receiving_yards"
+},
+"2026_16_CIN_IND|Andrei Iosivas|receiving_yards|30|over": {
+"best": {
+"edge": 0.0362,
+"fair": 0.19,
+"odds": 550,
+"t": "2026-12-23T01:30:49Z"
+},
+"first": {
+"edge": 0.0362,
+"fair": 0.19,
+"odds": 550,
+"t": "2026-12-23T01:30:49Z"
+},
+"gid": "2026_16_CIN_IND",
+"hrs_before": 92.0,
+"last": {
+"edge": 0.0362,
+"fair": 0.19,
+"odds": 550,
+"t": "2026-12-23T01:30:49Z"
+},
+"line": 30,
+"open": true,
+"player": "Andrei Iosivas",
+"side": "over",
+"source": "live",
+"start": "2026-12-26T21:30:00Z",
 "stat": "receiving_yards"
 },
 "2026_16_CIN_IND|Jack Endries|receiving_yards|20|over": {
@@ -44,10 +102,10 @@
 "gid": "2026_16_CIN_IND",
 "hrs_before": 96.2,
 "last": {
-"edge": 0.0428,
-"fair": 0.265,
-"odds": 350,
-"t": "2026-12-22T21:15:08Z"
+"edge": 0.0397,
+"fair": 0.275,
+"odds": 325,
+"t": "2026-12-23T01:30:49Z"
 },
 "line": 20,
 "open": true,
@@ -56,6 +114,93 @@
 "source": "live",
 "start": "2026-12-26T21:30:00Z",
 "stat": "receiving_yards"
+},
+"2026_16_CIN_IND|Jack Endries|receiving_yards|30|over": {
+"best": {
+"edge": 0.045,
+"fair": 0.145,
+"odds": 900,
+"t": "2026-12-23T01:30:49Z"
+},
+"first": {
+"edge": 0.045,
+"fair": 0.145,
+"odds": 900,
+"t": "2026-12-23T01:30:49Z"
+},
+"gid": "2026_16_CIN_IND",
+"hrs_before": 92.0,
+"last": {
+"edge": 0.045,
+"fair": 0.145,
+"odds": 900,
+"t": "2026-12-23T01:30:49Z"
+},
+"line": 30,
+"open": true,
+"player": "Jack Endries",
+"side": "over",
+"source": "live",
+"start": "2026-12-26T21:30:00Z",
+"stat": "receiving_yards"
+},
+"2026_16_CIN_IND|Joe Burrow|passing_yards|300|over": {
+"best": {
+"edge": 0.0314,
+"fair": 0.47,
+"odds": 128,
+"t": "2026-12-23T01:30:49Z"
+},
+"first": {
+"edge": 0.0314,
+"fair": 0.47,
+"odds": 128,
+"t": "2026-12-23T01:30:49Z"
+},
+"gid": "2026_16_CIN_IND",
+"hrs_before": 92.0,
+"last": {
+"edge": 0.0314,
+"fair": 0.47,
+"odds": 128,
+"t": "2026-12-23T01:30:49Z"
+},
+"line": 300,
+"open": true,
+"player": "Joe Burrow",
+"side": "over",
+"source": "live",
+"start": "2026-12-26T21:30:00Z",
+"stat": "passing_yards"
+},
+"2026_16_GB_CHI|D'Andre Swift|receptions|3|over": {
+"best": {
+"edge": 0.0348,
+"fair": 0.455,
+"odds": 138,
+"t": "2026-12-23T01:30:49Z"
+},
+"first": {
+"edge": 0.0348,
+"fair": 0.455,
+"odds": 138,
+"t": "2026-12-23T01:30:49Z"
+},
+"gid": "2026_16_GB_CHI",
+"hrs_before": 64.5,
+"last": {
+"edge": 0.0348,
+"fair": 0.455,
+"odds": 138,
+"t": "2026-12-23T01:30:49Z"
+},
+"line": 3,
+"open": true,
+"player": "D'Andre Swift",
+"side": "over",
+"source": "live",
+"start": "2026-12-25T18:00:00Z",
+"stat": "receptions"
 },
 "2026_16_GB_CHI|Kyle Monangai|rushing_yards|60|over": {
 "best": {
@@ -76,7 +221,7 @@
 "edge": 0.0343,
 "fair": 0.32,
 "odds": 250,
-"t": "2026-12-22T21:15:08Z"
+"t": "2026-12-23T01:30:49Z"
 },
 "line": 60,
 "open": true,
@@ -102,10 +247,10 @@
 "gid": "2026_16_GB_CHI",
 "hrs_before": 68.7,
 "last": {
-"edge": 0.0363,
-"fair": 0.495,
-"odds": 118,
-"t": "2026-12-22T21:15:08Z"
+"edge": 0.0002,
+"fair": 0.51,
+"odds": -104,
+"t": "2026-12-23T01:30:49Z"
 },
 "line": 30,
 "open": true,
@@ -131,10 +276,10 @@
 "gid": "2026_16_GB_CHI",
 "hrs_before": 68.7,
 "last": {
-"edge": 0.0348,
-"fair": 0.22,
-"odds": 440,
-"t": "2026-12-22T21:15:08Z"
+"edge": 0.0028,
+"fair": 0.225,
+"odds": 350,
+"t": "2026-12-23T01:30:49Z"
 },
 "line": 50,
 "open": true,
@@ -163,7 +308,7 @@
 "edge": 0.0351,
 "fair": 0.265,
 "odds": 335,
-"t": "2026-12-22T21:15:08Z"
+"t": "2026-12-23T01:30:49Z"
 },
 "line": 50,
 "open": true,
@@ -175,10 +320,10 @@
 },
 "2026_16_HOU_PHI|Marvin Harrison Jr.|receptions|3|under": {
 "best": {
-"edge": 0.0342,
-"fair": 0.495,
+"edge": 0.0392,
+"fair": 0.5,
 "odds": 117,
-"t": "2026-12-22T21:15:08Z"
+"t": "2026-12-23T01:30:49Z"
 },
 "first": {
 "edge": 0.0342,
@@ -189,10 +334,10 @@
 "gid": "2026_16_HOU_PHI",
 "hrs_before": 52.0,
 "last": {
-"edge": 0.0342,
-"fair": 0.495,
+"edge": 0.0392,
+"fair": 0.5,
 "odds": 117,
-"t": "2026-12-22T21:15:08Z"
+"t": "2026-12-23T01:30:49Z"
 },
 "line": 3,
 "open": true,
@@ -221,7 +366,7 @@
 "edge": 0.0716,
 "fair": 0.52,
 "odds": 123,
-"t": "2026-12-22T21:15:08Z"
+"t": "2026-12-23T01:30:49Z"
 },
 "line": 5,
 "open": true,
@@ -231,12 +376,41 @@
 "start": "2026-12-25T01:15:00Z",
 "stat": "receptions"
 },
+"2026_16_HOU_PHI|Woody Marks|rushing_yards|40|over": {
+"best": {
+"edge": 0.0302,
+"fair": 0.465,
+"odds": 130,
+"t": "2026-12-23T01:30:49Z"
+},
+"first": {
+"edge": 0.0302,
+"fair": 0.465,
+"odds": 130,
+"t": "2026-12-23T01:30:49Z"
+},
+"gid": "2026_16_HOU_PHI",
+"hrs_before": 47.7,
+"last": {
+"edge": 0.0302,
+"fair": 0.465,
+"odds": 130,
+"t": "2026-12-23T01:30:49Z"
+},
+"line": 40,
+"open": true,
+"player": "Woody Marks",
+"side": "over",
+"source": "live",
+"start": "2026-12-25T01:15:00Z",
+"stat": "rushing_yards"
+},
 "2026_16_HOU_PHI|Woody Marks|rushing_yards|50|over": {
 "best": {
-"edge": 0.0333,
-"fair": 0.315,
+"edge": 0.0433,
+"fair": 0.325,
 "odds": 255,
-"t": "2026-12-22T21:15:08Z"
+"t": "2026-12-23T01:30:49Z"
 },
 "first": {
 "edge": 0.0333,
@@ -247,10 +421,10 @@
 "gid": "2026_16_HOU_PHI",
 "hrs_before": 52.0,
 "last": {
-"edge": 0.0333,
-"fair": 0.315,
+"edge": 0.0433,
+"fair": 0.325,
 "odds": 255,
-"t": "2026-12-22T21:15:08Z"
+"t": "2026-12-23T01:30:49Z"
 },
 "line": 50,
 "open": true,
@@ -259,5 +433,34 @@
 "source": "live",
 "start": "2026-12-25T01:15:00Z",
 "stat": "rushing_yards"
+},
+"2026_16_SF_KC|Patrick Mahomes|passing_yards|250|over": {
+"best": {
+"edge": 0.034,
+"fair": 0.465,
+"odds": 132,
+"t": "2026-12-23T01:30:49Z"
+},
+"first": {
+"edge": 0.034,
+"fair": 0.465,
+"odds": 132,
+"t": "2026-12-23T01:30:49Z"
+},
+"gid": "2026_16_SF_KC",
+"hrs_before": 115.9,
+"last": {
+"edge": 0.034,
+"fair": 0.465,
+"odds": 132,
+"t": "2026-12-23T01:30:49Z"
+},
+"line": 250,
+"open": true,
+"player": "Patrick Mahomes",
+"side": "over",
+"source": "live",
+"start": "2026-12-27T21:25:00Z",
+"stat": "passing_yards"
 }
 }
