@@ -18,7 +18,7 @@
 "edge": 0.0161,
 "fair": 0.26,
 "odds": 310,
-"t": "2026-12-24T17:51:19Z"
+"t": "2026-12-24T18:26:32Z"
 },
 "line": 20,
 "open": true,
@@ -47,7 +47,7 @@
 "edge": -0.0154,
 "fair": 0.47,
 "odds": 106,
-"t": "2026-12-24T17:51:19Z"
+"t": "2026-12-24T18:26:32Z"
 },
 "line": 2,
 "open": false,
@@ -76,7 +76,7 @@
 "edge": -0.0266,
 "fair": 0.555,
 "odds": -139,
-"t": "2026-12-24T17:51:19Z"
+"t": "2026-12-24T18:26:32Z"
 },
 "line": 40,
 "open": false,
@@ -102,10 +102,10 @@
 "gid": "2026_16_BUF_DEN",
 "hrs_before": 72.2,
 "last": {
-"edge": -0.043,
+"edge": -0.0473,
 "fair": 0.42,
-"odds": 116,
-"t": "2026-12-24T17:51:19Z"
+"odds": 114,
+"t": "2026-12-24T18:26:32Z"
 },
 "line": 60,
 "open": false,
@@ -131,10 +131,10 @@
 "gid": "2026_16_BUF_DEN",
 "hrs_before": 41.5,
 "last": {
-"edge": -0.0172,
+"edge": -0.0196,
 "fair": 0.495,
-"odds": -105,
-"t": "2026-12-24T17:51:19Z"
+"odds": -106,
+"t": "2026-12-24T18:26:32Z"
 },
 "line": 5,
 "open": false,
@@ -163,7 +163,7 @@
 "edge": -0.0026,
 "fair": 0.32,
 "odds": 210,
-"t": "2026-12-24T17:51:19Z"
+"t": "2026-12-24T18:26:32Z"
 },
 "line": 30,
 "open": false,
@@ -175,10 +175,10 @@
 },
 "2026_16_CAR_PIT|Bryce Young|rushing_yards|10|over": {
 "best": {
-"edge": 0.0436,
-"fair": 0.3,
-"odds": 290,
-"t": "2026-12-24T03:57:57Z"
+"edge": 0.0518,
+"fair": 0.315,
+"odds": 280,
+"t": "2026-12-24T18:26:32Z"
 },
 "first": {
 "edge": 0.0333,
@@ -189,13 +189,13 @@
 "gid": "2026_16_CAR_PIT",
 "hrs_before": 95.6,
 "last": {
-"edge": 0.0436,
-"fair": 0.3,
-"odds": 290,
-"t": "2026-12-24T11:08:51Z"
+"edge": 0.0518,
+"fair": 0.315,
+"odds": 280,
+"t": "2026-12-24T18:26:32Z"
 },
 "line": 10,
-"open": false,
+"open": true,
 "player": "Bryce Young",
 "side": "over",
 "source": "live",
@@ -218,13 +218,13 @@
 "gid": "2026_16_CAR_PIT",
 "hrs_before": 91.3,
 "last": {
-"edge": 0.025,
-"fair": 0.185,
+"edge": 0.01,
+"fair": 0.17,
 "odds": 525,
-"t": "2026-12-24T11:08:51Z"
+"t": "2026-12-24T18:26:32Z"
 },
 "line": 30,
-"open": false,
+"open": true,
 "player": "Darnell Washington",
 "side": "over",
 "source": "live",
@@ -247,13 +247,13 @@
 "gid": "2026_16_CAR_PIT",
 "hrs_before": 112.5,
 "last": {
-"edge": 0.0419,
-"fair": 0.28,
-"odds": 320,
-"t": "2026-12-24T03:57:57Z"
+"edge": 0.0297,
+"fair": 0.265,
+"odds": 325,
+"t": "2026-12-24T18:26:32Z"
 },
 "line": 20,
-"open": false,
+"open": true,
 "player": "Michael Pittman Jr.",
 "side": "over",
 "source": "live",
@@ -305,10 +305,10 @@
 "gid": "2026_16_CAR_PIT",
 "hrs_before": 72.1,
 "last": {
-"edge": 0.0526,
-"fair": 0.56,
+"edge": 0.0376,
+"fair": 0.545,
 "odds": -103,
-"t": "2026-12-24T17:51:19Z"
+"t": "2026-12-24T18:26:32Z"
 },
 "line": 10,
 "open": true,
@@ -334,13 +334,13 @@
 "gid": "2026_16_CAR_PIT",
 "hrs_before": 89.6,
 "last": {
-"edge": -0.0184,
-"fair": 0.43,
-"odds": 123,
-"t": "2026-12-24T17:51:19Z"
+"edge": 0.0005,
+"fair": 0.455,
+"odds": 120,
+"t": "2026-12-24T18:26:32Z"
 },
 "line": 20,
-"open": false,
+"open": true,
 "player": "Will Howard",
 "side": "over",
 "source": "live",
@@ -363,10 +363,10 @@
 "gid": "2026_16_CIN_IND",
 "hrs_before": 87.9,
 "last": {
-"edge": 0.0318,
+"edge": 0.035,
 "fair": 0.285,
-"odds": 295,
-"t": "2026-12-24T17:51:19Z"
+"odds": 300,
+"t": "2026-12-24T18:26:32Z"
 },
 "line": 20,
 "open": true,
@@ -392,10 +392,10 @@
 "gid": "2026_16_CIN_IND",
 "hrs_before": 92.0,
 "last": {
-"edge": 0.0417,
-"fair": 0.175,
-"odds": 650,
-"t": "2026-12-24T17:51:19Z"
+"edge": 0.06,
+"fair": 0.185,
+"odds": 700,
+"t": "2026-12-24T18:26:32Z"
 },
 "line": 30,
 "open": true,
@@ -421,10 +421,10 @@
 "gid": "2026_16_CIN_IND",
 "hrs_before": 51.6,
 "last": {
-"edge": 0.0558,
-"fair": 0.595,
-"odds": -117,
-"t": "2026-12-24T17:51:19Z"
+"edge": 0.0525,
+"fair": 0.6,
+"odds": -121,
+"t": "2026-12-24T18:26:32Z"
 },
 "line": 10,
 "open": true,
@@ -479,10 +479,10 @@
 "gid": "2026_16_CIN_IND",
 "hrs_before": 70.8,
 "last": {
-"edge": 0.0569,
+"edge": 0.0621,
 "fair": 0.205,
-"odds": 575,
-"t": "2026-12-24T17:51:19Z"
+"odds": 600,
+"t": "2026-12-24T18:26:32Z"
 },
 "line": 20,
 "open": true,
@@ -508,10 +508,10 @@
 "gid": "2026_16_CIN_IND",
 "hrs_before": 87.9,
 "last": {
-"edge": -0.0919,
+"edge": -0.0942,
 "fair": 0.425,
-"odds": -107,
-"t": "2026-12-24T17:51:19Z"
+"odds": -108,
+"t": "2026-12-24T18:26:32Z"
 },
 "line": 100,
 "open": false,
@@ -566,10 +566,10 @@
 "gid": "2026_16_CIN_IND",
 "hrs_before": 92.0,
 "last": {
-"edge": 0.015,
+"edge": 0.0224,
 "fair": 0.14,
-"odds": 700,
-"t": "2026-12-24T17:51:19Z"
+"odds": 750,
+"t": "2026-12-24T18:26:32Z"
 },
 "line": 30,
 "open": true,
@@ -595,10 +595,10 @@
 "gid": "2026_16_CIN_IND",
 "hrs_before": 92.0,
 "last": {
-"edge": -0.0288,
-"fair": 0.495,
-"odds": -110,
-"t": "2026-12-24T17:51:19Z"
+"edge": -0.0277,
+"fair": 0.505,
+"odds": -114,
+"t": "2026-12-24T18:26:32Z"
 },
 "line": 300,
 "open": false,
@@ -653,13 +653,13 @@
 "gid": "2026_16_CIN_IND",
 "hrs_before": 58.4,
 "last": {
-"edge": 0.0014,
-"fair": 0.365,
-"odds": 175,
-"t": "2026-12-24T17:51:19Z"
+"edge": -0.0104,
+"fair": 0.36,
+"odds": 170,
+"t": "2026-12-24T18:26:32Z"
 },
 "line": 70,
-"open": true,
+"open": false,
 "player": "Jonathan Taylor",
 "side": "over",
 "source": "live",
@@ -682,10 +682,10 @@
 "gid": "2026_16_GB_CHI",
 "hrs_before": 30.9,
 "last": {
-"edge": 0.0217,
-"fair": 0.55,
+"edge": 0.0167,
+"fair": 0.545,
 "odds": -112,
-"t": "2026-12-24T17:51:19Z"
+"t": "2026-12-24T18:26:32Z"
 },
 "line": 20,
 "open": true,
@@ -714,7 +714,7 @@
 "edge": 0.0098,
 "fair": 0.105,
 "odds": 950,
-"t": "2026-12-24T17:51:19Z"
+"t": "2026-12-24T18:26:32Z"
 },
 "line": 7,
 "open": true,
@@ -740,10 +740,10 @@
 "gid": "2026_16_GB_CHI",
 "hrs_before": 64.5,
 "last": {
-"edge": -0.0252,
-"fair": 0.465,
+"edge": -0.0302,
+"fair": 0.46,
 "odds": 104,
-"t": "2026-12-24T17:51:19Z"
+"t": "2026-12-24T18:26:32Z"
 },
 "line": 3,
 "open": false,
@@ -772,7 +772,7 @@
 "edge": 0.0174,
 "fair": 0.34,
 "odds": 210,
-"t": "2026-12-24T17:51:19Z"
+"t": "2026-12-24T18:26:32Z"
 },
 "line": 60,
 "open": true,
@@ -798,10 +798,10 @@
 "gid": "2026_16_GB_CHI",
 "hrs_before": 60.4,
 "last": {
-"edge": 0.0245,
-"fair": 0.235,
+"edge": 0.0345,
+"fair": 0.245,
 "odds": 375,
-"t": "2026-12-24T17:51:19Z"
+"t": "2026-12-24T18:26:32Z"
 },
 "line": 70,
 "open": true,
@@ -827,10 +827,10 @@
 "gid": "2026_16_GB_CHI",
 "hrs_before": 30.9,
 "last": {
-"edge": 0.01,
-"fair": 0.26,
+"edge": 0.005,
+"fair": 0.255,
 "odds": 300,
-"t": "2026-12-24T17:51:19Z"
+"t": "2026-12-24T18:26:32Z"
 },
 "line": 30,
 "open": true,
@@ -856,10 +856,10 @@
 "gid": "2026_16_GB_CHI",
 "hrs_before": 52.5,
 "last": {
-"edge": -0.0123,
-"fair": 0.455,
+"edge": -0.0023,
+"fair": 0.465,
 "odds": 114,
-"t": "2026-12-24T17:51:19Z"
+"t": "2026-12-24T18:26:32Z"
 },
 "line": 2,
 "open": false,
@@ -888,7 +888,7 @@
 "edge": 0.0205,
 "fair": 0.475,
 "odds": 120,
-"t": "2026-12-24T17:51:19Z"
+"t": "2026-12-24T18:26:32Z"
 },
 "line": 3,
 "open": true,
@@ -914,10 +914,10 @@
 "gid": "2026_16_GB_CHI",
 "hrs_before": 60.4,
 "last": {
-"edge": 0.0168,
-"fair": 0.28,
+"edge": 0.0218,
+"fair": 0.285,
 "odds": 280,
-"t": "2026-12-24T17:51:19Z"
+"t": "2026-12-24T18:26:32Z"
 },
 "line": 14,
 "open": true,
@@ -946,7 +946,7 @@
 "edge": 0.0074,
 "fair": 0.33,
 "odds": 210,
-"t": "2026-12-24T17:51:19Z"
+"t": "2026-12-24T18:26:32Z"
 },
 "line": 60,
 "open": true,
@@ -972,10 +972,10 @@
 "gid": "2026_16_GB_CHI",
 "hrs_before": 47.6,
 "last": {
-"edge": 0.0145,
-"fair": 0.225,
+"edge": 0.0095,
+"fair": 0.22,
 "odds": 375,
-"t": "2026-12-24T17:51:19Z"
+"t": "2026-12-24T18:26:32Z"
 },
 "line": 70,
 "open": true,
@@ -1004,7 +1004,7 @@
 "edge": -0.0305,
 "fair": 0.595,
 "odds": -167,
-"t": "2026-12-24T17:51:19Z"
+"t": "2026-12-24T18:26:32Z"
 },
 "line": 30,
 "open": false,
@@ -1033,7 +1033,7 @@
 "edge": -0.0226,
 "fair": 0.3,
 "odds": 210,
-"t": "2026-12-24T17:51:19Z"
+"t": "2026-12-24T18:26:32Z"
 },
 "line": 50,
 "open": false,
@@ -1042,6 +1042,35 @@
 "source": "live",
 "start": "2026-12-25T18:00:00Z",
 "stat": "receiving_yards"
+},
+"2026_16_HOU_PHI|C.J. Stroud|passing_yards|250|over": {
+"best": {
+"edge": 0.0372,
+"fair": 0.315,
+"odds": 260,
+"t": "2026-12-24T18:26:32Z"
+},
+"first": {
+"edge": 0.0372,
+"fair": 0.315,
+"odds": 260,
+"t": "2026-12-24T18:26:32Z"
+},
+"gid": "2026_16_HOU_PHI",
+"hrs_before": 6.8,
+"last": {
+"edge": 0.0372,
+"fair": 0.315,
+"odds": 260,
+"t": "2026-12-24T18:26:32Z"
+},
+"line": 250,
+"open": true,
+"player": "C.J. Stroud",
+"side": "over",
+"source": "live",
+"start": "2026-12-25T01:15:00Z",
+"stat": "passing_yards"
 },
 "2026_16_HOU_PHI|Jawhar Jordan|rushing_yards|40|over": {
 "best": {
@@ -1059,10 +1088,10 @@
 "gid": "2026_16_HOU_PHI",
 "hrs_before": 24.8,
 "last": {
-"edge": -0.0005,
+"edge": -0.0098,
 "fair": 0.425,
-"odds": 135,
-"t": "2026-12-24T17:51:19Z"
+"odds": 130,
+"t": "2026-12-24T18:26:32Z"
 },
 "line": 40,
 "open": false,
@@ -1088,10 +1117,10 @@
 "gid": "2026_16_HOU_PHI",
 "hrs_before": 52.0,
 "last": {
-"edge": 0.011,
-"fair": 0.285,
-"odds": 265,
-"t": "2026-12-24T17:51:19Z"
+"edge": 0.0093,
+"fair": 0.295,
+"odds": 250,
+"t": "2026-12-24T18:26:32Z"
 },
 "line": 50,
 "open": true,
@@ -1120,7 +1149,7 @@
 "edge": -0.0096,
 "fair": 0.505,
 "odds": -106,
-"t": "2026-12-24T17:51:19Z"
+"t": "2026-12-24T18:26:32Z"
 },
 "line": 3,
 "open": false,
@@ -1146,10 +1175,10 @@
 "gid": "2026_16_HOU_PHI",
 "hrs_before": 52.0,
 "last": {
-"edge": -0.0101,
-"fair": 0.575,
-"odds": -141,
-"t": "2026-12-24T17:51:19Z"
+"edge": -0.0235,
+"fair": 0.565,
+"odds": -143,
+"t": "2026-12-24T18:26:32Z"
 },
 "line": 5,
 "open": false,
@@ -1158,6 +1187,35 @@
 "source": "live",
 "start": "2026-12-25T01:15:00Z",
 "stat": "receptions"
+},
+"2026_16_HOU_PHI|Tank Dell|receiving_yards|30|over": {
+"best": {
+"edge": 0.03,
+"fair": 0.525,
+"odds": 102,
+"t": "2026-12-24T18:26:32Z"
+},
+"first": {
+"edge": 0.03,
+"fair": 0.525,
+"odds": 102,
+"t": "2026-12-24T18:26:32Z"
+},
+"gid": "2026_16_HOU_PHI",
+"hrs_before": 6.8,
+"last": {
+"edge": 0.03,
+"fair": 0.525,
+"odds": 102,
+"t": "2026-12-24T18:26:32Z"
+},
+"line": 30,
+"open": true,
+"player": "Tank Dell",
+"side": "over",
+"source": "live",
+"start": "2026-12-25T01:15:00Z",
+"stat": "receiving_yards"
 },
 "2026_16_HOU_PHI|Tanner McKee|passing_tds|1|under": {
 "best": {
@@ -1175,10 +1233,10 @@
 "gid": "2026_16_HOU_PHI",
 "hrs_before": 30.8,
 "last": {
-"edge": -0.0158,
+"edge": -0.0095,
 "fair": 0.445,
-"odds": 117,
-"t": "2026-12-24T17:51:19Z"
+"odds": 120,
+"t": "2026-12-24T18:26:32Z"
 },
 "line": 1,
 "open": false,
@@ -1204,10 +1262,10 @@
 "gid": "2026_16_HOU_PHI",
 "hrs_before": 47.7,
 "last": {
-"edge": 0.0248,
-"fair": 0.515,
-"odds": 104,
-"t": "2026-12-24T17:51:19Z"
+"edge": 0.0178,
+"fair": 0.53,
+"odds": -105,
+"t": "2026-12-24T18:26:32Z"
 },
 "line": 40,
 "open": true,
@@ -1233,10 +1291,10 @@
 "gid": "2026_16_HOU_PHI",
 "hrs_before": 52.0,
 "last": {
-"edge": 0.0267,
-"fair": 0.36,
-"odds": 200,
-"t": "2026-12-24T17:51:19Z"
+"edge": 0.0278,
+"fair": 0.375,
+"odds": 188,
+"t": "2026-12-24T18:26:32Z"
 },
 "line": 50,
 "open": true,
@@ -1262,10 +1320,10 @@
 "gid": "2026_16_HOU_PHI",
 "hrs_before": 30.8,
 "last": {
-"edge": 0.0422,
+"edge": 0.0277,
 "fair": 0.255,
-"odds": 370,
-"t": "2026-12-24T17:51:19Z"
+"odds": 340,
+"t": "2026-12-24T18:26:32Z"
 },
 "line": 60,
 "open": true,
@@ -1304,6 +1362,64 @@
 "start": "2026-12-28T01:20:00Z",
 "stat": "receiving_yards"
 },
+"2026_16_LAC_MIA|Justin Herbert|rushing_yards|10|over": {
+"best": {
+"edge": 0.03,
+"fair": 0.83,
+"odds": -400,
+"t": "2026-12-24T18:26:32Z"
+},
+"first": {
+"edge": 0.03,
+"fair": 0.83,
+"odds": -400,
+"t": "2026-12-24T18:26:32Z"
+},
+"gid": "2026_16_LAC_MIA",
+"hrs_before": 71.6,
+"last": {
+"edge": 0.03,
+"fair": 0.83,
+"odds": -400,
+"t": "2026-12-24T18:26:32Z"
+},
+"line": 10,
+"open": true,
+"player": "Justin Herbert",
+"side": "over",
+"source": "live",
+"start": "2026-12-27T18:00:00Z",
+"stat": "rushing_yards"
+},
+"2026_16_LAC_MIA|Justin Herbert|rushing_yards|20|over": {
+"best": {
+"edge": 0.0365,
+"fair": 0.625,
+"odds": -143,
+"t": "2026-12-24T18:26:32Z"
+},
+"first": {
+"edge": 0.0365,
+"fair": 0.625,
+"odds": -143,
+"t": "2026-12-24T18:26:32Z"
+},
+"gid": "2026_16_LAC_MIA",
+"hrs_before": 71.6,
+"last": {
+"edge": 0.0365,
+"fair": 0.625,
+"odds": -143,
+"t": "2026-12-24T18:26:32Z"
+},
+"line": 20,
+"open": true,
+"player": "Justin Herbert",
+"side": "over",
+"source": "live",
+"start": "2026-12-27T18:00:00Z",
+"stat": "rushing_yards"
+},
 "2026_16_LA_SEA|Jaxon Smith-Njigba|receiving_yards|100|over": {
 "best": {
 "edge": 0.0327,
@@ -1323,7 +1439,7 @@
 "edge": -0.0254,
 "fair": 0.46,
 "odds": 106,
-"t": "2026-12-24T17:51:19Z"
+"t": "2026-12-24T18:26:32Z"
 },
 "line": 100,
 "open": false,
@@ -1352,7 +1468,7 @@
 "edge": 0.0172,
 "fair": 0.625,
 "odds": -155,
-"t": "2026-12-24T17:51:19Z"
+"t": "2026-12-24T18:26:32Z"
 },
 "line": 7,
 "open": true,
@@ -1384,7 +1500,7 @@
 "t": "2026-12-24T17:51:19Z"
 },
 "line": 300,
-"open": true,
+"open": false,
 "player": "Brock Purdy",
 "side": "over",
 "source": "live",
@@ -1439,7 +1555,7 @@
 "edge": 0.0206,
 "fair": 0.465,
 "odds": 125,
-"t": "2026-12-24T17:51:19Z"
+"t": "2026-12-24T18:26:32Z"
 },
 "line": 250,
 "open": true,
@@ -1468,7 +1584,7 @@
 "edge": 0.032,
 "fair": 0.495,
 "odds": 116,
-"t": "2026-12-24T17:51:19Z"
+"t": "2026-12-24T18:26:32Z"
 },
 "line": 30,
 "open": true,
@@ -1480,10 +1596,10 @@
 },
 "2026_16_TEN_LV|Michael Mayer|receiving_yards|40|over": {
 "best": {
-"edge": 0.0324,
-"fair": 0.355,
-"odds": 210,
-"t": "2026-12-23T22:44:04Z"
+"edge": 0.0325,
+"fair": 0.345,
+"odds": 220,
+"t": "2026-12-24T18:26:32Z"
 },
 "first": {
 "edge": 0.0324,
@@ -1494,10 +1610,10 @@
 "gid": "2026_16_TEN_LV",
 "hrs_before": 94.3,
 "last": {
-"edge": 0.0275,
-"fair": 0.34,
+"edge": 0.0325,
+"fair": 0.345,
 "odds": 220,
-"t": "2026-12-24T17:51:19Z"
+"t": "2026-12-24T18:26:32Z"
 },
 "line": 40,
 "open": true,
@@ -1506,6 +1622,35 @@
 "source": "live",
 "start": "2026-12-27T21:05:00Z",
 "stat": "receiving_yards"
+},
+"2026_16_WAS_MIN|Jordan Mason|carries|12|over": {
+"best": {
+"edge": 0.0483,
+"fair": 0.52,
+"odds": 112,
+"t": "2026-12-24T18:26:32Z"
+},
+"first": {
+"edge": 0.0483,
+"fair": 0.52,
+"odds": 112,
+"t": "2026-12-24T18:26:32Z"
+},
+"gid": "2026_16_WAS_MIN",
+"hrs_before": 54.6,
+"last": {
+"edge": 0.0483,
+"fair": 0.52,
+"odds": 112,
+"t": "2026-12-24T18:26:32Z"
+},
+"line": 12,
+"open": true,
+"player": "Jordan Mason",
+"side": "over",
+"source": "live",
+"start": "2026-12-27T01:00:00Z",
+"stat": "carries"
 },
 "2026_16_WAS_MIN|Myles Price|receiving_yards|20|over": {
 "best": {
@@ -1526,7 +1671,7 @@
 "edge": 0.0375,
 "fair": 0.355,
 "odds": 215,
-"t": "2026-12-24T17:51:19Z"
+"t": "2026-12-24T18:26:32Z"
 },
 "line": 20,
 "open": true,
@@ -1555,7 +1700,7 @@
 "edge": 0.0226,
 "fair": 0.195,
 "odds": 480,
-"t": "2026-12-24T17:51:19Z"
+"t": "2026-12-24T18:26:32Z"
 },
 "line": 30,
 "open": true,
