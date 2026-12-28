@@ -2799,10 +2799,10 @@
 "gid": "2026_16_NYG_DET",
 "hrs_before": 31.8,
 "last": {
-"edge": -0.0099,
-"fair": 0.525,
-"odds": -115,
-"t": "2026-12-28T12:37:50Z"
+"edge": -0.0026,
+"fair": 0.57,
+"odds": -134,
+"t": "2026-12-28T18:25:56Z"
 },
 "line": 70,
 "open": false,
@@ -2834,7 +2834,7 @@
 "t": "2026-12-28T12:37:50Z"
 },
 "line": 10,
-"open": true,
+"open": false,
 "player": "Tyrone Tracy Jr.",
 "side": "over",
 "source": "live",
