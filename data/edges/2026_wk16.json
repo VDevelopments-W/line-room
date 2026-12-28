@@ -2783,6 +2783,64 @@
 "start": "2026-12-27T18:00:00Z",
 "stat": "receptions"
 },
+"2026_16_NYG_DET|Isaiah Likely|receptions|6|over": {
+"best": {
+"edge": 0.0328,
+"fair": 0.425,
+"odds": 155,
+"t": "2026-12-28T23:05:39Z"
+},
+"first": {
+"edge": 0.0328,
+"fair": 0.425,
+"odds": 155,
+"t": "2026-12-28T23:05:39Z"
+},
+"gid": "2026_16_NYG_DET",
+"hrs_before": 2.2,
+"last": {
+"edge": 0.0328,
+"fair": 0.425,
+"odds": 155,
+"t": "2026-12-28T23:05:39Z"
+},
+"line": 6,
+"open": true,
+"player": "Isaiah Likely",
+"side": "over",
+"source": "live",
+"start": "2026-12-29T01:15:00Z",
+"stat": "receptions"
+},
+"2026_16_NYG_DET|Isaiah Likely|receptions|7|over": {
+"best": {
+"edge": 0.0318,
+"fair": 0.285,
+"odds": 295,
+"t": "2026-12-28T23:05:39Z"
+},
+"first": {
+"edge": 0.0318,
+"fair": 0.285,
+"odds": 295,
+"t": "2026-12-28T23:05:39Z"
+},
+"gid": "2026_16_NYG_DET",
+"hrs_before": 2.2,
+"last": {
+"edge": 0.0318,
+"fair": 0.285,
+"odds": 295,
+"t": "2026-12-28T23:05:39Z"
+},
+"line": 7,
+"open": true,
+"player": "Isaiah Likely",
+"side": "over",
+"source": "live",
+"start": "2026-12-29T01:15:00Z",
+"stat": "receptions"
+},
 "2026_16_NYG_DET|Malik Nabers|receiving_yards|70|over": {
 "best": {
 "edge": 0.0438,
@@ -2799,10 +2857,10 @@
 "gid": "2026_16_NYG_DET",
 "hrs_before": 31.8,
 "last": {
-"edge": -0.0026,
-"fair": 0.57,
-"odds": -134,
-"t": "2026-12-28T18:25:56Z"
+"edge": -0.0031,
+"fair": 0.575,
+"odds": -137,
+"t": "2026-12-28T23:05:39Z"
 },
 "line": 70,
 "open": false,
