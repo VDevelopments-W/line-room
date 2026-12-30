@@ -1,10 +1,68 @@
 {
+"2026_17_BAL_CIN|Derrick Henry|carries|16|over": {
+"best": {
+"edge": 0.0409,
+"fair": 0.245,
+"odds": 390,
+"t": "2026-12-30T05:45:02Z"
+},
+"first": {
+"edge": 0.0409,
+"fair": 0.245,
+"odds": 390,
+"t": "2026-12-30T05:45:02Z"
+},
+"gid": "2026_17_BAL_CIN",
+"hrs_before": 43.5,
+"last": {
+"edge": 0.0409,
+"fair": 0.245,
+"odds": 390,
+"t": "2026-12-30T05:45:02Z"
+},
+"line": 16,
+"open": true,
+"player": "Derrick Henry",
+"side": "over",
+"source": "live",
+"start": "2027-01-01T01:15:00Z",
+"stat": "carries"
+},
+"2026_17_BAL_CIN|Derrick Henry|rushing_yards|50|over": {
+"best": {
+"edge": 0.0518,
+"fair": 0.46,
+"odds": 145,
+"t": "2026-12-30T05:45:02Z"
+},
+"first": {
+"edge": 0.0518,
+"fair": 0.46,
+"odds": 145,
+"t": "2026-12-30T05:45:02Z"
+},
+"gid": "2026_17_BAL_CIN",
+"hrs_before": 43.5,
+"last": {
+"edge": 0.0518,
+"fair": 0.46,
+"odds": 145,
+"t": "2026-12-30T05:45:02Z"
+},
+"line": 50,
+"open": true,
+"player": "Derrick Henry",
+"side": "over",
+"source": "live",
+"start": "2027-01-01T01:15:00Z",
+"stat": "rushing_yards"
+},
 "2026_17_BAL_CIN|Derrick Henry|rushing_yards|60|over": {
 "best": {
-"edge": 0.0325,
+"edge": 0.0633,
 "fair": 0.345,
-"odds": 220,
-"t": "2026-12-30T01:43:28Z"
+"odds": 255,
+"t": "2026-12-30T05:45:02Z"
 },
 "first": {
 "edge": 0.0325,
@@ -15,12 +73,70 @@
 "gid": "2026_17_BAL_CIN",
 "hrs_before": 47.5,
 "last": {
-"edge": 0.0325,
+"edge": 0.0633,
 "fair": 0.345,
-"odds": 220,
-"t": "2026-12-30T01:43:28Z"
+"odds": 255,
+"t": "2026-12-30T05:45:02Z"
 },
 "line": 60,
+"open": true,
+"player": "Derrick Henry",
+"side": "over",
+"source": "live",
+"start": "2027-01-01T01:15:00Z",
+"stat": "rushing_yards"
+},
+"2026_17_BAL_CIN|Derrick Henry|rushing_yards|70|over": {
+"best": {
+"edge": 0.0513,
+"fair": 0.24,
+"odds": 430,
+"t": "2026-12-30T05:45:02Z"
+},
+"first": {
+"edge": 0.0513,
+"fair": 0.24,
+"odds": 430,
+"t": "2026-12-30T05:45:02Z"
+},
+"gid": "2026_17_BAL_CIN",
+"hrs_before": 43.5,
+"last": {
+"edge": 0.0513,
+"fair": 0.24,
+"odds": 430,
+"t": "2026-12-30T05:45:02Z"
+},
+"line": 70,
+"open": true,
+"player": "Derrick Henry",
+"side": "over",
+"source": "live",
+"start": "2027-01-01T01:15:00Z",
+"stat": "rushing_yards"
+},
+"2026_17_BAL_CIN|Derrick Henry|rushing_yards|80|over": {
+"best": {
+"edge": 0.0367,
+"fair": 0.17,
+"odds": 650,
+"t": "2026-12-30T05:45:02Z"
+},
+"first": {
+"edge": 0.0367,
+"fair": 0.17,
+"odds": 650,
+"t": "2026-12-30T05:45:02Z"
+},
+"gid": "2026_17_BAL_CIN",
+"hrs_before": 43.5,
+"last": {
+"edge": 0.0367,
+"fair": 0.17,
+"odds": 650,
+"t": "2026-12-30T05:45:02Z"
+},
+"line": 80,
 "open": true,
 "player": "Derrick Henry",
 "side": "over",
@@ -44,10 +160,10 @@
 "gid": "2026_17_BAL_CIN",
 "hrs_before": 52.4,
 "last": {
-"edge": 0.0367,
-"fair": 0.565,
-"odds": -112,
-"t": "2026-12-30T01:43:28Z"
+"edge": 0.0362,
+"fair": 0.56,
+"odds": -110,
+"t": "2026-12-30T05:45:02Z"
 },
 "line": 8,
 "open": true,
@@ -73,10 +189,10 @@
 "gid": "2026_17_BAL_CIN",
 "hrs_before": 47.5,
 "last": {
-"edge": 0.0318,
+"edge": 0.0183,
 "fair": 0.435,
-"odds": 148,
-"t": "2026-12-30T01:43:28Z"
+"odds": 140,
+"t": "2026-12-30T05:45:02Z"
 },
 "line": 10,
 "open": true,
@@ -105,7 +221,7 @@
 "edge": 0.0321,
 "fair": 0.175,
 "odds": 600,
-"t": "2026-12-30T01:43:28Z"
+"t": "2026-12-30T05:45:02Z"
 },
 "line": 20,
 "open": true,
@@ -131,10 +247,10 @@
 "gid": "2026_17_BAL_CIN",
 "hrs_before": 52.4,
 "last": {
-"edge": 0.02,
-"fair": 0.42,
-"odds": 150,
-"t": "2026-12-30T01:43:28Z"
+"edge": 0.0058,
+"fair": 0.435,
+"odds": 133,
+"t": "2026-12-30T05:45:02Z"
 },
 "line": 20,
 "open": true,
@@ -160,10 +276,10 @@
 "gid": "2026_17_BAL_CIN",
 "hrs_before": 52.4,
 "last": {
-"edge": 0.0539,
-"fair": 0.25,
-"odds": 410,
-"t": "2026-12-30T01:43:28Z"
+"edge": 0.0476,
+"fair": 0.265,
+"odds": 360,
+"t": "2026-12-30T05:45:02Z"
 },
 "line": 30,
 "open": true,
@@ -189,10 +305,10 @@
 "gid": "2026_17_KC_LAC",
 "hrs_before": 100.1,
 "last": {
-"edge": 0.0335,
+"edge": 0.0283,
 "fair": 0.445,
-"odds": 143,
-"t": "2026-12-30T01:43:28Z"
+"odds": 140,
+"t": "2026-12-30T05:45:02Z"
 },
 "line": 20,
 "open": true,
@@ -218,10 +334,10 @@
 "gid": "2026_17_KC_LAC",
 "hrs_before": 100.1,
 "last": {
-"edge": 0.0423,
+"edge": 0.0445,
 "fair": 0.575,
-"odds": -114,
-"t": "2026-12-30T01:43:28Z"
+"odds": -113,
+"t": "2026-12-30T05:45:02Z"
 },
 "line": 20,
 "open": true,
@@ -253,7 +369,7 @@
 "t": "2026-12-30T01:43:28Z"
 },
 "line": 30,
-"open": true,
+"open": false,
 "player": "Tyrone Tracy Jr.",
 "side": "over",
 "source": "live",
@@ -276,10 +392,10 @@
 "gid": "2026_17_WAS_JAX",
 "hrs_before": 96.6,
 "last": {
-"edge": 0.0546,
-"fair": 0.425,
+"edge": 0.0496,
+"fair": 0.42,
 "odds": 170,
-"t": "2026-12-30T01:43:28Z"
+"t": "2026-12-30T05:45:02Z"
 },
 "line": 250,
 "open": true,
