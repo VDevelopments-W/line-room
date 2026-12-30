@@ -1,10 +1,39 @@
 {
+"2026_17_BAL_CIN|Derrick Henry|rushing_yards|60|over": {
+"best": {
+"edge": 0.0325,
+"fair": 0.345,
+"odds": 220,
+"t": "2026-12-30T01:43:28Z"
+},
+"first": {
+"edge": 0.0325,
+"fair": 0.345,
+"odds": 220,
+"t": "2026-12-30T01:43:28Z"
+},
+"gid": "2026_17_BAL_CIN",
+"hrs_before": 47.5,
+"last": {
+"edge": 0.0325,
+"fair": 0.345,
+"odds": 220,
+"t": "2026-12-30T01:43:28Z"
+},
+"line": 60,
+"open": true,
+"player": "Derrick Henry",
+"side": "over",
+"source": "live",
+"start": "2027-01-01T01:15:00Z",
+"stat": "rushing_yards"
+},
 "2026_17_BAL_CIN|Ja'Marr Chase|receptions|8|under": {
 "best": {
-"edge": 0.0301,
+"edge": 0.0367,
 "fair": 0.565,
-"odds": -115,
-"t": "2026-12-29T20:53:30Z"
+"odds": -112,
+"t": "2026-12-30T01:43:28Z"
 },
 "first": {
 "edge": 0.0301,
@@ -15,10 +44,10 @@
 "gid": "2026_17_BAL_CIN",
 "hrs_before": 52.4,
 "last": {
-"edge": 0.0301,
+"edge": 0.0367,
 "fair": 0.565,
-"odds": -115,
-"t": "2026-12-29T20:53:30Z"
+"odds": -112,
+"t": "2026-12-30T01:43:28Z"
 },
 "line": 8,
 "open": true,
@@ -27,6 +56,64 @@
 "source": "live",
 "start": "2027-01-01T01:15:00Z",
 "stat": "receptions"
+},
+"2026_17_BAL_CIN|Jacoby Brissett|rushing_yards|10|over": {
+"best": {
+"edge": 0.0318,
+"fair": 0.435,
+"odds": 148,
+"t": "2026-12-30T01:43:28Z"
+},
+"first": {
+"edge": 0.0318,
+"fair": 0.435,
+"odds": 148,
+"t": "2026-12-30T01:43:28Z"
+},
+"gid": "2026_17_BAL_CIN",
+"hrs_before": 47.5,
+"last": {
+"edge": 0.0318,
+"fair": 0.435,
+"odds": 148,
+"t": "2026-12-30T01:43:28Z"
+},
+"line": 10,
+"open": true,
+"player": "Jacoby Brissett",
+"side": "over",
+"source": "live",
+"start": "2027-01-01T01:15:00Z",
+"stat": "rushing_yards"
+},
+"2026_17_BAL_CIN|Jacoby Brissett|rushing_yards|20|over": {
+"best": {
+"edge": 0.0321,
+"fair": 0.175,
+"odds": 600,
+"t": "2026-12-30T01:43:28Z"
+},
+"first": {
+"edge": 0.0321,
+"fair": 0.175,
+"odds": 600,
+"t": "2026-12-30T01:43:28Z"
+},
+"gid": "2026_17_BAL_CIN",
+"hrs_before": 47.5,
+"last": {
+"edge": 0.0321,
+"fair": 0.175,
+"odds": 600,
+"t": "2026-12-30T01:43:28Z"
+},
+"line": 20,
+"open": true,
+"player": "Jacoby Brissett",
+"side": "over",
+"source": "live",
+"start": "2027-01-01T01:15:00Z",
+"stat": "rushing_yards"
 },
 "2026_17_BAL_CIN|Justice Hill|receiving_yards|20|over": {
 "best": {
@@ -44,10 +131,10 @@
 "gid": "2026_17_BAL_CIN",
 "hrs_before": 52.4,
 "last": {
-"edge": 0.0326,
-"fair": 0.41,
-"odds": 165,
-"t": "2026-12-29T20:53:30Z"
+"edge": 0.02,
+"fair": 0.42,
+"odds": 150,
+"t": "2026-12-30T01:43:28Z"
 },
 "line": 20,
 "open": true,
@@ -59,10 +146,10 @@
 },
 "2026_17_BAL_CIN|Justice Hill|receiving_yards|30|over": {
 "best": {
-"edge": 0.0532,
-"fair": 0.235,
-"odds": 450,
-"t": "2026-12-29T20:53:30Z"
+"edge": 0.0539,
+"fair": 0.25,
+"odds": 410,
+"t": "2026-12-30T01:43:28Z"
 },
 "first": {
 "edge": 0.0532,
@@ -73,10 +160,10 @@
 "gid": "2026_17_BAL_CIN",
 "hrs_before": 52.4,
 "last": {
-"edge": 0.0532,
-"fair": 0.235,
-"odds": 450,
-"t": "2026-12-29T20:53:30Z"
+"edge": 0.0539,
+"fair": 0.25,
+"odds": 410,
+"t": "2026-12-30T01:43:28Z"
 },
 "line": 30,
 "open": true,
@@ -105,7 +192,7 @@
 "edge": 0.0335,
 "fair": 0.445,
 "odds": 143,
-"t": "2026-12-29T20:53:30Z"
+"t": "2026-12-30T01:43:28Z"
 },
 "line": 20,
 "open": true,
@@ -131,10 +218,10 @@
 "gid": "2026_17_KC_LAC",
 "hrs_before": 100.1,
 "last": {
-"edge": 0.0467,
+"edge": 0.0423,
 "fair": 0.575,
-"odds": -112,
-"t": "2026-12-29T20:53:30Z"
+"odds": -114,
+"t": "2026-12-30T01:43:28Z"
 },
 "line": 20,
 "open": true,
@@ -144,12 +231,41 @@
 "start": "2027-01-03T01:00:00Z",
 "stat": "rushing_yards"
 },
+"2026_17_NYG_DAL|Tyrone Tracy Jr.|receiving_yards|30|over": {
+"best": {
+"edge": 0.0374,
+"fair": 0.155,
+"odds": 750,
+"t": "2026-12-30T01:43:28Z"
+},
+"first": {
+"edge": 0.0374,
+"fair": 0.155,
+"odds": 750,
+"t": "2026-12-30T01:43:28Z"
+},
+"gid": "2026_17_NYG_DAL",
+"hrs_before": 112.3,
+"last": {
+"edge": 0.0374,
+"fair": 0.155,
+"odds": 750,
+"t": "2026-12-30T01:43:28Z"
+},
+"line": 30,
+"open": true,
+"player": "Tyrone Tracy Jr.",
+"side": "over",
+"source": "live",
+"start": "2027-01-03T18:00:00Z",
+"stat": "receiving_yards"
+},
 "2026_17_WAS_JAX|Trevor Lawrence|passing_yards|250|over": {
 "best": {
-"edge": 0.0358,
-"fair": 0.465,
-"odds": 133,
-"t": "2026-12-29T20:53:30Z"
+"edge": 0.0546,
+"fair": 0.425,
+"odds": 170,
+"t": "2026-12-30T01:43:28Z"
 },
 "first": {
 "edge": 0.0358,
@@ -160,10 +276,10 @@
 "gid": "2026_17_WAS_JAX",
 "hrs_before": 96.6,
 "last": {
-"edge": 0.0358,
-"fair": 0.465,
-"odds": 133,
-"t": "2026-12-29T20:53:30Z"
+"edge": 0.0546,
+"fair": 0.425,
+"odds": 170,
+"t": "2026-12-30T01:43:28Z"
 },
 "line": 250,
 "open": true,
