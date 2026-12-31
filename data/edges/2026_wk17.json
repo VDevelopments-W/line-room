@@ -15,10 +15,10 @@
 "gid": "2026_17_BAL_CIN",
 "hrs_before": 43.5,
 "last": {
-"edge": -0.025,
+"edge": -0.0076,
 "fair": 0.225,
-"odds": 300,
-"t": "2026-12-30T23:26:58Z"
+"odds": 330,
+"t": "2026-12-31T00:26:10Z"
 },
 "line": 16,
 "open": false,
@@ -44,10 +44,10 @@
 "gid": "2026_17_BAL_CIN",
 "hrs_before": 43.5,
 "last": {
-"edge": 0.0035,
+"edge": 0.015,
 "fair": 0.415,
-"odds": 143,
-"t": "2026-12-30T23:26:58Z"
+"odds": 150,
+"t": "2026-12-31T00:26:10Z"
 },
 "line": 50,
 "open": true,
@@ -73,10 +73,10 @@
 "gid": "2026_17_BAL_CIN",
 "hrs_before": 47.5,
 "last": {
-"edge": 0.0233,
+"edge": 0.0383,
 "fair": 0.305,
-"odds": 255,
-"t": "2026-12-30T23:26:58Z"
+"odds": 275,
+"t": "2026-12-31T00:26:10Z"
 },
 "line": 60,
 "open": true,
@@ -102,10 +102,10 @@
 "gid": "2026_17_BAL_CIN",
 "hrs_before": 43.5,
 "last": {
-"edge": 0.0177,
+"edge": 0.0314,
 "fair": 0.21,
-"odds": 420,
-"t": "2026-12-30T23:26:58Z"
+"odds": 460,
+"t": "2026-12-31T00:26:10Z"
 },
 "line": 70,
 "open": true,
@@ -131,10 +131,10 @@
 "gid": "2026_17_BAL_CIN",
 "hrs_before": 43.5,
 "last": {
-"edge": 0.0167,
+"edge": 0.025,
 "fair": 0.15,
-"odds": 650,
-"t": "2026-12-30T23:26:58Z"
+"odds": 700,
+"t": "2026-12-31T00:26:10Z"
 },
 "line": 80,
 "open": true,
@@ -160,10 +160,10 @@
 "gid": "2026_17_BAL_CIN",
 "hrs_before": 25.8,
 "last": {
-"edge": 0.0346,
-"fair": 0.405,
-"odds": 170,
-"t": "2026-12-30T23:26:58Z"
+"edge": 0.0098,
+"fair": 0.39,
+"odds": 163,
+"t": "2026-12-31T00:26:10Z"
 },
 "line": 60,
 "open": true,
@@ -192,7 +192,7 @@
 "edge": -0.0166,
 "fair": 0.565,
 "odds": -139,
-"t": "2026-12-30T23:26:58Z"
+"t": "2026-12-31T00:26:10Z"
 },
 "line": 8,
 "open": false,
@@ -218,10 +218,10 @@
 "gid": "2026_17_BAL_CIN",
 "hrs_before": 47.5,
 "last": {
-"edge": 0.035,
-"fair": 0.435,
-"odds": 150,
-"t": "2026-12-30T23:26:58Z"
+"edge": 0.0328,
+"fair": 0.425,
+"odds": 155,
+"t": "2026-12-31T00:26:10Z"
 },
 "line": 10,
 "open": true,
@@ -247,10 +247,10 @@
 "gid": "2026_17_BAL_CIN",
 "hrs_before": 47.5,
 "last": {
-"edge": 0.0121,
-"fair": 0.155,
-"odds": 600,
-"t": "2026-12-30T23:26:58Z"
+"edge": 0.0267,
+"fair": 0.16,
+"odds": 650,
+"t": "2026-12-31T00:26:10Z"
 },
 "line": 20,
 "open": true,
@@ -259,6 +259,35 @@
 "source": "live",
 "start": "2027-01-01T01:15:00Z",
 "stat": "rushing_yards"
+},
+"2026_17_BAL_CIN|Justice Hill|carries|12|over": {
+"best": {
+"edge": 0.0388,
+"fair": 0.195,
+"odds": 540,
+"t": "2026-12-31T00:26:10Z"
+},
+"first": {
+"edge": 0.0388,
+"fair": 0.195,
+"odds": 540,
+"t": "2026-12-31T00:26:10Z"
+},
+"gid": "2026_17_BAL_CIN",
+"hrs_before": 24.8,
+"last": {
+"edge": 0.0388,
+"fair": 0.195,
+"odds": 540,
+"t": "2026-12-31T00:26:10Z"
+},
+"line": 12,
+"open": true,
+"player": "Justice Hill",
+"side": "over",
+"source": "live",
+"start": "2027-01-01T01:15:00Z",
+"stat": "carries"
 },
 "2026_17_BAL_CIN|Justice Hill|receiving_yards|20|over": {
 "best": {
@@ -276,10 +305,10 @@
 "gid": "2026_17_BAL_CIN",
 "hrs_before": 52.4,
 "last": {
-"edge": -0.0463,
+"edge": -0.0545,
 "fair": 0.495,
-"odds": -118,
-"t": "2026-12-30T23:26:58Z"
+"odds": -122,
+"t": "2026-12-31T00:26:10Z"
 },
 "line": 20,
 "open": false,
@@ -305,10 +334,10 @@
 "gid": "2026_17_BAL_CIN",
 "hrs_before": 52.4,
 "last": {
-"edge": -0.0176,
-"fair": 0.305,
-"odds": 210,
-"t": "2026-12-30T23:26:58Z"
+"edge": -0.0179,
+"fair": 0.31,
+"odds": 205,
+"t": "2026-12-31T00:26:10Z"
 },
 "line": 30,
 "open": false,
@@ -334,10 +363,10 @@
 "gid": "2026_17_BAL_CIN",
 "hrs_before": 35.3,
 "last": {
-"edge": -0.0052,
-"fair": 0.18,
-"odds": 440,
-"t": "2026-12-30T23:26:58Z"
+"edge": -0.0073,
+"fair": 0.185,
+"odds": 420,
+"t": "2026-12-31T00:26:10Z"
 },
 "line": 40,
 "open": false,
@@ -347,12 +376,41 @@
 "start": "2027-01-01T01:15:00Z",
 "stat": "receiving_yards"
 },
+"2026_17_BAL_CIN|Justice Hill|rushing_yards|30|over": {
+"best": {
+"edge": 0.0336,
+"fair": 0.67,
+"odds": -175,
+"t": "2026-12-31T00:26:10Z"
+},
+"first": {
+"edge": 0.0336,
+"fair": 0.67,
+"odds": -175,
+"t": "2026-12-31T00:26:10Z"
+},
+"gid": "2026_17_BAL_CIN",
+"hrs_before": 24.8,
+"last": {
+"edge": 0.0336,
+"fair": 0.67,
+"odds": -175,
+"t": "2026-12-31T00:26:10Z"
+},
+"line": 30,
+"open": true,
+"player": "Justice Hill",
+"side": "over",
+"source": "live",
+"start": "2027-01-01T01:15:00Z",
+"stat": "rushing_yards"
+},
 "2026_17_BAL_CIN|Justice Hill|rushing_yards|40|over": {
 "best": {
-"edge": 0.0477,
+"edge": 0.0666,
 "fair": 0.515,
-"odds": 114,
-"t": "2026-12-30T23:26:58Z"
+"odds": 123,
+"t": "2026-12-31T00:26:10Z"
 },
 "first": {
 "edge": 0.0477,
@@ -363,10 +421,10 @@
 "gid": "2026_17_BAL_CIN",
 "hrs_before": 25.8,
 "last": {
-"edge": 0.0477,
+"edge": 0.0666,
 "fair": 0.515,
-"odds": 114,
-"t": "2026-12-30T23:26:58Z"
+"odds": 123,
+"t": "2026-12-31T00:26:10Z"
 },
 "line": 40,
 "open": true,
@@ -378,10 +436,10 @@
 },
 "2026_17_BAL_CIN|Justice Hill|rushing_yards|50|over": {
 "best": {
-"edge": 0.0475,
-"fair": 0.365,
-"odds": 215,
-"t": "2026-12-30T23:26:58Z"
+"edge": 0.067,
+"fair": 0.37,
+"odds": 230,
+"t": "2026-12-31T00:26:10Z"
 },
 "first": {
 "edge": 0.0475,
@@ -392,10 +450,10 @@
 "gid": "2026_17_BAL_CIN",
 "hrs_before": 25.8,
 "last": {
-"edge": 0.0475,
-"fair": 0.365,
-"odds": 215,
-"t": "2026-12-30T23:26:58Z"
+"edge": 0.067,
+"fair": 0.37,
+"odds": 230,
+"t": "2026-12-31T00:26:10Z"
 },
 "line": 50,
 "open": true,
@@ -407,10 +465,10 @@
 },
 "2026_17_BAL_CIN|Justice Hill|rushing_yards|60|over": {
 "best": {
-"edge": 0.0322,
+"edge": 0.0409,
 "fair": 0.245,
-"odds": 370,
-"t": "2026-12-30T23:26:58Z"
+"odds": 390,
+"t": "2026-12-31T00:26:10Z"
 },
 "first": {
 "edge": 0.0322,
@@ -421,10 +479,10 @@
 "gid": "2026_17_BAL_CIN",
 "hrs_before": 25.8,
 "last": {
-"edge": 0.0322,
+"edge": 0.0409,
 "fair": 0.245,
-"odds": 370,
-"t": "2026-12-30T23:26:58Z"
+"odds": 390,
+"t": "2026-12-31T00:26:10Z"
 },
 "line": 60,
 "open": true,
@@ -450,10 +508,10 @@
 "gid": "2026_17_BAL_CIN",
 "hrs_before": 25.8,
 "last": {
-"edge": 0.0321,
-"fair": 0.175,
+"edge": 0.0271,
+"fair": 0.17,
 "odds": 600,
-"t": "2026-12-30T23:26:58Z"
+"t": "2026-12-31T00:26:10Z"
 },
 "line": 70,
 "open": true,
@@ -461,6 +519,35 @@
 "side": "over",
 "source": "live",
 "start": "2027-01-01T01:15:00Z",
+"stat": "rushing_yards"
+},
+"2026_17_IND_CLE|Dylan Sampson|rushing_yards|30|over": {
+"best": {
+"edge": 0.03,
+"fair": 0.53,
+"odds": 100,
+"t": "2026-12-31T00:26:10Z"
+},
+"first": {
+"edge": 0.03,
+"fair": 0.53,
+"odds": 100,
+"t": "2026-12-31T00:26:10Z"
+},
+"gid": "2026_17_IND_CLE",
+"hrs_before": 89.6,
+"last": {
+"edge": 0.03,
+"fair": 0.53,
+"odds": 100,
+"t": "2026-12-31T00:26:10Z"
+},
+"line": 30,
+"open": true,
+"player": "Dylan Sampson",
+"side": "over",
+"source": "live",
+"start": "2027-01-03T18:00:00Z",
 "stat": "rushing_yards"
 },
 "2026_17_KC_LAC|Emmett Johnson|rushing_yards|20|over": {
@@ -479,10 +566,10 @@
 "gid": "2026_17_KC_LAC",
 "hrs_before": 100.1,
 "last": {
-"edge": 0.0285,
-"fair": 0.44,
+"edge": 0.0185,
+"fair": 0.43,
 "odds": 143,
-"t": "2026-12-30T23:26:58Z"
+"t": "2026-12-31T00:26:10Z"
 },
 "line": 20,
 "open": true,
@@ -511,7 +598,7 @@
 "edge": -0.0409,
 "fair": 0.57,
 "odds": -157,
-"t": "2026-12-30T23:26:58Z"
+"t": "2026-12-31T00:26:10Z"
 },
 "line": 20,
 "open": false,
@@ -569,7 +656,7 @@
 "edge": 0.0318,
 "fair": 0.435,
 "odds": 148,
-"t": "2026-12-30T23:26:58Z"
+"t": "2026-12-31T00:26:10Z"
 },
 "line": 250,
 "open": true,
