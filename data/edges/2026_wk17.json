@@ -740,10 +740,10 @@
 "gid": "2026_17_BUF_MIA",
 "hrs_before": 69.7,
 "last": {
-"edge": -0.0251,
-"fair": 0.56,
+"edge": -0.0201,
+"fair": 0.565,
 "odds": -141,
-"t": "2027-01-02T02:33:59Z"
+"t": "2027-01-02T09:38:05Z"
 },
 "line": 6,
 "open": false,
@@ -769,10 +769,10 @@
 "gid": "2026_17_DEN_NE",
 "hrs_before": 71.8,
 "last": {
-"edge": 0.0083,
-"fair": 0.29,
+"edge": 0.0133,
+"fair": 0.295,
 "odds": 255,
-"t": "2027-01-02T02:33:59Z"
+"t": "2027-01-02T09:38:05Z"
 },
 "line": 20,
 "open": true,
@@ -798,10 +798,10 @@
 "gid": "2026_17_DEN_NE",
 "hrs_before": 54.9,
 "last": {
-"edge": 0.0084,
-"fair": 0.59,
+"edge": 0.0134,
+"fair": 0.595,
 "odds": -139,
-"t": "2027-01-02T02:33:59Z"
+"t": "2027-01-02T09:38:05Z"
 },
 "line": 2,
 "open": true,
@@ -827,10 +827,10 @@
 "gid": "2026_17_DEN_NE",
 "hrs_before": 48.9,
 "last": {
-"edge": 0.0243,
-"fair": 0.31,
-"odds": 250,
-"t": "2027-01-02T02:33:59Z"
+"edge": 0.0165,
+"fair": 0.315,
+"odds": 235,
+"t": "2027-01-02T09:38:05Z"
 },
 "line": 3,
 "open": true,
@@ -859,7 +859,7 @@
 "edge": 0.0318,
 "fair": 0.435,
 "odds": 148,
-"t": "2027-01-02T02:33:59Z"
+"t": "2027-01-02T09:38:05Z"
 },
 "line": 2,
 "open": true,
@@ -885,10 +885,10 @@
 "gid": "2026_17_DEN_NE",
 "hrs_before": 54.9,
 "last": {
-"edge": 0.0142,
-"fair": 0.495,
+"edge": 0.0192,
+"fair": 0.5,
 "odds": 108,
-"t": "2027-01-02T02:33:59Z"
+"t": "2027-01-02T09:38:05Z"
 },
 "line": 4,
 "open": true,
@@ -917,7 +917,7 @@
 "edge": 0.0355,
 "fair": 0.595,
 "odds": -127,
-"t": "2027-01-02T02:33:59Z"
+"t": "2027-01-02T09:38:05Z"
 },
 "line": 6,
 "open": true,
@@ -943,13 +943,13 @@
 "gid": "2026_17_DET_CHI",
 "hrs_before": 67.9,
 "last": {
-"edge": -0.0001,
+"edge": 0.011,
 "fair": 0.77,
-"odds": -335,
-"t": "2027-01-02T02:33:59Z"
+"odds": -315,
+"t": "2027-01-02T09:38:05Z"
 },
 "line": 10,
-"open": false,
+"open": true,
 "player": "Caleb Williams",
 "side": "over",
 "source": "live",
@@ -972,10 +972,10 @@
 "gid": "2026_17_DET_CHI",
 "hrs_before": 80.8,
 "last": {
-"edge": 0.0023,
+"edge": 0.0067,
 "fair": 0.535,
-"odds": -114,
-"t": "2027-01-02T02:33:59Z"
+"odds": -112,
+"t": "2027-01-02T09:38:05Z"
 },
 "line": 20,
 "open": true,
@@ -1004,7 +1004,7 @@
 "edge": 0.0162,
 "fair": 0.54,
 "odds": -110,
-"t": "2027-01-02T02:33:59Z"
+"t": "2027-01-02T09:38:05Z"
 },
 "line": 50,
 "open": true,
@@ -1031,9 +1031,9 @@
 "hrs_before": 69.0,
 "last": {
 "edge": 0.01,
-"fair": 0.51,
-"odds": 100,
-"t": "2027-01-02T02:33:59Z"
+"fair": 0.505,
+"odds": 102,
+"t": "2027-01-02T09:38:05Z"
 },
 "line": 20,
 "open": true,
@@ -1059,10 +1059,10 @@
 "gid": "2026_17_DET_CHI",
 "hrs_before": 69.0,
 "last": {
-"edge": -0.0125,
+"edge": -0.0077,
 "fair": 0.3,
-"odds": 220,
-"t": "2027-01-02T02:33:59Z"
+"odds": 225,
+"t": "2027-01-02T09:38:05Z"
 },
 "line": 30,
 "open": false,
@@ -1088,14 +1088,43 @@
 "gid": "2026_17_HOU_GB",
 "hrs_before": 82.0,
 "last": {
-"edge": 0.0188,
+"edge": 0.0233,
 "fair": 0.495,
-"odds": 110,
-"t": "2027-01-02T02:33:59Z"
+"odds": 112,
+"t": "2027-01-02T09:38:05Z"
 },
 "line": 40,
 "open": true,
 "player": "Marvin Harrison Jr.",
+"side": "over",
+"source": "live",
+"start": "2027-01-05T01:15:00Z",
+"stat": "receiving_yards"
+},
+"2026_17_HOU_GB|Nico Collins|receiving_yards|60|over": {
+"best": {
+"edge": 0.0416,
+"fair": 0.49,
+"odds": 123,
+"t": "2027-01-02T09:38:05Z"
+},
+"first": {
+"edge": 0.0416,
+"fair": 0.49,
+"odds": 123,
+"t": "2027-01-02T09:38:05Z"
+},
+"gid": "2026_17_HOU_GB",
+"hrs_before": 63.6,
+"last": {
+"edge": 0.0416,
+"fair": 0.49,
+"odds": 123,
+"t": "2027-01-02T09:38:05Z"
+},
+"line": 60,
+"open": true,
+"player": "Nico Collins",
 "side": "over",
 "source": "live",
 "start": "2027-01-05T01:15:00Z",
@@ -1117,10 +1146,10 @@
 "gid": "2026_17_IND_CLE",
 "hrs_before": 65.6,
 "last": {
-"edge": 0.0274,
+"edge": 0.0247,
 "fair": 0.26,
-"odds": 330,
-"t": "2027-01-02T02:33:59Z"
+"odds": 325,
+"t": "2027-01-02T09:38:05Z"
 },
 "line": 30,
 "open": true,
@@ -1146,10 +1175,10 @@
 "gid": "2026_17_IND_CLE",
 "hrs_before": 47.6,
 "last": {
-"edge": 0.0271,
-"fair": 0.17,
+"edge": 0.0221,
+"fair": 0.165,
 "odds": 600,
-"t": "2027-01-02T02:33:59Z"
+"t": "2027-01-02T09:38:05Z"
 },
 "line": 40,
 "open": true,
@@ -1175,10 +1204,10 @@
 "gid": "2026_17_IND_CLE",
 "hrs_before": 89.6,
 "last": {
-"edge": -0.0609,
-"fair": 0.55,
-"odds": -157,
-"t": "2027-01-02T02:33:59Z"
+"edge": -0.0368,
+"fair": 0.56,
+"odds": -148,
+"t": "2027-01-02T09:38:05Z"
 },
 "line": 30,
 "open": false,
@@ -1204,10 +1233,10 @@
 "gid": "2026_17_IND_CLE",
 "hrs_before": 69.7,
 "last": {
-"edge": 0.0139,
+"edge": 0.0177,
 "fair": 0.21,
-"odds": 410,
-"t": "2027-01-02T02:33:59Z"
+"odds": 420,
+"t": "2027-01-02T09:38:05Z"
 },
 "line": 3,
 "open": true,
@@ -1233,10 +1262,10 @@
 "gid": "2026_17_KC_LAC",
 "hrs_before": 68.8,
 "last": {
-"edge": -0.0082,
-"fair": 0.395,
+"edge": -0.0232,
+"fair": 0.38,
 "odds": 148,
-"t": "2027-01-02T02:33:59Z"
+"t": "2027-01-02T09:38:05Z"
 },
 "line": 30,
 "open": false,
@@ -1262,13 +1291,13 @@
 "gid": "2026_17_KC_LAC",
 "hrs_before": 68.8,
 "last": {
-"edge": 0.0043,
-"fair": 0.29,
+"edge": -0.0057,
+"fair": 0.28,
 "odds": 250,
-"t": "2027-01-02T02:33:59Z"
+"t": "2027-01-02T09:38:05Z"
 },
 "line": 40,
-"open": true,
+"open": false,
 "player": "Cyrus Allen",
 "side": "over",
 "source": "live",
@@ -1291,10 +1320,10 @@
 "gid": "2026_17_KC_LAC",
 "hrs_before": 68.8,
 "last": {
-"edge": -0.0041,
-"fair": 0.2,
+"edge": -0.0091,
+"fair": 0.195,
 "odds": 390,
-"t": "2027-01-02T02:33:59Z"
+"t": "2027-01-02T09:38:05Z"
 },
 "line": 50,
 "open": false,
@@ -1333,6 +1362,35 @@
 "start": "2027-01-03T01:00:00Z",
 "stat": "carries"
 },
+"2026_17_KC_LAC|Emmett Johnson|carries|8|over": {
+"best": {
+"edge": 0.0347,
+"fair": 0.14,
+"odds": 850,
+"t": "2027-01-02T09:38:05Z"
+},
+"first": {
+"edge": 0.0347,
+"fair": 0.14,
+"odds": 850,
+"t": "2027-01-02T09:38:05Z"
+},
+"gid": "2026_17_KC_LAC",
+"hrs_before": 15.4,
+"last": {
+"edge": 0.0347,
+"fair": 0.14,
+"odds": 850,
+"t": "2027-01-02T09:38:05Z"
+},
+"line": 8,
+"open": true,
+"player": "Emmett Johnson",
+"side": "over",
+"source": "live",
+"start": "2027-01-03T01:00:00Z",
+"stat": "carries"
+},
 "2026_17_KC_LAC|Emmett Johnson|rushing_yards|20|over": {
 "best": {
 "edge": 0.0335,
@@ -1349,10 +1407,10 @@
 "gid": "2026_17_KC_LAC",
 "hrs_before": 100.1,
 "last": {
-"edge": -0.0067,
-"fair": 0.41,
-"odds": 140,
-"t": "2027-01-02T02:33:59Z"
+"edge": -0.0182,
+"fair": 0.39,
+"odds": 145,
+"t": "2027-01-02T09:38:05Z"
 },
 "line": 20,
 "open": false,
@@ -1378,10 +1436,10 @@
 "gid": "2026_17_KC_LAC",
 "hrs_before": 100.1,
 "last": {
-"edge": -0.01,
-"fair": 0.59,
+"edge": -0.015,
+"fair": 0.585,
 "odds": -150,
-"t": "2027-01-02T02:33:59Z"
+"t": "2027-01-02T09:38:05Z"
 },
 "line": 20,
 "open": false,
@@ -1407,10 +1465,10 @@
 "gid": "2026_17_LA_TB",
 "hrs_before": 50.7,
 "last": {
-"edge": 0.0131,
-"fair": 0.53,
-"odds": -107,
-"t": "2027-01-02T02:33:59Z"
+"edge": 0.0185,
+"fair": 0.54,
+"odds": -109,
+"t": "2027-01-02T09:38:05Z"
 },
 "line": 10,
 "open": true,
@@ -1436,10 +1494,10 @@
 "gid": "2026_17_LA_TB",
 "hrs_before": 65.6,
 "last": {
-"edge": 0.009,
+"edge": 0.0145,
 "fair": 0.44,
-"odds": 132,
-"t": "2027-01-02T02:33:59Z"
+"odds": 135,
+"t": "2027-01-02T09:38:05Z"
 },
 "line": 3,
 "open": true,
@@ -1465,10 +1523,10 @@
 "gid": "2026_17_LA_TB",
 "hrs_before": 71.6,
 "last": {
-"edge": 0.0376,
-"fair": 0.255,
-"odds": 360,
-"t": "2027-01-02T02:33:59Z"
+"edge": 0.0322,
+"fair": 0.245,
+"odds": 370,
+"t": "2027-01-02T09:38:05Z"
 },
 "line": 30,
 "open": true,
@@ -1494,10 +1552,10 @@
 "gid": "2026_17_LA_TB",
 "hrs_before": 71.6,
 "last": {
-"edge": 0.0317,
-"fair": 0.165,
+"edge": 0.0267,
+"fair": 0.16,
 "odds": 650,
-"t": "2027-01-02T02:33:59Z"
+"t": "2027-01-02T09:38:05Z"
 },
 "line": 40,
 "open": true,
@@ -1506,6 +1564,35 @@
 "source": "live",
 "start": "2027-01-03T18:00:00Z",
 "stat": "receiving_yards"
+},
+"2026_17_LA_TB|Tyler Higbee|receptions|3|under": {
+"best": {
+"edge": 0.0316,
+"fair": 0.48,
+"odds": 123,
+"t": "2027-01-02T09:38:05Z"
+},
+"first": {
+"edge": 0.0316,
+"fair": 0.48,
+"odds": 123,
+"t": "2027-01-02T09:38:05Z"
+},
+"gid": "2026_17_LA_TB",
+"hrs_before": 32.4,
+"last": {
+"edge": 0.0316,
+"fair": 0.48,
+"odds": 123,
+"t": "2027-01-02T09:38:05Z"
+},
+"line": 3,
+"open": true,
+"player": "Tyler Higbee",
+"side": "under",
+"source": "live",
+"start": "2027-01-03T18:00:00Z",
+"stat": "receptions"
 },
 "2026_17_LV_ARI|Ashton Jeanty|carries|24|over": {
 "best": {
@@ -1523,13 +1610,13 @@
 "gid": "2026_17_LV_ARI",
 "hrs_before": 44.6,
 "last": {
-"edge": 0.0418,
-"fair": 0.295,
-"odds": 295,
-"t": "2027-01-02T00:26:07Z"
+"edge": 0.0047,
+"fair": 0.275,
+"odds": 270,
+"t": "2027-01-02T09:38:05Z"
 },
 "line": 24,
-"open": false,
+"open": true,
 "player": "Ashton Jeanty",
 "side": "over",
 "source": "live",
@@ -1552,14 +1639,72 @@
 "gid": "2026_17_LV_ARI",
 "hrs_before": 67.6,
 "last": {
-"edge": -0.0065,
-"fair": 0.405,
-"odds": 143,
-"t": "2027-01-02T02:33:59Z"
+"edge": 0.0018,
+"fair": 0.41,
+"odds": 145,
+"t": "2027-01-02T09:38:05Z"
 },
 "line": 50,
-"open": false,
+"open": true,
 "player": "Ashton Jeanty",
+"side": "over",
+"source": "live",
+"start": "2027-01-03T21:05:00Z",
+"stat": "receiving_yards"
+},
+"2026_17_LV_ARI|Tre Tucker|receiving_yards|30|over": {
+"best": {
+"edge": 0.0338,
+"fair": 0.51,
+"odds": 110,
+"t": "2027-01-02T09:38:05Z"
+},
+"first": {
+"edge": 0.0338,
+"fair": 0.51,
+"odds": 110,
+"t": "2027-01-02T09:38:05Z"
+},
+"gid": "2026_17_LV_ARI",
+"hrs_before": 35.4,
+"last": {
+"edge": 0.0338,
+"fair": 0.51,
+"odds": 110,
+"t": "2027-01-02T09:38:05Z"
+},
+"line": 30,
+"open": true,
+"player": "Tre Tucker",
+"side": "over",
+"source": "live",
+"start": "2027-01-03T21:05:00Z",
+"stat": "receiving_yards"
+},
+"2026_17_LV_ARI|Tre Tucker|receiving_yards|40|over": {
+"best": {
+"edge": 0.031,
+"fair": 0.37,
+"odds": 195,
+"t": "2027-01-02T09:38:05Z"
+},
+"first": {
+"edge": 0.031,
+"fair": 0.37,
+"odds": 195,
+"t": "2027-01-02T09:38:05Z"
+},
+"gid": "2026_17_LV_ARI",
+"hrs_before": 35.4,
+"last": {
+"edge": 0.031,
+"fair": 0.37,
+"odds": 195,
+"t": "2027-01-02T09:38:05Z"
+},
+"line": 40,
+"open": true,
+"player": "Tre Tucker",
 "side": "over",
 "source": "live",
 "start": "2027-01-03T21:05:00Z",
@@ -1639,18 +1784,47 @@
 "gid": "2026_17_NO_ATL",
 "hrs_before": 50.7,
 "last": {
-"edge": -0.0003,
-"fair": 0.235,
-"odds": 325,
-"t": "2027-01-02T02:33:59Z"
+"edge": 0.0078,
+"fair": 0.23,
+"odds": 350,
+"t": "2027-01-02T09:38:05Z"
 },
 "line": 60,
-"open": false,
+"open": true,
 "player": "Audric Estime",
 "side": "over",
 "source": "live",
 "start": "2027-01-03T18:00:00Z",
 "stat": "rushing_yards"
+},
+"2026_17_NO_ATL|Bijan Robinson|carries|18|under": {
+"best": {
+"edge": 0.0531,
+"fair": 0.57,
+"odds": -107,
+"t": "2027-01-02T09:38:05Z"
+},
+"first": {
+"edge": 0.0531,
+"fair": 0.57,
+"odds": -107,
+"t": "2027-01-02T09:38:05Z"
+},
+"gid": "2026_17_NO_ATL",
+"hrs_before": 32.4,
+"last": {
+"edge": 0.0531,
+"fair": 0.57,
+"odds": -107,
+"t": "2027-01-02T09:38:05Z"
+},
+"line": 18,
+"open": true,
+"player": "Bijan Robinson",
+"side": "under",
+"source": "live",
+"start": "2027-01-03T18:00:00Z",
+"stat": "carries"
 },
 "2026_17_NO_ATL|Travis Etienne Jr.|carries|14|over": {
 "best": {
@@ -1668,13 +1842,13 @@
 "gid": "2026_17_NO_ATL",
 "hrs_before": 59.6,
 "last": {
-"edge": 0.0265,
-"fair": 0.325,
-"odds": 235,
-"t": "2027-01-02T02:33:59Z"
+"edge": -0.0079,
+"fair": 0.32,
+"odds": 205,
+"t": "2027-01-02T09:38:05Z"
 },
 "line": 14,
-"open": true,
+"open": false,
 "player": "Travis Etienne Jr.",
 "side": "over",
 "source": "live",
@@ -1697,10 +1871,10 @@
 "gid": "2026_17_NYG_DAL",
 "hrs_before": 71.6,
 "last": {
-"edge": 0.0412,
-"fair": 0.195,
+"edge": 0.0462,
+"fair": 0.2,
 "odds": 550,
-"t": "2027-01-02T02:33:59Z"
+"t": "2027-01-02T09:38:05Z"
 },
 "line": 20,
 "open": true,
@@ -1709,6 +1883,35 @@
 "source": "live",
 "start": "2027-01-03T18:00:00Z",
 "stat": "receiving_yards"
+},
+"2026_17_NYG_DAL|Jameis Winston|passing_yards|250|over": {
+"best": {
+"edge": 0.0346,
+"fair": 0.405,
+"odds": 170,
+"t": "2027-01-02T09:38:05Z"
+},
+"first": {
+"edge": 0.0346,
+"fair": 0.405,
+"odds": 170,
+"t": "2027-01-02T09:38:05Z"
+},
+"gid": "2026_17_NYG_DAL",
+"hrs_before": 32.4,
+"last": {
+"edge": 0.0346,
+"fair": 0.405,
+"odds": 170,
+"t": "2027-01-02T09:38:05Z"
+},
+"line": 250,
+"open": true,
+"player": "Jameis Winston",
+"side": "over",
+"source": "live",
+"start": "2027-01-03T18:00:00Z",
+"stat": "passing_yards"
 },
 "2026_17_NYG_DAL|Jameis Winston|passing_yards|300|over": {
 "best": {
@@ -1726,10 +1929,10 @@
 "gid": "2026_17_NYG_DAL",
 "hrs_before": 39.4,
 "last": {
-"edge": 0.03,
-"fair": 0.19,
+"edge": 0.025,
+"fair": 0.185,
 "odds": 525,
-"t": "2027-01-02T02:33:59Z"
+"t": "2027-01-02T09:38:05Z"
 },
 "line": 300,
 "open": true,
@@ -1758,7 +1961,7 @@
 "edge": -0.0104,
 "fair": 0.475,
 "odds": 106,
-"t": "2027-01-02T02:33:59Z"
+"t": "2027-01-02T09:38:05Z"
 },
 "line": 10,
 "open": false,
@@ -1787,7 +1990,7 @@
 "edge": 0.0067,
 "fair": 0.215,
 "odds": 380,
-"t": "2027-01-02T02:33:59Z"
+"t": "2027-01-02T09:38:05Z"
 },
 "line": 20,
 "open": true,
@@ -1813,13 +2016,13 @@
 "gid": "2026_17_NYG_DAL",
 "hrs_before": 112.3,
 "last": {
-"edge": 0.0374,
-"fair": 0.155,
-"odds": 750,
-"t": "2026-12-30T01:43:28Z"
+"edge": 0.025,
+"fair": 0.15,
+"odds": 700,
+"t": "2027-01-02T09:38:05Z"
 },
 "line": 30,
-"open": false,
+"open": true,
 "player": "Tyrone Tracy Jr.",
 "side": "over",
 "source": "live",
@@ -1871,12 +2074,41 @@
 "gid": "2026_17_PHI_SF",
 "hrs_before": 47.6,
 "last": {
-"edge": 0.0177,
-"fair": 0.485,
-"odds": 114,
-"t": "2027-01-02T02:33:59Z"
+"edge": 0.0456,
+"fair": 0.49,
+"odds": 125,
+"t": "2027-01-02T09:38:05Z"
 },
 "line": 250,
+"open": true,
+"player": "Brock Purdy",
+"side": "over",
+"source": "live",
+"start": "2027-01-03T21:25:00Z",
+"stat": "passing_yards"
+},
+"2026_17_PHI_SF|Brock Purdy|passing_yards|300|over": {
+"best": {
+"edge": 0.0317,
+"fair": 0.24,
+"odds": 380,
+"t": "2027-01-02T09:38:05Z"
+},
+"first": {
+"edge": 0.0317,
+"fair": 0.24,
+"odds": 380,
+"t": "2027-01-02T09:38:05Z"
+},
+"gid": "2026_17_PHI_SF",
+"hrs_before": 35.8,
+"last": {
+"edge": 0.0317,
+"fair": 0.24,
+"odds": 380,
+"t": "2027-01-02T09:38:05Z"
+},
+"line": 300,
 "open": true,
 "player": "Brock Purdy",
 "side": "over",
@@ -1929,10 +2161,10 @@
 "gid": "2026_17_PHI_SF",
 "hrs_before": 73.1,
 "last": {
-"edge": -0.0072,
-"fair": 0.505,
-"odds": -105,
-"t": "2027-01-01T06:26:10Z"
+"edge": -0.0355,
+"fair": 0.51,
+"odds": -120,
+"t": "2027-01-02T09:38:05Z"
 },
 "line": 30,
 "open": false,
@@ -1958,10 +2190,10 @@
 "gid": "2026_17_PHI_SF",
 "hrs_before": 73.1,
 "last": {
-"edge": 0.0127,
+"edge": 0.0049,
 "fair": 0.89,
-"odds": -715,
-"t": "2027-01-02T02:33:59Z"
+"odds": -770,
+"t": "2027-01-02T09:38:05Z"
 },
 "line": 40,
 "open": true,
@@ -1987,10 +2219,10 @@
 "gid": "2026_17_PHI_SF",
 "hrs_before": 73.1,
 "last": {
-"edge": -0.0504,
+"edge": -0.0479,
 "fair": 0.595,
-"odds": -182,
-"t": "2027-01-02T02:33:59Z"
+"odds": -180,
+"t": "2027-01-02T09:38:05Z"
 },
 "line": 30,
 "open": false,
@@ -2016,10 +2248,10 @@
 "gid": "2026_17_PIT_TEN",
 "hrs_before": 59.6,
 "last": {
-"edge": -0.0058,
+"edge": -0.025,
 "fair": 0.475,
-"odds": 108,
-"t": "2027-01-02T02:33:59Z"
+"odds": 100,
+"t": "2027-01-02T09:38:05Z"
 },
 "line": 14,
 "open": false,
@@ -2028,6 +2260,35 @@
 "source": "live",
 "start": "2027-01-03T18:00:00Z",
 "stat": "carries"
+},
+"2026_17_PIT_TEN|Tony Pollard|receptions|5|over": {
+"best": {
+"edge": 0.0311,
+"fair": 0.275,
+"odds": 310,
+"t": "2027-01-02T09:38:05Z"
+},
+"first": {
+"edge": 0.0311,
+"fair": 0.275,
+"odds": 310,
+"t": "2027-01-02T09:38:05Z"
+},
+"gid": "2026_17_PIT_TEN",
+"hrs_before": 32.4,
+"last": {
+"edge": 0.0311,
+"fair": 0.275,
+"odds": 310,
+"t": "2027-01-02T09:38:05Z"
+},
+"line": 5,
+"open": true,
+"player": "Tony Pollard",
+"side": "over",
+"source": "live",
+"start": "2027-01-03T18:00:00Z",
+"stat": "receptions"
 },
 "2026_17_WAS_JAX|Jacory Croskey-Merritt|carries|18|over": {
 "best": {
@@ -2045,10 +2306,10 @@
 "gid": "2026_17_WAS_JAX",
 "hrs_before": 18.9,
 "last": {
-"edge": 0.0328,
-"fair": 0.255,
+"edge": 0.0078,
+"fair": 0.23,
 "odds": 350,
-"t": "2027-01-02T02:33:59Z"
+"t": "2027-01-02T09:38:05Z"
 },
 "line": 18,
 "open": true,
@@ -2074,10 +2335,10 @@
 "gid": "2026_17_WAS_JAX",
 "hrs_before": 51.1,
 "last": {
-"edge": 0.0036,
+"edge": 0.0068,
 "fair": 0.26,
-"odds": 290,
-"t": "2027-01-02T02:33:59Z"
+"odds": 295,
+"t": "2027-01-02T09:38:05Z"
 },
 "line": 250,
 "open": true,
@@ -2089,10 +2350,10 @@
 },
 "2026_17_WAS_JAX|Parker Washington|receptions|6|under": {
 "best": {
-"edge": 0.0399,
-"fair": 0.625,
-"odds": -141,
-"t": "2027-01-01T21:47:37Z"
+"edge": 0.0474,
+"fair": 0.62,
+"odds": -134,
+"t": "2027-01-02T09:38:05Z"
 },
 "first": {
 "edge": 0.0399,
@@ -2103,10 +2364,10 @@
 "gid": "2026_17_WAS_JAX",
 "hrs_before": 23.7,
 "last": {
-"edge": 0.0265,
-"fair": 0.615,
-"odds": -143,
-"t": "2027-01-02T02:33:59Z"
+"edge": 0.0474,
+"fair": 0.62,
+"odds": -134,
+"t": "2027-01-02T09:38:05Z"
 },
 "line": 6,
 "open": true,
@@ -2132,13 +2393,13 @@
 "gid": "2026_17_WAS_JAX",
 "hrs_before": 96.6,
 "last": {
-"edge": 0.0008,
-"fair": 0.43,
-"odds": 133,
-"t": "2027-01-02T02:33:59Z"
+"edge": -0.0136,
+"fair": 0.425,
+"odds": 128,
+"t": "2027-01-02T09:38:05Z"
 },
 "line": 250,
-"open": true,
+"open": false,
 "player": "Trevor Lawrence",
 "side": "over",
 "source": "live",
